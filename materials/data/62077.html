@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28437549</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:12:01</Prepared>
+	<Extracted>2025-12-08T17:12:01</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>22</DataSetAgency>
+	<DataSetID>2.12.S4.1.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62077" name="Доля трудоустроенных выпускников образовательных организаций высшего образования">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год, предшествовавшему отчетному" releases="15 декабря" next-release="15.12.2026"/>
+			<Periodicity value="Месячная - за отчетный месяц" releases="5-го числа месяца, следующего за отчетным" next-release="13.01.2026"/>
+		</Periodicities>
+		<DataRange start="2021" end="2024"/>
+		<LastUpdate value="2025-01-13T12:33:40"/>
+		<Dimensions>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="  I_тр=(N_тр+N_сз + N_ип)/(N_общ – N_убыв  – N_доп – N_иг)*100    N_тр – численность трудоустроенных выпускников (исключая трудоустроенных выпускников, продолжающих обучение по программам высшего образования и (или) ушедших в отпуск по беременности и родам, уходу за ребенком) (чел.);  N_сз  – численность выпускников, применяющих специальный налоговый режим «Налог на профессиональный доход» (исключая выпускников, применяющих специальный налоговый режим «Налог на профессиональный доход», одновременно осуществляющих трудовую деятельность на предприятиях или в организациях и (или) продолжающих обучение по программам высшего образования и (или) ушедших в отпуск по беременности и родам, уходу за ребенком) (чел.);  N_ип – численность выпускников, зарегистрированных в качестве индивидуального предпринимателя (чел.) (исключая выпускников, зарегистрированных в качестве индивидуального предпринимателя, одновременно осуществляющих трудовую деятельность на предприятиях или в организациях и (или) применяющих специальный налоговый режим «Налог на профессиональный доход» и (или) продолжающих обучение по программам высшего образования и (или) ушедших в отпуск по беременности и родам, уходу за ребенком);  N_общ – общая численность выпускников (чел.);  N_убыв – численность убывших из числа трудоспособных выпускников (чел.);  N_доп – численность выпускников, занимающихся прочими видами деятельности (чел.);  N_иг – численность выпускников из числа иностранных граждан и лиц без гражданства, не трудоустроенных в Российской Федерации и не находящихся на территории Российской Федерации.  "/>
+		<Organization value="Министерство науки и высшего образования Российской Федерации"/>
+		<Allocations>
+			<Allocation id="S4.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Наука и университеты»  / Федеральный проект «Развитие интеграционных процессов в сфере науки, высшего образования и индустрии»</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Банников Алексей Юрьевич</Name>
+			<Contacts xml:lang="ru">+784955471324 (3521) bannikovay@minobrnauki.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="75,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="75,39"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="75,39"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="75,39"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="89"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="89"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="89"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="89"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="август"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="88"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="88"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="октябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="88"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="90"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="87"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="87"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="91"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="79"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="79"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="79"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="79"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="79"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="79"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="август"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="77"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="77"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="октябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="77"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="77"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="август"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="октябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="75"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="76"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="76"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="76"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

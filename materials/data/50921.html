@@ -1,0 +1,1552 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24376411</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:19:42</Prepared>
+	<Extracted>2025-12-08T18:19:42</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>54</DataSetAgency>
+	<DataSetID>r049_1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="VVSSRF">
+		<structure:Name xml:lang="ru">Внутриведомственный справочник субъектов Российской Федерации</structure:Name>
+		<structure:Code value="001">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="002">
+			<structure:Description xml:lang="ru">Арктическая зона</structure:Description>
+		</structure:Code>
+		<structure:Code value="003">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности</structure:Description>
+		</structure:Code>
+		<structure:Code value="004">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока</structure:Description>
+		</structure:Code>
+		<structure:Code value="991">
+			<structure:Description xml:lang="ru">Центральный ф.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="420">
+			<structure:Description xml:lang="ru">Белгородская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="430">
+			<structure:Description xml:lang="ru">Брянская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="440">
+			<structure:Description xml:lang="ru">Владимирская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="470">
+			<structure:Description xml:lang="ru">Воронежская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="480">
+			<structure:Description xml:lang="ru">Ивановская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="520">
+			<structure:Description xml:lang="ru">Калужская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="570">
+			<structure:Description xml:lang="ru">Костромская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="590">
+			<structure:Description xml:lang="ru">Курская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="610">
+			<structure:Description xml:lang="ru">Липецкая обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="640">
+			<structure:Description xml:lang="ru">Московская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="710">
+			<structure:Description xml:lang="ru">Орловская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="770">
+			<structure:Description xml:lang="ru">Рязанская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="830">
+			<structure:Description xml:lang="ru">Смоленская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="840">
+			<structure:Description xml:lang="ru">Тамбовская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="850">
+			<structure:Description xml:lang="ru">Тверская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="870">
+			<structure:Description xml:lang="ru">Тульская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="950">
+			<structure:Description xml:lang="ru">Ярославская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="972">
+			<structure:Description xml:lang="ru">г.Москва</structure:Description>
+		</structure:Code>
+		<structure:Code value="992">
+			<structure:Description xml:lang="ru">Северо-Западный ф.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="110">
+			<structure:Description xml:lang="ru">Респ. Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="120">
+			<structure:Description xml:lang="ru">Респ. Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="390">
+			<structure:Description xml:lang="ru">Архангельская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="460">
+			<structure:Description xml:lang="ru">Вологодская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="510">
+			<structure:Description xml:lang="ru">Калининградская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="600">
+			<structure:Description xml:lang="ru">Ленинградская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="650">
+			<structure:Description xml:lang="ru">Мурманская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="670">
+			<structure:Description xml:lang="ru">Новгородская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="750">
+			<structure:Description xml:lang="ru">Псковская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="964">
+			<structure:Description xml:lang="ru">Ненецкий а.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="973">
+			<structure:Description xml:lang="ru">г.Санкт-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="993">
+			<structure:Description xml:lang="ru">Южный ф.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">Респ. Адыгея</structure:Description>
+		</structure:Code>
+		<structure:Code value="80">
+			<structure:Description xml:lang="ru">Респ. Калмыкия</structure:Description>
+		</structure:Code>
+		<structure:Code value="125">
+			<structure:Description xml:lang="ru">Респ.Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="310">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="410">
+			<structure:Description xml:lang="ru">Астраханская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="450">
+			<structure:Description xml:lang="ru">Волгоградская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="760">
+			<structure:Description xml:lang="ru">Ростовская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="975">
+			<structure:Description xml:lang="ru">г.Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="994">
+			<structure:Description xml:lang="ru">Северо-Кавказский ф.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="50">
+			<structure:Description xml:lang="ru">Респ. Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="60">
+			<structure:Description xml:lang="ru">Респ. Ингушетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="70">
+			<structure:Description xml:lang="ru">Кабардино-Балкарская</structure:Description>
+		</structure:Code>
+		<structure:Code value="90">
+			<structure:Description xml:lang="ru">Карачаево-Черкесская</structure:Description>
+		</structure:Code>
+		<structure:Code value="160">
+			<structure:Description xml:lang="ru">Респ.Северная Осетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="210">
+			<structure:Description xml:lang="ru">Чеченская Респ.</structure:Description>
+		</structure:Code>
+		<structure:Code value="360">
+			<structure:Description xml:lang="ru">Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="995">
+			<structure:Description xml:lang="ru">Приволжский ф.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">Респ.Башкортостан</structure:Description>
+		</structure:Code>
+		<structure:Code value="130">
+			<structure:Description xml:lang="ru">Респ. Марий Эл</structure:Description>
+		</structure:Code>
+		<structure:Code value="140">
+			<structure:Description xml:lang="ru">Респ. Мордовия</structure:Description>
+		</structure:Code>
+		<structure:Code value="170">
+			<structure:Description xml:lang="ru">Респ. Татарстан</structure:Description>
+		</structure:Code>
+		<structure:Code value="190">
+			<structure:Description xml:lang="ru">Удмуртская Респ.</structure:Description>
+		</structure:Code>
+		<structure:Code value="220">
+			<structure:Description xml:lang="ru">Чувашская Респ.</structure:Description>
+		</structure:Code>
+		<structure:Code value="330">
+			<structure:Description xml:lang="ru">Пермский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="560">
+			<structure:Description xml:lang="ru">Кировская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="660">
+			<structure:Description xml:lang="ru">Нижегородская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="700">
+			<structure:Description xml:lang="ru">Оренбургская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="720">
+			<structure:Description xml:lang="ru">Пензенская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="780">
+			<structure:Description xml:lang="ru">Самарская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="800">
+			<structure:Description xml:lang="ru">Саратовская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="910">
+			<structure:Description xml:lang="ru">Ульяновская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="996">
+			<structure:Description xml:lang="ru">Уральский ф.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="580">
+			<structure:Description xml:lang="ru">Курганская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="820">
+			<structure:Description xml:lang="ru">Свердловская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="880">
+			<structure:Description xml:lang="ru">Тюменская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="920">
+			<structure:Description xml:lang="ru">Челябинская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="967">
+			<structure:Description xml:lang="ru">Ханты-Мансийский а.о</structure:Description>
+		</structure:Code>
+		<structure:Code value="970">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий а.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="997">
+			<structure:Description xml:lang="ru">Сибирский ф.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">Респ. Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="180">
+			<structure:Description xml:lang="ru">Респ. Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="200">
+			<structure:Description xml:lang="ru">Респ. Хакасия</structure:Description>
+		</structure:Code>
+		<structure:Code value="300">
+			<structure:Description xml:lang="ru">Алтайский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="320">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="490">
+			<structure:Description xml:lang="ru">Иркутская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="550">
+			<structure:Description xml:lang="ru">Кемеровская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="680">
+			<structure:Description xml:lang="ru">Новосибирская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="690">
+			<structure:Description xml:lang="ru">Омская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="860">
+			<structure:Description xml:lang="ru">Томская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="998">
+			<structure:Description xml:lang="ru">Дальневосточный ф.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="40">
+			<structure:Description xml:lang="ru">Респ. Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="150">
+			<structure:Description xml:lang="ru">Респ. Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="302">
+			<structure:Description xml:lang="ru">Забайкальский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="305">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="350">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="370">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="380">
+			<structure:Description xml:lang="ru">Амурская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="620">
+			<structure:Description xml:lang="ru">Магаданская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="810">
+			<structure:Description xml:lang="ru">Сахалинская обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="968">
+			<structure:Description xml:lang="ru">Чукотский а.о.</structure:Description>
+		</structure:Code>
+		<structure:Code value="971">
+			<structure:Description xml:lang="ru">Еврейская авт.обл.</structure:Description>
+		</structure:Code>
+		<structure:Code value="999">
+			<structure:Description xml:lang="ru">Крымский ф.о.</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="50921" name="Доля помещений детских школ искусств Минкультуры России,  находящихся в неудовлетворительном состоянии">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="25 декабря" next-release="25.12.2025"/>
+		</Periodicities>
+		<DataRange start="2014" end="2024"/>
+		<LastUpdate value="2024-12-12T15:45:47"/>
+		<Dimensions>
+			<Dimension value="VVSSRF" agencyID="54">
+				<Name xml:lang="ru">Внутриведомственный справочник субъектов Российской Федерации</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Данные предоставлены из формы статистической отчетности&amp;nbsp;&quot;Свод годовых сведений о детских школах искусств&quot;.  Отношение числа помещений&amp;nbsp;детских школ искусств, &amp;nbsp;которые находятся на капитальном ремонте или в аварийном состоянии к общему числу помещений&amp;nbsp;детских школ искусств&amp;nbsp;Минкультуры России"/>
+		<Organization value="Министерство культуры Российской Федерации"/>
+		<Department value="Главный информационно-вычислительный центр Минкультуры России"/>
+		<Allocations>
+			<Allocation id="54.09.">
+				<Name xml:lang="ru">По федеральному плану статработ / Министерство культуры Российской Федерации / Информация о детских музыкальных, художественных, хореографических школах и школах искусств</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Коновалова Наталья Александровна</Name>
+			<Contacts xml:lang="ru">(499) 2616525 kna@mkrf.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="001"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="26"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="991"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="26,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="420"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="31,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="430"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="30,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="440"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="22,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="470"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="34"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="480"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="28,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="520"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="15,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="570"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="33,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="590"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="25"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="610"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="29,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="640"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="22,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="710"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="31,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="770"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="28,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="830"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="36,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="840"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="15,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="850"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="49,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="870"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="27,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="950"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="5,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="972"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="22,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="992"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="23,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="110"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="46,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="120"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="22,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="390"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="23"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="460"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="36,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="510"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="33,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="600"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="16,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="650"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="9,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="670"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="35,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="750"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="21,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="964"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="0"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="973"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="14,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="993"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="22,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="10"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="47,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="80"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="57,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="310"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="12,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="410"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="21"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="450"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="26,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="760"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="32,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="994"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="39,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="50"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="55,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="60"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="100"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="70"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="27,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="90"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="64,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="160"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="38,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="210"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="22,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="360"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="33,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="995"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="23,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="30"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="25,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="130"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="20,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="140"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="44,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="170"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="35,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="190"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="27,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="220"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="13"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="330"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="15,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="560"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="22,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="660"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="20,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="700"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="39,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="720"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="5,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="780"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="32,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="800"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="5,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="910"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="15,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="996"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="19,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="580"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="28,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="820"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="880"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="58,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="920"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="19,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="967"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="19,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="970"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="21,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="997"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="28,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="20"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="33,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="180"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="63,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="200"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="31,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="300"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="27,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="320"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="28,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="490"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="34,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="550"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="9,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="680"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="38,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="690"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="25,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="860"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="23,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="998"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="31,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="40"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="35,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="150"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="52,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="302"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="33,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="305"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="48,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="350"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="16,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="370"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="16,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="380"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="26,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="620"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="17,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="810"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="25,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="968"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="38,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="VVSSRF" value="971"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2014</generic:Time>
+			<generic:ObsValue value="33,3"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

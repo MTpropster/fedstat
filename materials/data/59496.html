@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24546206</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:52</Prepared>
+	<Extracted>2025-12-08T18:16:52</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>33</DataSetAgency>
+	<DataSetID>2.8.55.2.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="regulyarnost">
+		<structure:Name xml:lang="ru">Справочник по видам регулярности перевозок</structure:Name>
+		<structure:Code value="neregulyar">
+			<structure:Description xml:lang="ru">Нерегулярные коммерческие перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="regulyar">
+			<structure:Description xml:lang="ru">Регулярные коммерческие перевозки</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="soob">
+		<structure:Name xml:lang="ru">Справочник по видам сообщений</structure:Name>
+		<structure:Code value="vnutr">
+			<structure:Description xml:lang="ru">Внутренние перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="mezhd">
+			<structure:Description xml:lang="ru">Международные перевозки</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="59496" name="Количество перевезенных пассажиров ">
+		<Units>
+			<Unit value="человек"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - для субъектов Российской Федерации" releases="1 апреля" next-release="01.04.2026"/>
+		</Periodicities>
+		<DataRange start="2016" end="2024"/>
+		<LastUpdate value="2025-04-01T13:52:39"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+			<Dimension value="regulyarnost" agencyID="33">
+				<Name xml:lang="ru">Справочник по видам регулярности перевозок</Name>
+			</Dimension>
+			<Dimension value="soob" agencyID="33">
+				<Name xml:lang="ru">Справочник по видам сообщений</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Количество перевезенных пассажиров - количество перевезенных пассажиров от начального до конечного пункта их перевозки на рейсе. В количество перевезенных пассажиров  включаются взрослые пассажиры и дети в возрасте старше двух лет. Дети в возрасте до двух лет в объеме перевозок не учитываются."/>
+		<Organization value="Федеральное агентство воздушного транспорта"/>
+		<Department value="УЭиПР"/>
+		<Allocations>
+			<Allocation id="2.8.55.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели достижения целей устойчивого развития Российской Федерации / Объем пассажирских и грузовых перевозок воздушным транспортом (9.1.2)</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Данные по показателю сводятся из представляемых авиапредприятиями данных по форме федерального государственного статистического наблюдения 12-ГА &quot;Сведения о перевозках пассажиров и грузов&quot;."/>
+		<Responsible>
+			<Name xml:lang="ru">Скобцова Елена Анатольевна</Name>
+			<Contacts xml:lang="ru">+7 495 645 8555 SkobtsovaEA@favt.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2016</generic:Time>
+			<generic:ObsValue value="3069227"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="2745134"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="2706330"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="2463323"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1816264"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="2251785"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2016</generic:Time>
+			<generic:ObsValue value="7874622"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="12796125"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="14070065"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="16696542"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="4979412"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="neregulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="11903649"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2016</generic:Time>
+			<generic:ObsValue value="53328259"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="59822966"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="66121857"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="70596855"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="54341882"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="vnutr"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="85252616"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2016</generic:Time>
+			<generic:ObsValue value="17957930"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="22888803"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="26050958"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="38371060"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="8106986"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="regulyarnost" value="regulyar"/>
+			<generic:Value concept="soob" value="mezhd"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="11598797"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

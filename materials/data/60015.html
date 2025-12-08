@@ -1,0 +1,2022 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24401368</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:19:17</Prepared>
+	<Extracted>2025-12-08T18:19:17</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>1</DataSetAgency>
+	<DataSetID>9470657</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="s_OKATO">
+		<structure:Name xml:lang="ru">Классификатор объектов административно-территориального деления (ОКАТО)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="643004.АГ">
+			<structure:Description xml:lang="ru">Российская Федерация без учета новых субъектов (с 01.01.2023)</structure:Description>
+		</structure:Code>
+		<structure:Code value="030">
+			<structure:Description xml:lang="ru">Центральный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="14000000000">
+			<structure:Description xml:lang="ru">Белгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="15000000000">
+			<structure:Description xml:lang="ru">Брянская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="17000000000">
+			<structure:Description xml:lang="ru">Владимирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="20000000000">
+			<structure:Description xml:lang="ru">Воронежская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="24000000000">
+			<structure:Description xml:lang="ru">Ивановская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="29000000000">
+			<structure:Description xml:lang="ru">Калужская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="34000000000">
+			<structure:Description xml:lang="ru">Костромская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="38000000000">
+			<structure:Description xml:lang="ru">Курская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="42000000000">
+			<structure:Description xml:lang="ru">Липецкая область</structure:Description>
+		</structure:Code>
+		<structure:Code value="46000000000">
+			<structure:Description xml:lang="ru">Московская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="54000000000">
+			<structure:Description xml:lang="ru">Орловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="61000000000">
+			<structure:Description xml:lang="ru">Рязанская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="66000000000">
+			<structure:Description xml:lang="ru">Смоленская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="68000000000">
+			<structure:Description xml:lang="ru">Тамбовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="28000000000">
+			<structure:Description xml:lang="ru">Тверская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="70000000000">
+			<structure:Description xml:lang="ru">Тульская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="78000000000">
+			<structure:Description xml:lang="ru">Ярославская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="45000000000">
+			<structure:Description xml:lang="ru">Город Москва столица Российской Федерации город федерального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="031">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="86000000000">
+			<structure:Description xml:lang="ru">Республика Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="87000000000">
+			<structure:Description xml:lang="ru">Республика Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="11000000000">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11100000000">
+			<structure:Description xml:lang="ru">Ненецкий автономный округ (Архангельская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="11001000000">
+			<structure:Description xml:lang="ru">Архангельская область (кроме Ненецкого автономного округа)</structure:Description>
+		</structure:Code>
+		<structure:Code value="19000000000">
+			<structure:Description xml:lang="ru">Вологодская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="27000000000">
+			<structure:Description xml:lang="ru">Калининградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="41000000000">
+			<structure:Description xml:lang="ru">Ленинградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="47000000000">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="49000000000">
+			<structure:Description xml:lang="ru">Новгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="58000000000">
+			<structure:Description xml:lang="ru">Псковская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="40000000000">
+			<structure:Description xml:lang="ru">Город Санкт-Петербург город федерального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="040">
+			<structure:Description xml:lang="ru">Южный федеральный округ (с 29.07.2016)</structure:Description>
+		</structure:Code>
+		<structure:Code value="79000000000">
+			<structure:Description xml:lang="ru">Республика Адыгея (Адыгея)</structure:Description>
+		</structure:Code>
+		<structure:Code value="85000000000">
+			<structure:Description xml:lang="ru">Республика Калмыкия</structure:Description>
+		</structure:Code>
+		<structure:Code value="35000000000">
+			<structure:Description xml:lang="ru">Республика Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="03000000000">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="12000000000">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="18000000000">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="60000000000">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="67000000000">
+			<structure:Description xml:lang="ru">Город федерального значения Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="038">
+			<structure:Description xml:lang="ru">Северо-Кавказский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="82000000000">
+			<structure:Description xml:lang="ru">Республика Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="26000000000">
+			<structure:Description xml:lang="ru">Республика Ингушетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="83000000000">
+			<structure:Description xml:lang="ru">Кабардино-Балкарская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="91000000000">
+			<structure:Description xml:lang="ru">Карачаево-Черкесская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="90000000000">
+			<structure:Description xml:lang="ru">Республика Северная Осетия-Алания</structure:Description>
+		</structure:Code>
+		<structure:Code value="96000000000">
+			<structure:Description xml:lang="ru">Чеченская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="07000000000">
+			<structure:Description xml:lang="ru">Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="033">
+			<structure:Description xml:lang="ru">Приволжский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="80000000000">
+			<structure:Description xml:lang="ru">Республика Башкортостан</structure:Description>
+		</structure:Code>
+		<structure:Code value="88000000000">
+			<structure:Description xml:lang="ru">Республика Марий Эл</structure:Description>
+		</structure:Code>
+		<structure:Code value="89000000000">
+			<structure:Description xml:lang="ru">Республика Мордовия</structure:Description>
+		</structure:Code>
+		<structure:Code value="92000000000">
+			<structure:Description xml:lang="ru">Республика Татарстан (Татарстан)</structure:Description>
+		</structure:Code>
+		<structure:Code value="94000000000">
+			<structure:Description xml:lang="ru">Удмуртская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="97000000000">
+			<structure:Description xml:lang="ru">Чувашская Республика - Чувашия</structure:Description>
+		</structure:Code>
+		<structure:Code value="57000000000">
+			<structure:Description xml:lang="ru">Пермский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="33000000000">
+			<structure:Description xml:lang="ru">Кировская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="22000000000">
+			<structure:Description xml:lang="ru">Нижегородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="53000000000">
+			<structure:Description xml:lang="ru">Оренбургская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="56000000000">
+			<structure:Description xml:lang="ru">Пензенская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="36000000000">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="63000000000">
+			<structure:Description xml:lang="ru">Саратовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="73000000000">
+			<structure:Description xml:lang="ru">Ульяновская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="034">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="37000000000">
+			<structure:Description xml:lang="ru">Курганская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="65000000000">
+			<structure:Description xml:lang="ru">Свердловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71000000000">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71100000000">
+			<structure:Description xml:lang="ru">Ханты-Мансийский автономный округ - Югра (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="71140000000">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий автономный округ (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="71001000000">
+			<structure:Description xml:lang="ru">Тюменская область (кроме Ханты-Мансийского автономного округа-Югры и Ямало-Ненецкого автономного округа)</structure:Description>
+		</structure:Code>
+		<structure:Code value="75000000000">
+			<structure:Description xml:lang="ru">Челябинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="041">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ (с 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="84000000000">
+			<structure:Description xml:lang="ru">Республика Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="93000000000">
+			<structure:Description xml:lang="ru">Республика Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="95000000000">
+			<structure:Description xml:lang="ru">Республика Хакасия</structure:Description>
+		</structure:Code>
+		<structure:Code value="01000000000">
+			<structure:Description xml:lang="ru">Алтайский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="04000000000">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="25000000000">
+			<structure:Description xml:lang="ru">Иркутская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="32000000000">
+			<structure:Description xml:lang="ru">Кемеровская область - Кузбасс</structure:Description>
+		</structure:Code>
+		<structure:Code value="50000000000">
+			<structure:Description xml:lang="ru">Новосибирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="52000000000">
+			<structure:Description xml:lang="ru">Омская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="69000000000">
+			<structure:Description xml:lang="ru">Томская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="042">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ (с 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="81000000000">
+			<structure:Description xml:lang="ru">Республика Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="76000000000">
+			<structure:Description xml:lang="ru">Забайкальский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="98000000000">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="30000000000">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="05000000000">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="08000000000">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="10000000000">
+			<structure:Description xml:lang="ru">Амурская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="64000000000">
+			<structure:Description xml:lang="ru">Сахалинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="99000000000">
+			<structure:Description xml:lang="ru">Еврейская автономная область</structure:Description>
+		</structure:Code>
+		<structure:Code value="77000000000">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="14401000000">
+			<structure:Description xml:lang="ru">Белгород</structure:Description>
+		</structure:Code>
+		<structure:Code value="15401000000">
+			<structure:Description xml:lang="ru">Брянск</structure:Description>
+		</structure:Code>
+		<structure:Code value="17401000000">
+			<structure:Description xml:lang="ru">Владимир</structure:Description>
+		</structure:Code>
+		<structure:Code value="20401000000">
+			<structure:Description xml:lang="ru">Воронеж</structure:Description>
+		</structure:Code>
+		<structure:Code value="24401000000">
+			<structure:Description xml:lang="ru">Иваново</structure:Description>
+		</structure:Code>
+		<structure:Code value="29401000000">
+			<structure:Description xml:lang="ru">Калуга</structure:Description>
+		</structure:Code>
+		<structure:Code value="34401000000">
+			<structure:Description xml:lang="ru">Кострома</structure:Description>
+		</structure:Code>
+		<structure:Code value="38401000000">
+			<structure:Description xml:lang="ru">Курск</structure:Description>
+		</structure:Code>
+		<structure:Code value="42401000000">
+			<structure:Description xml:lang="ru">Липецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="61401000000">
+			<structure:Description xml:lang="ru">Рязань</structure:Description>
+		</structure:Code>
+		<structure:Code value="68401000000">
+			<structure:Description xml:lang="ru">Тамбов</structure:Description>
+		</structure:Code>
+		<structure:Code value="70401000000">
+			<structure:Description xml:lang="ru">Тула</structure:Description>
+		</structure:Code>
+		<structure:Code value="78401000000">
+			<structure:Description xml:lang="ru">Ярославль</structure:Description>
+		</structure:Code>
+		<structure:Code value="11401000000">
+			<structure:Description xml:lang="ru">Архангельск</structure:Description>
+		</structure:Code>
+		<structure:Code value="19401000000">
+			<structure:Description xml:lang="ru">Вологда</structure:Description>
+		</structure:Code>
+		<structure:Code value="27401000000">
+			<structure:Description xml:lang="ru">Калининград</structure:Description>
+		</structure:Code>
+		<structure:Code value="47401000000">
+			<structure:Description xml:lang="ru">Мурманск</structure:Description>
+		</structure:Code>
+		<structure:Code value="49401000000">
+			<structure:Description xml:lang="ru">Великий Новгород</structure:Description>
+		</structure:Code>
+		<structure:Code value="58401000000">
+			<structure:Description xml:lang="ru">Псков</structure:Description>
+		</structure:Code>
+		<structure:Code value="79401000000">
+			<structure:Description xml:lang="ru">Майкоп</structure:Description>
+		</structure:Code>
+		<structure:Code value="85401000000">
+			<structure:Description xml:lang="ru">Элиста</structure:Description>
+		</structure:Code>
+		<structure:Code value="35401000000">
+			<structure:Description xml:lang="ru">Симферополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="03401000000">
+			<structure:Description xml:lang="ru">Краснодар</structure:Description>
+		</structure:Code>
+		<structure:Code value="12401000000">
+			<structure:Description xml:lang="ru">Астрахань</structure:Description>
+		</structure:Code>
+		<structure:Code value="18401000000">
+			<structure:Description xml:lang="ru">Волгоград</structure:Description>
+		</structure:Code>
+		<structure:Code value="60401000000">
+			<structure:Description xml:lang="ru">Ростов-на-Дону</structure:Description>
+		</structure:Code>
+		<structure:Code value="82401000000">
+			<structure:Description xml:lang="ru">Махачкала</structure:Description>
+		</structure:Code>
+		<structure:Code value="90401000000">
+			<structure:Description xml:lang="ru">Владикавказ</structure:Description>
+		</structure:Code>
+		<structure:Code value="96401000000">
+			<structure:Description xml:lang="ru">Грозный</structure:Description>
+		</structure:Code>
+		<structure:Code value="07401000000">
+			<structure:Description xml:lang="ru">Ставрополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="80401000000">
+			<structure:Description xml:lang="ru">Уфа</structure:Description>
+		</structure:Code>
+		<structure:Code value="88401000000">
+			<structure:Description xml:lang="ru">Йошкар-Ола</structure:Description>
+		</structure:Code>
+		<structure:Code value="89401000000">
+			<structure:Description xml:lang="ru">Саранск</structure:Description>
+		</structure:Code>
+		<structure:Code value="92401000000">
+			<structure:Description xml:lang="ru">Казань</structure:Description>
+		</structure:Code>
+		<structure:Code value="94401000000">
+			<structure:Description xml:lang="ru">Ижевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="97401000000">
+			<structure:Description xml:lang="ru">Чебоксары</structure:Description>
+		</structure:Code>
+		<structure:Code value="57401000000">
+			<structure:Description xml:lang="ru">Пермь</structure:Description>
+		</structure:Code>
+		<structure:Code value="33401000000">
+			<structure:Description xml:lang="ru">Киров</structure:Description>
+		</structure:Code>
+		<structure:Code value="22401000000">
+			<structure:Description xml:lang="ru">Нижний Новгород</structure:Description>
+		</structure:Code>
+		<structure:Code value="53401000000">
+			<structure:Description xml:lang="ru">Оренбург</structure:Description>
+		</structure:Code>
+		<structure:Code value="56401000000">
+			<structure:Description xml:lang="ru">Пенза</structure:Description>
+		</structure:Code>
+		<structure:Code value="36401000000">
+			<structure:Description xml:lang="ru">Самара</structure:Description>
+		</structure:Code>
+		<structure:Code value="63401000000">
+			<structure:Description xml:lang="ru">Саратов</structure:Description>
+		</structure:Code>
+		<structure:Code value="73401000000">
+			<structure:Description xml:lang="ru">Ульяновск</structure:Description>
+		</structure:Code>
+		<structure:Code value="37401000000">
+			<structure:Description xml:lang="ru">Курган</structure:Description>
+		</structure:Code>
+		<structure:Code value="65401000000">
+			<structure:Description xml:lang="ru">Екатеринбург</structure:Description>
+		</structure:Code>
+		<structure:Code value="71401000000">
+			<structure:Description xml:lang="ru">Тюмень</structure:Description>
+		</structure:Code>
+		<structure:Code value="71131000000">
+			<structure:Description xml:lang="ru">Ханты-Мансийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="75401000000">
+			<structure:Description xml:lang="ru">Челябинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="84401000000">
+			<structure:Description xml:lang="ru">Горно-Алтайск</structure:Description>
+		</structure:Code>
+		<structure:Code value="81401000000">
+			<structure:Description xml:lang="ru">Улан-Удэ</structure:Description>
+		</structure:Code>
+		<structure:Code value="93401000000">
+			<structure:Description xml:lang="ru">Кызыл</structure:Description>
+		</structure:Code>
+		<structure:Code value="01401000000">
+			<structure:Description xml:lang="ru">Барнаул</structure:Description>
+		</structure:Code>
+		<structure:Code value="32401000000">
+			<structure:Description xml:lang="ru">Кемерово</structure:Description>
+		</structure:Code>
+		<structure:Code value="50401000000">
+			<structure:Description xml:lang="ru">Новосибирск</structure:Description>
+		</structure:Code>
+		<structure:Code value="52401000000">
+			<structure:Description xml:lang="ru">Омск</structure:Description>
+		</structure:Code>
+		<structure:Code value="69401000000">
+			<structure:Description xml:lang="ru">Томск</structure:Description>
+		</structure:Code>
+		<structure:Code value="98401000000">
+			<structure:Description xml:lang="ru">Якутск</structure:Description>
+		</structure:Code>
+		<structure:Code value="30401000000">
+			<structure:Description xml:lang="ru">Петропавловск-Камчатский</structure:Description>
+		</structure:Code>
+		<structure:Code value="08401000000">
+			<structure:Description xml:lang="ru">Хабаровск</structure:Description>
+		</structure:Code>
+		<structure:Code value="64401000000">
+			<structure:Description xml:lang="ru">Южно-Сахалинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="99401000000">
+			<structure:Description xml:lang="ru">Биробиджан</structure:Description>
+		</structure:Code>
+		<structure:Code value="54401000000">
+			<structure:Description xml:lang="ru">Орёл</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_OKFS">
+		<structure:Name xml:lang="ru">Классификатор форм собственности (ОКФС)</structure:Name>
+		<structure:Code value="199">
+			<structure:Description xml:lang="ru">ВСЕГО (по всем формам собственности)</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">РОССИЙСКАЯ СОБСТВЕННОСТЬ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">Государственная собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="14">
+			<structure:Description xml:lang="ru">Муниципальная собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="16">
+			<structure:Description xml:lang="ru">Частная собственность</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_mostep">
+		<structure:Name xml:lang="ru">Мощность источников теплоснабжения</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Когенерационных установок тепловой и электрической энергии мощностью 25 и более тыс кВт</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Когенерационных установок тепловой и электрической энергии мощностью менее 25 тыс кВт</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Котельных мощностью до 3 гигакал/ч</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">Котельных мощностью от 100 и выше гигакал/ч</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">Котельных мощностью от 20 до 100 гигакал/ч</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Котельных мощностью от 3 до 20 гигакал/ч</structure:Description>
+		</structure:Code>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">Прочих источников мощностью-всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">Электробойлерных мощностью-всего</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_mest">
+		<structure:Name xml:lang="ru">Тип поселения</structure:Name>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Города и поселки городского типа</structure:Description>
+		</structure:Code>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">Сельский населенный пункт</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="60015" name="Введено источников теплоснабжения">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - не охарактеризована" releases="25 апреля " next-release="25.04.2026"/>
+		</Periodicities>
+		<DataRange start="2019" end="2024"/>
+		<LastUpdate value="2025-04-28T11:16:21"/>
+		<Dimensions>
+			<Dimension value="s_OKATO" agencyID="1">
+				<Name xml:lang="ru">Классификатор объектов административно-территориального деления (ОКАТО)</Name>
+			</Dimension>
+			<Dimension value="s_OKFS" agencyID="1">
+				<Name xml:lang="ru">Классификатор форм собственности (ОКФС)</Name>
+			</Dimension>
+			<Dimension value="s_mostep" agencyID="1">
+				<Name xml:lang="ru">Мощность источников теплоснабжения</Name>
+			</Dimension>
+			<Dimension value="s_mest" agencyID="1">
+				<Name xml:lang="ru">Тип поселения</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показывается количество источников теплоснабжения (котельных, когенерационных установок, электробойлерных, прочих), введенных в эксплуатацию за отчетный год.  Официальная статистическая методология утверждена приказом Росстата от 10.09.2025 № 470."/>
+		<Organization value="Федеральная служба государственной статистики"/>
+		<Department value="Управление статистики строительства, инвестиций и жилищно-коммунального хозяйства"/>
+		<Allocations>
+			<Allocation id="1.11.3.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба государственной статистики / Жилищные условия населения, ход реформы ЖКХ /  Организации, осуществляющие деятельность в сфере теплоснабжения, водоснабжения и водоотведения</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value=" Статистические данные по Российской Федерации публикуются без учета статистической информации по Донецкой Народной Республике (ДНР), Луганской Народной Республике (ЛНР), Запорожской и Херсонской областям"/>
+		<Responsible>
+			<Name xml:lang="ru">Шадрин А.М.</Name>
+			<Contacts xml:lang="ru">(495) 607-47-61, 99326 shadrinam@rosstat.gov.ru</Contacts>
+		</Responsible>
+		<Forms>
+			<Form value="1-ТЕП">
+				<Name xml:lang="ru">Сведения о снабжении теплоэнергией</Name>
+			</Form>
+		</Forms>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1356"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="030"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="369"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="14000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="13"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="15000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="20"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="17000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="19"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="20000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="65"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="24000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="29000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="34000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="52"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="38000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="42000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="87"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="46000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="66"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="54000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="66000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="68000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="28000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="70000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="78000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="14"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="45000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="031"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="63"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="86000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="11000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="11001000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="19000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="27000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="18"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="41000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="15"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="47000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="49000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="58000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="40000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="17"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="040"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="180"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="85000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="11"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="35000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="23"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="03000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="22"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="12000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="36"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="18000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="60000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="77"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="67000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="038"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="41"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="82000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="83000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="90000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="14"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="96000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="07000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="14"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="033"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="338"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="80000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="67"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="88000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="89000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="92000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="42"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="94000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="12"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="97000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="57000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="55"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="33000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="22000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="14"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="53000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="19"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="56000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="36000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="63000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="51"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="73000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="43"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="034"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="72"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="37000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="18"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="65000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="11"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="71000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="32"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="71100000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="71140000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="71001000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="25"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="75000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="11"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="041"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="187"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="84000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="93000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="34"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="95000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="01000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="15"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="04000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="25000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="13"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="32000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="26"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="50000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="14"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="52000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="58"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="69000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="042"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="106"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="81000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="10"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="76000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="98000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="24"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="30000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="12"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="05000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="23"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="08000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="10000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="64000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="10"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="99000000000"/>
+			<generic:Value concept="s_mostep" value="1"/>
+			<generic:Value concept="s_mest" value="6"/>
+			<generic:Value concept="s_OKFS" value="199"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="9"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

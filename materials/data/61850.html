@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28345732</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:13:32</Prepared>
+	<Extracted>2025-12-08T17:13:32</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>17</DataSetAgency>
+	<DataSetID>2_12_P_19</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61850" name="Доля граждан, завершивших обучение, из числа отдельных категорий граждан, направленных на профессиональное обучение и дополнительное профессиональное образование">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Месячная - за период, нарастающим итогом с начала года" releases="на 6-й рабочий день после отчетного периода" next-release="08.01.2026"/>
+			<Periodicity value="Годовая - за период, нарастающим итогом с начала года" releases="на 10-й рабочий день после отчетного периода" next-release="12.01.2026"/>
+		</Periodicities>
+		<DataRange start="2021" end="2024"/>
+		<LastUpdate value="2025-04-16T18:28:10"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Приказ Минтруда России от 18.03.2021 N 129а (ред. от 31.03.2022) &quot;Об утверждении методики расчета показателя &quot;Доля завершивших обучение из числа граждан, ищущих работу и обратившихся в органы службы занятости, включая безработных граждан, а также граждан в возрасте 50-ти лет и старше, граждан предпенсионного возраста, женщин, находящихся в отпуске по уходу за ребенком в возрасте до трех лет, женщин, не состоящих в трудовых отношениях и имеющих детей дошкольного возраста, направленных на профессиональное обучение и дополнительное профессиональное образование&quot; федерального проекта &quot;Содействие занятости&quot; национального проекта &quot;Демография&quot;"/>
+		<Organization value="Федеральная служба по труду и занятости"/>
+		<Department value="Управление социальных гарантий, бюджетных процедур и финансирования"/>
+		<Allocations>
+			<Allocation id="2.12.P.19.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Демография» / Доля граждан, завершивших обучение, из числа отдельных категорий граждан, направленных на профессиональное обучение и дополнительное профессиональное образование</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="С 2022 года наименование показателя изменено сначала на &quot;Доля завершивших обучение из числа граждан в возрасте 50 лет и старше, граждан предпенсионного возраста, женщин, находящихся в отпуске по уходу за ребенком до достижения им возраста 3 лет, женщин, не состоящих в трудовых отношениях и имеющих детей дошкольного возраста в возрасте от 0 до 7 лет включительно, отдельных категорий молодежи в возрасте до 35 лет включительно (P2)&quot;, что утверждено распоряжением Правительства РФ от 06.05.2008 N 671-р  (ред. от 20.05.2022).  Приказом Минтруда России от 31.03.2022 N 195 внесены изменения в наименование показателя и методику его расчета. Наименование показателя - &quot;Доля завершивших обучение из числа отдельных категорий граждан, направленных на профессиональное обучение и дополнительное профессиональное образование&quot;.         "/>
+		<Responsible>
+			<Name xml:lang="ru">Торосова Эмилия Сергоевна</Name>
+			<Contacts xml:lang="ru">84954020397 torosovaes@rostrud.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="0"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="0"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="0,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="0,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="5,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="16"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="август"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="23,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="26,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="октябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="32,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="89,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="92,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="91,5"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

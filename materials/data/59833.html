@@ -1,0 +1,1689 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-30011009</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:45:47</Prepared>
+	<Extracted>2025-12-08T16:45:47</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>1</DataSetAgency>
+	<DataSetID>9470615</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="s_vozr">
+		<structure:Name xml:lang="ru">Возраст</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="138">
+			<structure:Description xml:lang="ru">15-19 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="185">
+			<structure:Description xml:lang="ru">20-24 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="186">
+			<structure:Description xml:lang="ru">25-29 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="187">
+			<structure:Description xml:lang="ru">30-34 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="188">
+			<structure:Description xml:lang="ru">35-39 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="189">
+			<structure:Description xml:lang="ru">40-44 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="190">
+			<structure:Description xml:lang="ru">45-49 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="140">
+			<structure:Description xml:lang="ru">50-54 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="141">
+			<structure:Description xml:lang="ru">55-59 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="142">
+			<structure:Description xml:lang="ru">60-64 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="242">
+			<structure:Description xml:lang="ru">65 и более</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_OKATO">
+		<structure:Name xml:lang="ru">Классификатор объектов административно-территориального деления (ОКАТО)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="643004.АГ">
+			<structure:Description xml:lang="ru">Российская Федерация без учета новых субъектов (с 01.01.2023)</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_wrempo">
+		<structure:Name xml:lang="ru">Продолжительность поиска работы</structure:Name>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">12 и более месяцев</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">6-12 месяца</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Менее 1 месяца</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">От 1 до 3 месяцев</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">От 3 до 6 месяцев</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="S_GRUP_2">
+		<structure:Name xml:lang="ru">Структура населения</structure:Name>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Женщины</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Мужчины</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="59833" name="Безработные по продолжительности поиска работы по полу и возрасту">
+		<Units>
+			<Unit value="тысяча человек"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - не охарактеризована" releases="27 марта" next-release="27.03.2026"/>
+		</Periodicities>
+		<DataRange start="2019" end="2024"/>
+		<LastUpdate value="2025-04-07T03:41:51"/>
+		<Dimensions>
+			<Dimension value="s_vozr" agencyID="1">
+				<Name xml:lang="ru">Возраст</Name>
+			</Dimension>
+			<Dimension value="s_OKATO" agencyID="1">
+				<Name xml:lang="ru">Классификатор объектов административно-территориального деления (ОКАТО)</Name>
+			</Dimension>
+			<Dimension value="s_wrempo" agencyID="1">
+				<Name xml:lang="ru">Продолжительность поиска работы</Name>
+			</Dimension>
+			<Dimension value="S_GRUP_2" agencyID="1">
+				<Name xml:lang="ru">Структура населения</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="&quot;Безработные в соответствии с определениями МОТ – лица в возрасте 15 лет и старше, которые в рассматриваемый период удовлетворяли одновременно следующим критериям:  - не имели работы (доходного занятия);  - занимались поиском работы в течение последних четырех недель, используя при этом любые способы;  - были готовы приступить к работе в течение обследуемой недели.  Продолжительность поиска работы (продолжительность безработицы) – это промежуток времени, в течение которого лицо в возрасте 15 лет и старше, будучи незанятым, ищет работу, используя при этом любые способы. По данным обследования рабочей силы приведена продолжительность незавершенной безработицы – время с момента начала поиска работы до момента фиксации безработицы в обследуемую неделю.  &quot;  "/>
+		<Organization value="Федеральная служба государственной статистики"/>
+		<Department value="Управление статистики труда"/>
+		<Allocations>
+			<Allocation id="2.10.25.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Официальная статистическая информация, предоставляемая в соответствии с вопросниками международных организаций / Вопросник &quot;Статус рабочей силы&quot;</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value=" Статистические данные по Российской Федерации публикуются без учета статистической информации по Донецкой Народной Республике (ДНР), Луганской Народной Республике (ЛНР), Запорожской и Херсонской областям"/>
+		<Responsible>
+			<Name xml:lang="ru">Эпштейн А.А.</Name>
+			<Contacts xml:lang="ru">(495) 568-00-42 (доб.99734) epshteinaa@rosstat.gov.ru</Contacts>
+		</Responsible>
+		<Forms>
+			<Form value="1-З">
+				<Name xml:lang="ru">Анкета выборочного обследования рабочей силы</Name>
+			</Form>
+		</Forms>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="6,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="13,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="15,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="9,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="35"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="48,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="55"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="70,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="63,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="55,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="66,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="30,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="61,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="55,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="66,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="52,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="26,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="56,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="54,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="51,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="40,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="18,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="37,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="35,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="43,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="39,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="13,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="31,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="29,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="46,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="37,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="14"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="25,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="27,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="47,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="35"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="9,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="25,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="22,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="23,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="17,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="7,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="15,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="14,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="14,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="4,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="4,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="7,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="4,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="6,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="4,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="1,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="3,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="2"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="2,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="5,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="11,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="15,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="16,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="138"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="11,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="49,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="63,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="61,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="88,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="185"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="76"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="56,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="52,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="37,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="72,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="186"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="66,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="48,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="53,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="24,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="63,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="187"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="53,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="46,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="40,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="21,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="49,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="188"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="40"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="48,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="40,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="20,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="35,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="189"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="31,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="43,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="38,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="14,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="31,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="190"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="31,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="52,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="37,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="14,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="29,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="140"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="29,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="55,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="34,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="10,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="26,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="141"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="29,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="13,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="8,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="3,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="9,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="142"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="7,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="3,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="1,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="4,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="S_GRUP_2" value="3"/>
+			<generic:Value concept="s_vozr" value="242"/>
+			<generic:Value concept="s_wrempo" value="8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="3,5"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

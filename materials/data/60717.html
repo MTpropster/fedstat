@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-30138101</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:43:40</Prepared>
+	<Extracted>2025-12-08T16:43:40</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>04.48.37.005.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="03_34">
+		<structure:Name xml:lang="ru">Сроки банковских операций_</structure:Name>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">на 1 день</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">от 2 до 7 дней</structure:Description>
+		</structure:Code>
+		<structure:Code value="40">
+			<structure:Description xml:lang="ru">от 8 до 30 дней</structure:Description>
+		</structure:Code>
+		<structure:Code value="80">
+			<structure:Description xml:lang="ru">от 31 до 90 дней</structure:Description>
+		</structure:Code>
+		<structure:Code value="90">
+			<structure:Description xml:lang="ru">от 91 до 180 дней</structure:Description>
+		</structure:Code>
+		<structure:Code value="100">
+			<structure:Description xml:lang="ru">от 181 до 1 года</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="03_38">
+		<structure:Name xml:lang="ru">Ставки межбанковского кредитного рынка</structure:Name>
+		<structure:Code value="130">
+			<structure:Description xml:lang="ru">Среднемесячные фактические ставки по кредитам, предоставленным московскими банками (MIACR)</structure:Description>
+		</structure:Code>
+		<structure:Code value="160">
+			<structure:Description xml:lang="ru">Среднемесячные фактические ставки по кредитам, предоставленным московскими банками (MIACR-IG)</structure:Description>
+		</structure:Code>
+		<structure:Code value="170">
+			<structure:Description xml:lang="ru">Среднемесячные фактические ставки по кредитам, предоставленным московскими банками (MIACR-B)</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="60717" name="Cреднемесячные фактические ставки по кредитам, предоставленным московскими банками в рублях (MIACR, MIACR-IG, MIACR-B)">
+		<Units>
+			<Unit value="процент годовых"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Месячная - за период" releases="до 20 числа второго месяца следующего за отчетным" next-release="19.11.2026"/>
+		</Periodicities>
+		<DataRange start="2018" end="2025"/>
+		<LastUpdate value="2025-11-19T11:09:31"/>
+		<Dimensions>
+			<Dimension value="03_34" agencyID="48">
+				<Name xml:lang="ru">Сроки банковских операций_</Name>
+			</Dimension>
+			<Dimension value="03_38" agencyID="48">
+				<Name xml:lang="ru">Ставки межбанковского кредитного рынка</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Среднемесячные фактические ставки по кредитам, предоставленным московскими банками(MIACR,MIACR-IGиMIACR-B) рассчитываются как средние арифметические за месяц от дневных средневзвешенных значений ставок MIACR, MIACR-IG и MIACR-B соответственно."/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики и управления данными"/>
+		<Allocations>
+			<Allocation id="48.37.">
+				<Name xml:lang="ru">По федеральному плану статработ / Центральный банк Российской Федерации / Статистический бюллетень Банка России</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Нуриманова И.Ф.; Андронов Н.С.</Name>
+			<Contacts xml:lang="ru">(495)771 99 99 (доб. 1-65-68, 1-64-88)  e-mail f701@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_34" value="20"/>
+			<generic:Value concept="03_38" value="130"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент годовых"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="6,04"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_34" value="20"/>
+			<generic:Value concept="03_38" value="130"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент годовых"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="5,94"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_34" value="20"/>
+			<generic:Value concept="03_38" value="130"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент годовых"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="5,79"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_34" value="20"/>
+			<generic:Value concept="03_38" value="130"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент годовых"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="5,99"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_34" value="20"/>
+			<generic:Value concept="03_38" value="130"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент годовых"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="5,47"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_34" value="20"/>
+			<generic:Value concept="03_38" value="130"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент годовых"/>
+			<generic:Value concept="PERIOD" value="июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="4,99"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_34" value="20"/>
+			<generic:Value concept="03_38" value="130"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент годовых"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="4,23"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

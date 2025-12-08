@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-29905137</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:47:33</Prepared>
+	<Extracted>2025-12-08T16:47:33</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>36</DataSetAgency>
+	<DataSetID>2.10.93.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="gd">
+		<structure:Name xml:lang="ru">Государственный долг и другие условные обязательства государства</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Государственный долг (по национальной методологии)</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Долг по гарантиям сектора государственного управления</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Долг сектора государственного управления</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="60550" name="Государственный долг и другие условные долговые обязательства">
+		<Units>
+			<Unit value="миллион рублей"/>
+			<Unit value="миллион долларов США"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - на первый день месяца следующего за отчетным кварталом" releases="на 40-й день после отчетного периода" next-release="09.02.2026"/>
+			<Periodicity value="Годовая - на первый день месяца следующего за отчетным кварталом" releases="на 90-й день после отчетного периода" next-release="21.11.2026"/>
+		</Periodicities>
+		<DataRange start="2019" end="2025"/>
+		<LastUpdate value="2025-11-21T12:00:39"/>
+		<Dimensions>
+			<Dimension value="gd" agencyID="36">
+				<Name xml:lang="ru">Государственный долг и другие условные обязательства государства</Name>
+			</Dimension>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="см. ст. 6, 98 Бюджетного кодекса Российской Федерации и Решение Коллегии Евразийской экономической комиссии от 25 июня 2013 г. № 144 &quot;О методике расчета макроэкономических показателей, определяющих устойчивость экономического развития государств-членов Евразийского экономического союза&quot;"/>
+		<Organization value="Министерство финансов Российской Федерации"/>
+		<Department value="Департамент государственного долга и государственных финансовых активов"/>
+		<Allocations>
+			<Allocation id="2.10.93.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Официальная статистическая информация, предоставляемая в соответствии с вопросниками международных организаций / Форматы F12.10.04 и F12.10.01 &quot;Государственный долг и другие условные долговые обязательства государства&quot;</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Гуторова Н.В.</Name>
+			<Contacts xml:lang="ru">8 (495) 983 38 88 (0485) Nataliia.Gutorova@minfin.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="gd" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="I квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="14542389,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="gd" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="I полугодие"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="14743475,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="gd" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="9 месяцев"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="16415592,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="gd" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="IV квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="18940402,1"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

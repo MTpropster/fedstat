@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-30314056</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:40:44</Prepared>
+	<Extracted>2025-12-08T16:40:44</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>18</DataSetAgency>
+	<DataSetID>2.12.D6.2.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62096" name="Доля граждан, являющихся пользователями единого портала государственных и муниципальных услуг (функций) и использующих сервисы подписания документов единого портала государственных и муниципальных услуг (функций) при получении государственных и коммерческих услуг (сервисов), от общего количества пользователей единого портала государственных и муниципальных услуг (функций)">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Месячная - на конец отчетного месяца" releases="8-й рабочий день месяца, следующего за отчетным периодом" next-release="05.12.2026"/>
+		</Periodicities>
+		<DataRange start="2021" end="2024"/>
+		<LastUpdate value="2024-12-05T23:18:28"/>
+		<Dimensions>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показатель рассчитывается по формуле:   ДЭП= (КУНЭП_ЕСИА +КУКЭП_ЕСИА)/Кпольз_ЕПГУ × 100,   где ДЭП - доля граждан, являющихся пользователями ЕПГУ и использующих сервисы подписания документов ЕПГУ при получении государственных и коммерческих услуг (сервисов), от общего количества пользователей ЕПГУ (процентов);  КУНЭП_ЕСИА – количество граждан (из числа учтенных в компоненте Кпольз_ЕПГУ), воспользовавшихся хотя бы один раз усиленной неквалифицированной электронной подписью при получении государственных, муниципальных и коммерческих услуг (сервисов) (за исключением тех пользователей, которые учтены в компоненте КУКЭП_ЕСИА, во избежание двойного счета), по состоянию на конец отчетного месяца (человек);  КУКЭП_ЕСИА – количество граждан (из числа учтенных в компоненте Кпольз_ЕПГУ), воспользовавшихся на ЕПГУ хотя бы один раз усиленной квалифицированной электронной подписью при получении государственных, муниципальных и коммерческих услуг (сервисов), по состоянию на конец отчетного месяца (человек);  Кпольз_ЕПГУ – количество граждан в возрасте от 14 лет, зарегистрированных на ЕПГУ и имеющих подтвержденную учетную запись в ЕСИА, авторизовавшихся в ЕСИА хотя бы один раз, по состоянию на конец отчетного месяца (человек).   "/>
+		<Organization value="Министерство цифрового развития, связи и массовых коммуникаций Российской Федерации"/>
+		<Department value=""/>
+		<Allocations>
+			<Allocation id="2.12.D6.2">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальная программа «Цифровая экономика Российской Федерации» / Федеральный проект «Цифровое государственное управление» / Доля граждан, являющихся пользователями единого портала государственных и муниципальных услуг (функций) и использующих сервисы подписания документов единого портала государственных и муниципальных услуг (функций) при получении государственных и коммерческих услуг (сервисов), от общего количества пользователей единого портала государственных и муниципальных услуг (функций)</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Приказ Минцифры России от 31.01.2023 № 71 &quot;Об утверждении методик расчета показателей федеральных проектов национальной программы «Цифровая экономика Российской Федерации» и внесении изменений в некоторые приказы Министерства цифрового развития, связи и массовых коммуникаций Российской Федерации об утверждении методик расчета показателей федеральных проектов национальной программы «Цифровая экономика Российской Федерации»&quot;"/>
+		<Responsible>
+			<Name xml:lang="ru">Каштанова Полина Алексеевна</Name>
+			<Contacts xml:lang="ru">+7 (495) 771-80-00,  доб. 43727 p.kashtanova@digital.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="0,3"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

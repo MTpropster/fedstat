@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28102942</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:17:35</Prepared>
+	<Extracted>2025-12-08T17:17:35</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>10</DataSetAgency>
+	<DataSetID>2.11.9.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="PRD">
+		<structure:Name xml:lang="ru">Количество исполнительных производств о взыскании алиментов</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Количество исполнительных производств о взыскании алиментов, не оконченных на конец отчетного периода</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Количество исполнительных производств о взыскании алиментов, не оконченных на начало отчетного периода</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Разница значений количества исполнительных производств о взыскании алиментов, не оконченных на конец отчетного периода и количества исполнительных производств о взыскании алиментов, не оконченных на начало отчетного периода</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="60959" name="Количество исполнительных производств о взыскании алиментов, не оконченных на конец отчетного периода, не больше значения исполнительных производств на начало отчетного периода">
+		<Units>
+			<Unit value="тысяча единиц"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="15 апреля " next-release="13.02.2026"/>
+		</Periodicities>
+		<DataRange start="2020" end="2024"/>
+		<LastUpdate value="2025-02-13T11:55:22"/>
+		<Dimensions>
+			<Dimension value="PRD" agencyID="10">
+				<Name xml:lang="ru">Количество исполнительных производств о взыскании алиментов</Name>
+			</Dimension>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показатель считается выполненным при условии, если разница значения &quot;Количество исполнительных производств о взыскании алиментов, не оконченных на конец отчетного периода&quot; и &quot;Количество исполнительных производств о взыскании алиментов, не оконченных на начало отчетного периода&quot; имеет отрицательное значение"/>
+		<Organization value="Федеральная служба судебных приставов"/>
+		<Department value=""/>
+		<Allocations>
+			<Allocation id="2.11.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели, характеризующие ход выполнения мероприятий, проводимых в рамках Десятилетия детства</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Ковалева Юлия Владимировна</Name>
+			<Contacts xml:lang="ru">8 (495) 870 94 86 stat@fssp.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+			<generic:Value concept="PRD" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча единиц"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="791,7"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

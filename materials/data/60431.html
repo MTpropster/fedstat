@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-30113563</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:44:05</Prepared>
+	<Extracted>2025-12-08T16:44:05</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>2.8.53.3</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="8.10.2_4">
+		<structure:Name xml:lang="ru">Возраст</structure:Name>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">18-20</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">21-25</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">26-30</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">31-35</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">36-40</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">41-45</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">46-50</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">51-55</structure:Description>
+		</structure:Code>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">56-60</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">61-65</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">66-70</structure:Description>
+		</structure:Code>
+		<structure:Code value="12">
+			<structure:Description xml:lang="ru">71 и более</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="8.10.2_5">
+		<structure:Name xml:lang="ru">Материальное положение</structure:Name>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Нам не всегда хватает денег даже на еду</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">У нас достаточно денег на еду, но купить одежду для нас – серьезная проблема</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Нам хватает на еду и одежду, но для покупки импортного холодильника или стиральной машины-автомат, нам пришлось бы копить или брать в долг / кредит</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">В случае необходимости, мы можем легко купить основную бытовую технику и без привлечения заемных средств, но машина для нас – непозволительная роскошь</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">Мы можем позволить себе очень многое, но в ближайшем будущем не смогли бы самостоятельно накопить даже на однокомнатную квартиру</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">На автомобиль денег хватает</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">У нас нет никаких финансовых затруднений. При необходимости мы сможем купить квартиру или дом</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="8.10.2_2">
+		<structure:Name xml:lang="ru">Основной род занятий</structure:Name>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Работаю по найму</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Предприниматель, самозанятый</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Пенсионер (в т.ч. по инвалидности)</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">Нахожусь на пенсии и работаю</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">Нахожусь на пенсии, в т.ч. по инвалидности, и не работаю</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Учащийся, студент</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Временно не работаю, безработный</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">Не работаю - безработный или потерял работу</structure:Description>
+		</structure:Code>
+		<structure:Code value="12">
+			<structure:Description xml:lang="ru">Не работаю и не ищу работу</structure:Description>
+		</structure:Code>
+		<structure:Code value="13">
+			<structure:Description xml:lang="ru">Не работаю, но ищу работу</structure:Description>
+		</structure:Code>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">Занят домашним хозяйством, нахожусь в декретном отпуске, отпуске по уходу за ребенком</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">Другое основное занятие</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">Не работаю по другим причинам</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="8.10.2_3">
+		<structure:Name xml:lang="ru">Пол</structure:Name>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Мужской</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Женский</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="8.10.2_1">
+		<structure:Name xml:lang="ru">Тип населенного пункта</structure:Name>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Москва и Санкт-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Москва</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Город 1 млн чел. и более (включая Санкт-Петербург)</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">Город 1 млн чел. и более (без Санкт-Петербурга)</structure:Description>
+		</structure:Code>
+		<structure:Code value="13">
+			<structure:Description xml:lang="ru">Города с населением 1 млн. чел. и более (кроме Москвы и Санкт-Петербурга)</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">Город от 500 тыс. до 1 млн чел.</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Город 500-950 тыс. чел.</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Город 100-500 тыс. чел.</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">Город менее 100 тыс. чел.</structure:Description>
+		</structure:Code>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">Город 50-100 тыс. чел.</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">Город до 50 тыс. чел. и ПГТ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">ПГТ, село</structure:Description>
+		</structure:Code>
+		<structure:Code value="12">
+			<structure:Description xml:lang="ru">Село</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="8.10.2_6">
+		<structure:Name xml:lang="ru">Уровень образования</structure:Name>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Начальное или незаконченное среднее (9 и менее классов школы)</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Общеобразовательное среднее (10-11 классов школы)</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Профессиональное среднее или среднее техническое (ПТУ, техникум, колледж)</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">Начальное профессиональное (ПТУ, лицей и т.п.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">Среднее специальное (ССУЗ, колледж, техникум, медицинское училище и т.п.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">Среднее специальное / среднее техническое</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Незаконченное высшее (не менее 3 курсов, но без получения диплома)</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Высшее</structure:Description>
+		</structure:Code>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">Наличие ученой степени</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="60431" name="Доля взрослого населения (от 18 лет и старше), использующего не менее одного открытого счета физического лица в банке (кредитной организации) (8.10.2)">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - на конец отчетного года" releases="31 июля" next-release="31.07.2026"/>
+		</Periodicities>
+		<DataRange start="2015" end="2024"/>
+		<LastUpdate value="2025-07-07T16:04:50"/>
+		<Dimensions>
+			<Dimension value="8.10.2_4" agencyID="48">
+				<Name xml:lang="ru">Возраст</Name>
+			</Dimension>
+			<Dimension value="8.10.2_5" agencyID="48">
+				<Name xml:lang="ru">Материальное положение</Name>
+			</Dimension>
+			<Dimension value="8.10.2_2" agencyID="48">
+				<Name xml:lang="ru">Основной род занятий</Name>
+			</Dimension>
+			<Dimension value="8.10.2_3" agencyID="48">
+				<Name xml:lang="ru">Пол</Name>
+			</Dimension>
+			<Dimension value="8.10.2_1" agencyID="48">
+				<Name xml:lang="ru">Тип населенного пункта</Name>
+			</Dimension>
+			<Dimension value="8.10.2_6" agencyID="48">
+				<Name xml:lang="ru">Уровень образования</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="«Для показателя 2.8.53 опросные периоды соответствуют последним 12 месяцам до опроса в октябре-ноябре 2015 года («2014», за 2014 год), опроса в мае-июне 2016 года («2015»), опроса в апреле-мае 2017 года («2016»), опроса в апреле-мае 2018 года («2017»), опроса в мае-июне 2019 года («2018»)», опроса в мае 2020 года («2019»), опроса в мае 2021 года («2020»), опроса в мае 2022 года («2021»), опроса в июле 2023 года («2022»), опроса в мае 2024 года («2023») и опроса в июне 2025 года («2024»). Данные за 2015-2018, 2020 и 2023 годы получены в рамках замера индикаторов финансовой доступности Банка России, за 2019, 2021-2022 и 2024 годы - в рамках исследования инфляционных ожиданий и потребительских настроений населения. Разбивка относительно социально-демографических характеристик соответствуют опросному инструментарию соответствующего года опроса.»    "/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики"/>
+		<Allocations>
+			<Allocation id="2.8.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели достижения целей устойчивого развития Российской Федерации</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Источником информации для расчета значения показателя является опрос взрослого населения (от 18 лет и старше), проводимый по заказу Банка России.    "/>
+		<Responsible>
+			<Name xml:lang="ru">Сорокина О.С.</Name>
+			<Contacts xml:lang="ru">+7 (495)771-99-99 (доб. 7-44-96) sorokinaos@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="0"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="86,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="1"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="94,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="2"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="89,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="3"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="95,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="4"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="96,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="5"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="92"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="6"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="92,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="7"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="82,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="8"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="87,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="9"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="89,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="10"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="87,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="11"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="78,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="8.10.2_4" value="12"/>
+			<generic:Value concept="8.10.2_5" value="0"/>
+			<generic:Value concept="8.10.2_2" value="0"/>
+			<generic:Value concept="8.10.2_3" value="0"/>
+			<generic:Value concept="8.10.2_1" value="0"/>
+			<generic:Value concept="8.10.2_6" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="64,1"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

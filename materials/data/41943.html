@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-30085932</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:44:32</Prepared>
+	<Extracted>2025-12-08T16:44:32</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>33</DataSetAgency>
+	<DataSetID>33.11.1.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="interval">
+		<structure:Name xml:lang="ru">Справочник по видам интервалов</structure:Name>
+		<structure:Code value="before 5">
+			<structure:Description xml:lang="ru">до 5 лет включительно</structure:Description>
+		</structure:Code>
+		<structure:Code value="over 15 before 30">
+			<structure:Description xml:lang="ru">свыше 15 до 30 лет включительно</structure:Description>
+		</structure:Code>
+		<structure:Code value="over 30">
+			<structure:Description xml:lang="ru">свыше 30 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="over 5 till 15">
+			<structure:Description xml:lang="ru">свыше 5 до 15 лет включительно</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="41943" name="Количество воздушных судов по времени эксплуатации">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - для субъектов Российской Федерации" releases="на 30-й рабочий день после отчетного периода" next-release="11.02.2026"/>
+		</Periodicities>
+		<DataRange start="2018" end="2024"/>
+		<LastUpdate value="2025-04-21T11:33:31"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+			<Dimension value="interval" agencyID="33">
+				<Name xml:lang="ru">Справочник по видам интервалов</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Сведения о&amp;nbsp;общем количестве&amp;nbsp;воздушных судов в разрезе прошедшего&amp;nbsp;времни эксплуатации."/>
+		<Organization value="Федеральное агентство воздушного транспорта"/>
+		<Department value="УЭиПР"/>
+		<Allocations>
+			<Allocation id="33.11.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральное агентство воздушного транспорта / Информация о парке воздушных судов по времени эксплуатации</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Данные по показателю сводятся из представляемых авиапредприятиями данных по форме федерального государственного статистического наблюдения 34-ГА &quot;Сведения календарном времени самолетов и вертолетов&quot;."/>
+		<Responsible>
+			<Name xml:lang="ru">Шевченко Евгений Ильич</Name>
+			<Contacts xml:lang="ru">8-495-645-85-55 Shevchenko_EI@scaa.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="interval" value="before 5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="210"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

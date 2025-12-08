@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28418015</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:12:20</Prepared>
+	<Extracted>2025-12-08T17:12:20</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>16</DataSetAgency>
+	<DataSetID>16.13.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="rpn018">
+		<structure:Name xml:lang="ru">виды исследований</structure:Name>
+		<structure:Code value="01">
+			<structure:Description xml:lang="ru">по санитарно-химическим показателям</structure:Description>
+		</structure:Code>
+		<structure:Code value="02">
+			<structure:Description xml:lang="ru">на наличие ГМО</structure:Description>
+		</structure:Code>
+		<structure:Code value="21">
+			<structure:Description xml:lang="ru">по физико-химическим показателям</structure:Description>
+		</structure:Code>
+		<structure:Code value="03">
+			<structure:Description xml:lang="ru">по микробиологическим показателям</structure:Description>
+		</structure:Code>
+		<structure:Code value="04">
+			<structure:Description xml:lang="ru">на антибиотики</structure:Description>
+		</structure:Code>
+		<structure:Code value="05">
+			<structure:Description xml:lang="ru">по паразитологическим показателям</structure:Description>
+		</structure:Code>
+		<structure:Code value="07">
+			<structure:Description xml:lang="ru">на радиоактивные вещества</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="rpn020">
+		<structure:Name xml:lang="ru">виды пищевой продукции</structure:Name>
+		<structure:Code value="01">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="02">
+			<structure:Description xml:lang="ru">мясо и мясные продукты</structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">птица, яйца и продукты их переработки (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="04">
+			<structure:Description xml:lang="ru">молоко, молочные продукты</structure:Description>
+		</structure:Code>
+		<structure:Code value="05">
+			<structure:Description xml:lang="ru">масложировая продукция (до 2012 г., с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="33">
+			<structure:Description xml:lang="ru">рыба, нерыбные объекты промысла и продукты, вырабатываемые из них (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="64">
+			<structure:Description xml:lang="ru">икра рыбы (с 2022 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="07">
+			<structure:Description xml:lang="ru">кулинарные изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="08">
+			<structure:Description xml:lang="ru">кулинарные изделия, вырабатываемые по нетрадиционной технологии</structure:Description>
+		</structure:Code>
+		<structure:Code value="45">
+			<structure:Description xml:lang="ru">продукция предприятий общественного питания (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="34">
+			<structure:Description xml:lang="ru">кулинарные изделия цехов и предприятий общественного         питания, реализующих свою продукцию через торговую сеть (в том числе из кулинарных изделий) (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="49">
+			<structure:Description xml:lang="ru">хлебобулочные изделия (с 2016 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">мукомольно-крупяные изделия (до 2012 г., с 2016 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">сахар</structure:Description>
+		</structure:Code>
+		<structure:Code value="36">
+			<structure:Description xml:lang="ru">кондитерские изделия (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="37">
+			<structure:Description xml:lang="ru">кремовые кондитерские изделия (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="38">
+			<structure:Description xml:lang="ru">плодоовощная продукция - всего (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="46">
+			<structure:Description xml:lang="ru">Овощи (в том числе из плодоовощной продукции) (с 2014 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="13">
+			<structure:Description xml:lang="ru">картофель (в том числе из овощей)</structure:Description>
+		</structure:Code>
+		<structure:Code value="14">
+			<structure:Description xml:lang="ru">бахчевые культуры (в том числе из плодоовощной продукции)</structure:Description>
+		</structure:Code>
+		<structure:Code value="47">
+			<structure:Description xml:lang="ru">столовая зелень (в том числе из плодоовощной продукции) (с 2014 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="15">
+			<structure:Description xml:lang="ru">плоды (до 2012 г., с 2022 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="16">
+			<structure:Description xml:lang="ru">ягоды (до 2012 г., с 2022 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="40">
+			<structure:Description xml:lang="ru">плоды и ягоды (2013-2021 гг.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="18">
+			<structure:Description xml:lang="ru">грибы</structure:Description>
+		</structure:Code>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">безалкогольные напитки</structure:Description>
+		</structure:Code>
+		<structure:Code value="42">
+			<structure:Description xml:lang="ru">соки, нектары, сокосодержащие напитки (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="22">
+			<structure:Description xml:lang="ru">алкогольные напитки (в том числе пиво)</structure:Description>
+		</structure:Code>
+		<structure:Code value="65">
+			<structure:Description xml:lang="ru">вино</structure:Description>
+		</structure:Code>
+		<structure:Code value="43">
+			<structure:Description xml:lang="ru">пиво (в том числе из алкогольных напитков)</structure:Description>
+		</structure:Code>
+		<structure:Code value="23">
+			<structure:Description xml:lang="ru">мед и продукты пчеловодства</structure:Description>
+		</structure:Code>
+		<structure:Code value="24">
+			<structure:Description xml:lang="ru">продукты детского питания</structure:Description>
+		</structure:Code>
+		<structure:Code value="56">
+			<structure:Description xml:lang="ru">продукты детского питания для детей 0-3 лет (с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="57">
+			<structure:Description xml:lang="ru">продукты детского питания для детей 3-6 лет (с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="58">
+			<structure:Description xml:lang="ru">продукты детского питания для детей 6 лет и старше (с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="25">
+			<structure:Description xml:lang="ru">консервы - всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="53">
+			<structure:Description xml:lang="ru">консервы молочные</structure:Description>
+		</structure:Code>
+		<structure:Code value="51">
+			<structure:Description xml:lang="ru">консервы мясные</structure:Description>
+		</structure:Code>
+		<structure:Code value="60">
+			<structure:Description xml:lang="ru">консервы мясорастительные (с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="52">
+			<structure:Description xml:lang="ru">консервы овощные</structure:Description>
+		</structure:Code>
+		<structure:Code value="59">
+			<structure:Description xml:lang="ru">консервы плодово-ягодные (с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="50">
+			<structure:Description xml:lang="ru">консервы рыбные</structure:Description>
+		</structure:Code>
+		<structure:Code value="54">
+			<structure:Description xml:lang="ru">пресервы рыбные</structure:Description>
+		</structure:Code>
+		<structure:Code value="66">
+			<structure:Description xml:lang="ru">икра рыбы (с 2022 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="44">
+			<structure:Description xml:lang="ru">зерно (семена) (с 2013 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="27">
+			<structure:Description xml:lang="ru">минеральные воды</structure:Description>
+		</structure:Code>
+		<structure:Code value="28">
+			<structure:Description xml:lang="ru">биологически активные добавки к пище</structure:Description>
+		</structure:Code>
+		<structure:Code value="48">
+			<structure:Description xml:lang="ru">соль</structure:Description>
+		</structure:Code>
+		<structure:Code value="55">
+			<structure:Description xml:lang="ru">вода, расфасованная в емкости (с 2017 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="61">
+			<structure:Description xml:lang="ru">продукция для питания спортсменов, беременных и кормящих женщин (с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="62">
+			<structure:Description xml:lang="ru">продукция лечебного и профилактического диетического питания (с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="63">
+			<structure:Description xml:lang="ru">пищевые добавки, ароматизаторы, технологические вспомогательные средства (с 2019 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">прочие пищевые продукты и продовольственное сырье</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="rpn021">
+		<structure:Name xml:lang="ru">происхождение продукции</structure:Name>
+		<structure:Code value="01">
+			<structure:Description xml:lang="ru">всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="02">
+			<structure:Description xml:lang="ru">из них импортируемые</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="okato">
+		<structure:Name xml:lang="ru">Территории</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">Центральный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="14000000">
+			<structure:Description xml:lang="ru">Белгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="15000000">
+			<structure:Description xml:lang="ru">Брянская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="17000000">
+			<structure:Description xml:lang="ru">Владимирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="20000000">
+			<structure:Description xml:lang="ru">Воронежская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="24000000">
+			<structure:Description xml:lang="ru">Ивановская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="29000000">
+			<structure:Description xml:lang="ru">Калужская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="34000000">
+			<structure:Description xml:lang="ru">Костромская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="38000000">
+			<structure:Description xml:lang="ru">Курская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="42000000">
+			<structure:Description xml:lang="ru">Липецкая область</structure:Description>
+		</structure:Code>
+		<structure:Code value="46000000">
+			<structure:Description xml:lang="ru">Московская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="54000000">
+			<structure:Description xml:lang="ru">Орловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="61000000">
+			<structure:Description xml:lang="ru">Рязанская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="66000000">
+			<structure:Description xml:lang="ru">Смоленская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="68000000">
+			<structure:Description xml:lang="ru">Тамбовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="28000000">
+			<structure:Description xml:lang="ru">Тверская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="70000000">
+			<structure:Description xml:lang="ru">Тульская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="78000000">
+			<structure:Description xml:lang="ru">Ярославская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="45000000">
+			<structure:Description xml:lang="ru">г. Москва</structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="86000000">
+			<structure:Description xml:lang="ru">Республика Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="87000000">
+			<structure:Description xml:lang="ru">Республика Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="11000000">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11100000">
+			<structure:Description xml:lang="ru">Ненецкий автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="19000000">
+			<structure:Description xml:lang="ru">Вологодская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="27000000">
+			<structure:Description xml:lang="ru">Калининградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="41000000">
+			<structure:Description xml:lang="ru">Ленинградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="47000000">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="49000000">
+			<structure:Description xml:lang="ru">Новгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="58000000">
+			<structure:Description xml:lang="ru">Псковская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="40000000">
+			<structure:Description xml:lang="ru">г.Санкт-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="46">
+			<structure:Description xml:lang="ru">Южный федеральный округ (с 2016 г.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="79000000">
+			<structure:Description xml:lang="ru">Республика Адыгея</structure:Description>
+		</structure:Code>
+		<structure:Code value="85000000">
+			<structure:Description xml:lang="ru">Республика Калмыкия</structure:Description>
+		</structure:Code>
+		<structure:Code value="43">
+			<structure:Description xml:lang="ru">Республика Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="3000000">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="12000000">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="18000000">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="60000000">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="44">
+			<structure:Description xml:lang="ru">г. Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="38">
+			<structure:Description xml:lang="ru">Северо-Кавказский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="82000000">
+			<structure:Description xml:lang="ru">Республика Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="26000000">
+			<structure:Description xml:lang="ru">Республика Ингушетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="83000000">
+			<structure:Description xml:lang="ru">Кабардино-Балкарская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="91000000">
+			<structure:Description xml:lang="ru">Карачаево-Черкесская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="90000000">
+			<structure:Description xml:lang="ru">Республика Северная Осетия – Алания</structure:Description>
+		</structure:Code>
+		<structure:Code value="96000000">
+			<structure:Description xml:lang="ru">Чеченская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="7000000">
+			<structure:Description xml:lang="ru">Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="33">
+			<structure:Description xml:lang="ru">Приволжский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="80000000">
+			<structure:Description xml:lang="ru">Республика Башкортостан</structure:Description>
+		</structure:Code>
+		<structure:Code value="88000000">
+			<structure:Description xml:lang="ru">Республика Марий Эл</structure:Description>
+		</structure:Code>
+		<structure:Code value="89000000">
+			<structure:Description xml:lang="ru">Республика Мордовия</structure:Description>
+		</structure:Code>
+		<structure:Code value="92000000">
+			<structure:Description xml:lang="ru">Республика Татарстан (Татарстан)</structure:Description>
+		</structure:Code>
+		<structure:Code value="94000000">
+			<structure:Description xml:lang="ru">Удмуртская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="97000000">
+			<structure:Description xml:lang="ru">Чувашская Республика – Чувашия</structure:Description>
+		</structure:Code>
+		<structure:Code value="57000000">
+			<structure:Description xml:lang="ru">Пермский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="33000000">
+			<structure:Description xml:lang="ru">Кировская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="22000000">
+			<structure:Description xml:lang="ru">Нижегородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="53000000">
+			<structure:Description xml:lang="ru">Оренбургская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="56000000">
+			<structure:Description xml:lang="ru">Пензенская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="36000000">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="63000000">
+			<structure:Description xml:lang="ru">Саратовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="73000000">
+			<structure:Description xml:lang="ru">Ульяновская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="34">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="37000000">
+			<structure:Description xml:lang="ru">Курганская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="65000000">
+			<structure:Description xml:lang="ru">Свердловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71000000">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71100000">
+			<structure:Description xml:lang="ru">Ханты-Мансийский автономный округ – Югра</structure:Description>
+		</structure:Code>
+		<structure:Code value="71140000">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="75000000">
+			<structure:Description xml:lang="ru">Челябинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="35">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="84000000">
+			<structure:Description xml:lang="ru">Республика Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="93000000">
+			<structure:Description xml:lang="ru">Республика Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="95000000">
+			<structure:Description xml:lang="ru">Республика Хакасия</structure:Description>
+		</structure:Code>
+		<structure:Code value="1000000">
+			<structure:Description xml:lang="ru">Алтайский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="4000000">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="25000000">
+			<structure:Description xml:lang="ru">Иркутская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="32000000">
+			<structure:Description xml:lang="ru">Кемеровская область - Кузбасс</structure:Description>
+		</structure:Code>
+		<structure:Code value="50000000">
+			<structure:Description xml:lang="ru">Новосибирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="52000000">
+			<structure:Description xml:lang="ru">Омская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="69000000">
+			<structure:Description xml:lang="ru">Томская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="36">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="81000000">
+			<structure:Description xml:lang="ru">Республика Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="98000000">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="76000000">
+			<structure:Description xml:lang="ru">Забайкальский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="30000000">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="5000000">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="8000000">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="10000000">
+			<structure:Description xml:lang="ru">Амурская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="44000000">
+			<structure:Description xml:lang="ru">Магаданская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="64000000">
+			<structure:Description xml:lang="ru">Сахалинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="99000000">
+			<structure:Description xml:lang="ru">Еврейская автономная область</structure:Description>
+		</structure:Code>
+		<structure:Code value="77000000">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="40">
+			<structure:Description xml:lang="ru">по железнодорожному транспорту</structure:Description>
+		</structure:Code>
+		<structure:Code value="41">
+			<structure:Description xml:lang="ru">ФБУЗ ФЦГиЭ Роспотребнадзора</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="60730" name="Доля исследованных проб продовольственного сырья и пищевых продуктов, не соответствующих санитарно-эпидемиологическим требованиям">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за отчетный год" releases="25 марта" next-release="25.03.2026"/>
+		</Periodicities>
+		<DataRange start="2020" end="2024"/>
+		<LastUpdate value="2025-03-25T16:48:12"/>
+		<Dimensions>
+			<Dimension value="okato" agencyID="16">
+				<Name xml:lang="ru">Территории</Name>
+			</Dimension>
+			<Dimension value="rpn018" agencyID="16">
+				<Name xml:lang="ru">виды исследований</Name>
+			</Dimension>
+			<Dimension value="rpn020" agencyID="16">
+				<Name xml:lang="ru">виды пищевой продукции</Name>
+			</Dimension>
+			<Dimension value="rpn021" agencyID="16">
+				<Name xml:lang="ru">происхождение продукции</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показатель отражает процентное отношение проб пищевой продукции, не соответствующих санитарно-эпидемиологическим требованиям, к числу исследованных проб"/>
+		<Organization value="Федеральная служба по надзору в сфере защиты прав потребителей и благополучия человека"/>
+		<Department value="Отдел организации и обеспечения контрольно-надзорной деятельности Управления организации контрольно-надзорной деятельности и оказания государственных услуг"/>
+		<Allocations>
+			<Allocation id="16.06.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба по надзору в сфере защиты прав потребителей и благополучия человека / Информация о санитарном состоянии субъекта Российской Федерации</Name>
+			</Allocation>
+			<Allocation id="16.13.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба по надзору в сфере защиты прав потребителей и благополучия человека / Информация о качестве и безопасности пищевых продуктов, материалов и изделий, контактирующих с пищевыми продуктами</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Глушакова Елена Николаевна</Name>
+			<Contacts xml:lang="ru">(495) 633-13-57 доб. 138 glushakovaen@fcgie.ru</Contacts>
+		</Responsible>
+		<Forms>
+			<Form value="18">
+				<Name xml:lang="ru">Сведения о санитарном состоянии субъекта Российской Федерации</Name>
+			</Form>
+		</Forms>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="rpn018" value="01"/>
+			<generic:Value concept="rpn020" value="01"/>
+			<generic:Value concept="rpn021" value="01"/>
+			<generic:Value concept="okato" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="0,3969"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

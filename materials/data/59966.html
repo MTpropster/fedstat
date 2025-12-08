@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28066302</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:18:12</Prepared>
+	<Extracted>2025-12-08T17:18:12</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>55</DataSetAgency>
+	<DataSetID>2.12.E.1.8</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="59966" name="Место Российской Федерации в исследовании PISA по направлению читательская грамотность">
+		<Units>
+			<Unit value="место"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="1 раз в год - за год" releases="30 декабря" next-release="30.12.2026"/>
+		</Periodicities>
+		<DataRange start="2018" end="2024"/>
+		<LastUpdate value="2025-01-29T12:50:19"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Методика утверждена приказом Рособрнадзора от 27.12.2019 № 1747 и находится на сайте Росстата (gks.ru) в сборнике: «Методики расчета показателей национальных и федеральных проектов (программ), реализуемых в рамках исполнения Указа Президента Российской Федерации от 7 мая 2018 г. № 204 &quot;О национальных целях и стратегических задачах развития Российской Федерации на период до 2024 года&quot;»"/>
+		<Organization value="Федеральная служба по надзору в сфере образования и науки"/>
+		<Department value=""/>
+		<Allocations>
+			<Allocation id="2.12.E.1. ">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Образование» / Средневзвешенный результат Российской Федерации в группе международных исследований, место Российской Федерации (не ниже) (E1)</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Обрушников Константин Сергеевич</Name>
+			<Contacts xml:lang="ru">84956086974 obrushnikov@obrnadzor.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="место"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="31"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

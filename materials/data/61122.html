@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28426019</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:12:12</Prepared>
+	<Extracted>2025-12-08T17:12:12</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>22</DataSetAgency>
+	<DataSetID>2.12.S.10.5.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61122" name="Место Российской Федерации в мире по присутствию университетов в топ–500 глобальных рейтингов университетов">
+		<Units>
+			<Unit value="место"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - в отчетном году" releases="10 декабря" next-release="10.12.2026"/>
+			<Periodicity value="Месячная - в отчетном месяце" releases="5-го числа месяца, следующего за отчетным" next-release="13.01.2026"/>
+		</Periodicities>
+		<DataRange start="2020" end="2024"/>
+		<LastUpdate value="2025-01-13T12:37:32"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="M_(Топ-500)^РФ=РАНГрф(СОРТУ(М)),   где:  M_(Топ-500)^РФ – место Российской Федерации в мире по присутствию университетов в топ–500 глобальных рейтингов университетов. Для каждой страны определяется количество университетов, входящих в глобальные рейтинги университетов (ARWU, THE, QS). Полученный список стран   с соответствующим количеством университетов ранжируется по убыванию количества университетов. Место Российской Федерации считается равным номеру позиции, занимаемой Российской Федерацией в полученном списке.  М – множество, элементами которого является количество университетов без дублирования, входящих в институциональные рейтинги  "/>
+		<Organization value="Министерство науки и высшего образования Российской Федерации"/>
+		<Allocations>
+			<Allocation id="2.12.S.10. ">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Наука и университеты»  / Место Российской Федерации по объему научных исследований и разработок, в том числе за счет создания эффективной системы высшего образования</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Банников Алексей Юрьевич</Name>
+			<Contacts xml:lang="ru">84955471324 (3521) bannikovay@minobrnauki.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="место"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="12"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

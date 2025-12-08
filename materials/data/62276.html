@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-30136173</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:43:42</Prepared>
+	<Extracted>2025-12-08T16:43:42</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>2.8.115.15</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62276" name="Внешний долг Российской Федерации  по состоянию на конец отчетного года (млн. долларов США)">
+		<Units>
+			<Unit value="миллион долларов США"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - на отчетную дату" releases="через 4 месяца после отчетного периода" next-release="19.09.2026"/>
+		</Periodicities>
+		<DataRange start="1993" end="2024"/>
+		<LastUpdate value="2025-09-19T11:51:48"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="В соответствии с международной методологией внешний долг на отчетную дату представляет собой непогашенную сумму текущих безусловных обязательств резидентов Российской Федерации перед нерезидентами в виде основного долга и начисленных на отчетную дату процентов, подлежащих погашению в будущем.    Понятие резидентной принадлежности в статистике внешнего долга соответствует РПБ6: институциональная единица является резидентом Российской Федерации, если экономическая территория Российской Федерации является центром ее преобладающего экономического интереса. Институциональные единицы объединяются в институциональные секторы.    Статистика внешнего долга охватывает все виды задолженности всех секторов экономики перед нерезидентами, независимо от того, в какой валюте номинирована эта задолженность, и формы ее погашения. В статистику внешнего долга также включаются данные о просроченной задолженности, которая учитывается вместе с тем финансовым инструментом, по которому она возникла.    Ключевой характеристикой долга является безусловное обязательство должника осуществить выплату основного долга и процентов, поэтому внешний долг не включает гарантии, открытые кредитные линии и прочие условные обязательства, а также инструменты участия в капитале. Исключением являются привилегированные акции, принадлежащие нерезидентам, которые классифицируются в качестве компонента внешнего долга и включаются в долговые ценные бумаги. Позиции по производным финансовым инструментам не учитываются в данных по внешнему долгу.  "/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики"/>
+		<Allocations>
+			<Allocation id="2.8.115.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели достижения целей устойчивого развития Российской Федерации / Единый набор контрольных макроэкономических показателей (17.13.1)индекс потребительских цен (годовое изменение, процентов)</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Истратова О.Э.</Name>
+			<Contacts xml:lang="ru">- -</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="488414,78"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

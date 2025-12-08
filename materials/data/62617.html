@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24585502</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:13</Prepared>
+	<Extracted>2025-12-08T18:16:13</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>75</DataSetAgency>
+	<DataSetID>EMISS_75.03</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="PFR_VSD">
+		<structure:Name xml:lang="ru">Виды социальных доплат к пенсии</structure:Name>
+		<structure:Code value="fsd">
+			<structure:Description xml:lang="ru">Федеральная социальная доплата к пенсии</structure:Description>
+		</structure:Code>
+		<structure:Code value="rsd">
+			<structure:Description xml:lang="ru">Региональная социальная доплата к пенсии</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="mОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО (межведомственный)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">Центральный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="140000000001">
+			<structure:Description xml:lang="ru">Белгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="150000000001">
+			<structure:Description xml:lang="ru">Брянская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="170000000001">
+			<structure:Description xml:lang="ru">Владимирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="200000000001">
+			<structure:Description xml:lang="ru">Воронежская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="240000000001">
+			<structure:Description xml:lang="ru">Ивановская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="290000000001">
+			<structure:Description xml:lang="ru">Калужская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="340000000001">
+			<structure:Description xml:lang="ru">Костромская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="380000000001">
+			<structure:Description xml:lang="ru">Курская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="420000000001">
+			<structure:Description xml:lang="ru">Липецкая область</structure:Description>
+		</structure:Code>
+		<structure:Code value="460000000001">
+			<structure:Description xml:lang="ru">Московская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="540000000001">
+			<structure:Description xml:lang="ru">Орловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="610000000001">
+			<structure:Description xml:lang="ru">Рязанская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="660000000001">
+			<structure:Description xml:lang="ru">Смоленская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="680000000001">
+			<structure:Description xml:lang="ru">Тамбовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="280000000001">
+			<structure:Description xml:lang="ru">Тверская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="700000000001">
+			<structure:Description xml:lang="ru">Тульская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="780000000001">
+			<structure:Description xml:lang="ru">Ярославская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="450000000001">
+			<structure:Description xml:lang="ru">г. Москва </structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="860000000001">
+			<structure:Description xml:lang="ru">Республика Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="870000000001">
+			<structure:Description xml:lang="ru">Республика Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="110000000001">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="111000000001">
+			<structure:Description xml:lang="ru">Ненецкий автономный округ (Архангельская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="190000000001">
+			<structure:Description xml:lang="ru">Вологодская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="270000000001">
+			<structure:Description xml:lang="ru">Калининградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="410000000001">
+			<structure:Description xml:lang="ru">Ленинградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="470000000001">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="490000000001">
+			<structure:Description xml:lang="ru">Новгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="580000000001">
+			<structure:Description xml:lang="ru">Псковская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="400000000001">
+			<structure:Description xml:lang="ru">г. Санкт-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="37N">
+			<structure:Description xml:lang="ru">Южный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="790000000001">
+			<structure:Description xml:lang="ru">Республика Адыгея </structure:Description>
+		</structure:Code>
+		<structure:Code value="850000000001">
+			<structure:Description xml:lang="ru">Республика Калмыкия</structure:Description>
+		</structure:Code>
+		<structure:Code value="35000000000">
+			<structure:Description xml:lang="ru">Республика Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="030000000001">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="120000000001">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="180000000001">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="600000000001">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="67000000000">
+			<structure:Description xml:lang="ru">г. Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="38">
+			<structure:Description xml:lang="ru">Северо-Кавказский федеральный округ </structure:Description>
+		</structure:Code>
+		<structure:Code value="820000000001">
+			<structure:Description xml:lang="ru">Республика Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="260000000001">
+			<structure:Description xml:lang="ru">Республика Ингушетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="830000000001">
+			<structure:Description xml:lang="ru">Кабардино-Балкарская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="910000000001">
+			<structure:Description xml:lang="ru">Карачаево-Черкесская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="900000000001">
+			<structure:Description xml:lang="ru">Республика Северная Осетия - Алания</structure:Description>
+		</structure:Code>
+		<structure:Code value="960000000001">
+			<structure:Description xml:lang="ru">Чеченская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="070000000001">
+			<structure:Description xml:lang="ru">Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="33">
+			<structure:Description xml:lang="ru">Приволжский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="800000000001">
+			<structure:Description xml:lang="ru">Республика Башкортостан</structure:Description>
+		</structure:Code>
+		<structure:Code value="880000000001">
+			<structure:Description xml:lang="ru">Республика Марий Эл</structure:Description>
+		</structure:Code>
+		<structure:Code value="890000000001">
+			<structure:Description xml:lang="ru">Республика Мордовия</structure:Description>
+		</structure:Code>
+		<structure:Code value="920000000001">
+			<structure:Description xml:lang="ru">Республика Татарстан (Татарстан)</structure:Description>
+		</structure:Code>
+		<structure:Code value="940000000001">
+			<structure:Description xml:lang="ru">Удмуртская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="970000000001">
+			<structure:Description xml:lang="ru">Чувашская Республика - Чувашия</structure:Description>
+		</structure:Code>
+		<structure:Code value="570000000001">
+			<structure:Description xml:lang="ru">Пермский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="330000000001">
+			<structure:Description xml:lang="ru">Кировская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="220000000001">
+			<structure:Description xml:lang="ru">Нижегородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="530000000001">
+			<structure:Description xml:lang="ru">Оренбургская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="560000000001">
+			<structure:Description xml:lang="ru">Пензенская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="360000000001">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="630000000001">
+			<structure:Description xml:lang="ru">Саратовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="730000000001">
+			<structure:Description xml:lang="ru">Ульяновская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="34">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="370000000001">
+			<structure:Description xml:lang="ru">Курганская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="650000000001">
+			<structure:Description xml:lang="ru">Свердловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="710000000001">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="711000000001">
+			<structure:Description xml:lang="ru">Ханты-Мансийский автономный округ - Югра (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="711400000001">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий автономный округ (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="750000000001">
+			<structure:Description xml:lang="ru">Челябинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="35">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ (до 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="36">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный окру (до 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="55">
+			<structure:Description xml:lang="ru">г. Байконур</structure:Description>
+		</structure:Code>
+		<structure:Code value="810000000001">
+			<structure:Description xml:lang="ru">Республика Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="980000000001">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="760000000001">
+			<structure:Description xml:lang="ru">Забайкальский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="300000000001">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="050000000001">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="080000000001">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="100000000001">
+			<structure:Description xml:lang="ru">Амурская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="440000000001">
+			<structure:Description xml:lang="ru">Магаданская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="640000000001">
+			<structure:Description xml:lang="ru">Сахалинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="990000000001">
+			<structure:Description xml:lang="ru">Еврейская автономная область</structure:Description>
+		</structure:Code>
+		<structure:Code value="770000000001">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="840000000001">
+			<structure:Description xml:lang="ru">Республика Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="930000000001">
+			<structure:Description xml:lang="ru">Республика Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="950000000001">
+			<structure:Description xml:lang="ru">Республика Хакасия</structure:Description>
+		</structure:Code>
+		<structure:Code value="010000000001">
+			<structure:Description xml:lang="ru">Алтайский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="040000000001">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="250000000001">
+			<structure:Description xml:lang="ru">Иркутская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="320000000001">
+			<structure:Description xml:lang="ru">Кемеровская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="500000000001">
+			<structure:Description xml:lang="ru">Новосибирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="520000000001">
+			<structure:Description xml:lang="ru">Омская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="690000000001">
+			<structure:Description xml:lang="ru">Томская область</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62617" name="Численность пенсионеров, состоящих на учете в системе Фонда пенсионного и социального страхования Российской Федерации и получающих социальные доплаты к пенсии в целях доведения уровня материального обеспечения пенсионера до величины прожиточного минимума пенсионера (в том числе федеральные и региональные)">
+		<Units>
+			<Unit value="человек"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за отчетный год" releases="27 марта" next-release="27.03.2026"/>
+		</Periodicities>
+		<DataRange start="2021" end="2024"/>
+		<LastUpdate value="2025-03-19T09:35:43"/>
+		<Dimensions>
+			<Dimension value="PFR_VSD" agencyID="75">
+				<Name xml:lang="ru">Виды социальных доплат к пенсии</Name>
+			</Dimension>
+			<Dimension value="mОКАТО">
+				<Name xml:lang="ru">ОКАТО (межведомственный)</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Методика расчета показателя  «Численность пенсионеров, состоящих на учете в системе   Фонда пенсионного и социального страхования Российской Федерации   и получающих социальные доплаты к пенсии в целях доведения уровня материального обеспечения пенсионера до величины прожиточного минимума пенсионера (в том числе федеральные и региональные)»          I. Общие положения   1. Настоящая методика применяется для расчета показателя «Численность пенсионеров, состоящих на учете в системе Фонда пенсионного и социального страхования фонда Российской Федерации и получающих социальные доплаты   к пенсии в целях доведения уровня материального обеспечения пенсионера   до величины прожиточного минимума пенсионера (в том числе федеральные и региональные)» (далее – Показатель).   2. Показатель используется для формирования официальной статистической информации в целях ведения мониторинга доведения уровня материального обеспечения пенсионера до величины прожиточного минимума пенсионера и характеризует численность пенсионеров, получающих социальные доплаты к пенсии.          Единица измерения Показателя - человек.   3. Субъектом официального статистического учета, ответственным   за формирование и предоставление (распространение) информации   по Показателю, является Фонд пенсионного и социального страхования Российской Федерации .    4. Показатель формируется с годовой периодичностью в целом по Российской Федерации, субъектам Российской Федерации и федеральным округам по состоянию на 31 декабря отчетного года и представляется не позднее 27 марта года, следующего за отчетным.   II. Основные понятия   5. Федеральная социальная доплата к пенсии (далее – ФСД) – выплата, устанавливаемая неработающему пенсионеру территориальными органами Фонда пенсионного и социального страхования Российской Федерации в случае, если общая сумма его материального обеспечения, определенная в соответствии   с частями 2 и 3 статьи 12.1 Федерального закона от 17 июля 1999 г. № 178-ФЗ   «О государственной социальной помощи», не достигает величины прожиточного минимума пенсионера, установленной в соответствии с пунктом 3 статьи 4 Федерального закона от 24 октября 1997 г. № 134-ФЗ «О прожиточном минимуме в Российской Федерации» в субъекте Российской Федерации по месту его жительства или месту его пребывания, не превышающей величину прожиточного минимума пенсионера в целом по Российской Федерации.           ФСД устанавливается в таком размере, чтобы указанная общая сумма его материального обеспечения с учетом данной доплаты достигла величины прожиточного минимума пенсионера, установленной в субъекте Российской Федерации.          6. Региональная социальная доплата к пенсии (далее – РСД) – выплата, устанавливаемая неработающему пенсионеру уполномоченным органом исполнительной власти субъекта Российской Федерации в случае, если общая сумма его материального обеспечения, определенная в соответствии с частями 2 и 3 статьи 12.1 Федерального закона от 17 июля 1999 г. № 178-ФЗ   «О государственной социальной помощи», не достигает величины прожиточного минимума пенсионера, установленной в соответствии с пунктом 3 статьи 4 Федерального закона от 24 октября 1997 г. № 134-ФЗ «О прожиточном минимуме в Российской Федерации» в субъекте Российской Федерации по месту его жительства или по месту его пребывания, превышающей величину прожиточного минимума пенсионера в целом по Российской Федерации.          РСД устанавливается в таком размере, чтобы указанная общая сумма его материального обеспечения с учетом данной доплаты достигла величины прожиточного минимума пенсионера, установленной в данном субъекте Российской Федерации.   III. Источники информации   7. Источником информации для формирования Показателя являются данные Информационно-аналитической подсистемы Автоматизированной информационной системы Пенсионного фонда Российской Федерации-2 (АИС ПФР-2) .   IV. Алгоритм расчета   8. Показатель рассчитывается за отчетный год по Российской Федерации / субъекту Российской Федерации / федеральному округу по формуле:  Ч_СДП = Ч_ФСД + Ч_РСД, где:  Ч_СДП – численность пенсионеров, которым установлена социальная доплата   к пенсии по состоянию на 31 декабря отчетного года в Российской Федерации / субъекте Российской Федерации / федеральном округе, человек;   Ч_ФСД – численность пенсионеров, которым установлена ФСД по состоянию на 31 декабря отчетного года в Российской Федерации / субъекте Российской Федерации / федеральном округе, человек;  Ч_РСД – численность пенсионеров, которым установлена РСД по состоянию на 31 декабря отчетного года в Российской Федерации / субъекте Российской Федерации / федеральном округе, человек;  Ч_ФСД –  рассчитывается по следующей формуле:  Ч_ФСД = ОЧ_ФСД - Ч_ФСДп,  где:  ОЧ_ФСД – общая численность пенсионеров, которым установлена ФСД   по состоянию на 31 декабря отчетного года в Российской Федерации / субъекте Российской Федерации / федеральном округе, человек;  Ч_ФСДп – численность пенсионеров, которым выплата ФСД по состоянию   на 31 декабря отчетного года приостановлена в Российской Федерации/субъекте Российской Федерации/федеральном округе, человек.  Ч_РСД –  рассчитывается по следующей формуле:  Ч_РСД = ОЧ_РСД - Ч_РСДп,  где:  ОЧ_РСД – общая численность пенсионеров, которым установлена РСД   по состоянию на 31 декабря отчетного года в Российской Федерации / субъекте Российской Федерации / федеральном округе, человек;  Ч_РСДп – численность пенсионеров, которым выплата РСД по состоянию   на 31 декабря отчетного года приостановлена в Российской Федерации / субъекте Российской Федерации / федеральном округе, человек.  "/>
+		<Organization value="Фонд пенсионного и социального страхования Российской Федерации"/>
+		<Department value="Департамент социальных выплат"/>
+		<Allocations>
+			<Allocation id="75.03.">
+				<Name xml:lang="ru">По федеральному плану статработ / Фонд пенсионного и социального страхования Российской Федерации / Информация о социальных доплатах к пенсии в целях доведения уровня материального обеспечения пенсионера до величины прожиточного минимума пенсионера </Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Показатель отражает сведения о численности пенсионеров, состоящих на учете в системе Фонда пенсионного и социального страхования Российской Федерации и получающих социальные доплаты к пенсии в целях доведения уровня материального обеспечения пенсионера до величины прожиточного минимума пенсионера (в том числе федеральные и региональные) по Российской Федерации, по субъектам Российской Федерации, федеральным округам "/>
+		<Responsible>
+			<Name xml:lang="ru">Том Юлия Анатольевна</Name>
+			<Contacts xml:lang="ru">4959864780(2812) UTom@100.pfr.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PFR_VSD" value="fsd"/>
+			<generic:Value concept="mОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="2761319"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PFR_VSD" value="fsd"/>
+			<generic:Value concept="mОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="2934056"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

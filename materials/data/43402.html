@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24347587</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:20:11</Prepared>
+	<Extracted>2025-12-08T18:20:11</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>36</DataSetAgency>
+	<DataSetID>36_13101</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="36.12.">
+		<structure:Name xml:lang="ru">2 Справочник 36.12.</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Справочная информация </structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="43402" name="Количество аудиторских организаций, к которым приняты меры дисциплинарного воздействия">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - с начала отчетного года" releases="31 июля" next-release="31.07.2026"/>
+		</Periodicities>
+		<DataRange start="2012" end="2024"/>
+		<LastUpdate value="2025-06-05T13:58:29"/>
+		<Dimensions>
+			<Dimension value="36.12." agencyID="36">
+				<Name xml:lang="ru">2 Справочник 36.12.</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Во исполнении Федерального плана статистических работ, утвержденного распоряжением Правительства Российской Федерации от 6 мая 2008 г. № 671-р, сбор и обобщение статистической информации о деятельности саморегулируемых организаций аудиторов осуществляет Минфин России на основе представленных саморегулируемыми организациями аудиторов отчетов по форме федерального статистического наблюдения № 3-аудит &amp;laquo;Сведения о деятельности саморегулируемой организации аудиторов&amp;raquo;, утвержденной приказом Росстата от 23 ноября 2013 г. № 615."/>
+		<Organization value="Министерство финансов Российской Федерации"/>
+		<Department value="Департамент регулирования бухгалтерского учета, финансовой отчетности и аудиторской деятельности"/>
+		<Allocations>
+			<Allocation id="36.13.">
+				<Name xml:lang="ru">По федеральному плану статработ / Министерство финансов Российской Федерации / Информация о деятельности саморегулируемых организаций аудиторов </Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Лагунцов И.А.</Name>
+			<Contacts xml:lang="ru">(495) 913-11-11 (0792) Ivan.Laguntcov@minfin.ru</Contacts>
+		</Responsible>
+		<Forms>
+			<Form value="3-аудит">
+				<Name xml:lang="ru">Сведения о деятельности саморегулируемой организации аудиторов</Name>
+			</Form>
+		</Forms>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="36.12." value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2012</generic:Time>
+			<generic:ObsValue value="43"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="36.12." value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2013</generic:Time>
+			<generic:ObsValue value="87"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

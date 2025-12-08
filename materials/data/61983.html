@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-29002746</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:02:35</Prepared>
+	<Extracted>2025-12-08T17:02:35</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>30</DataSetAgency>
+	<DataSetID>2.12.T.11.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61983" name="Годовая минимальная допустимая эффективность мер поддержки экспорта в АПК (T2)">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="15 марта" next-release="15.03.2026"/>
+		</Periodicities>
+		<DataRange start="2021" end="2024"/>
+		<LastUpdate value="2025-01-17T15:20:19"/>
+		<Dimensions>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показатель рассчитывается по формуле:  K_апк(n) =(V1 прод(n)+V2 прод(n)+⋯+Vi прод(n))/(S1с (n)+S2с(n)+⋯+Siс(n)) ≥K_min⁡(n)), где:  V1 прод(n)+V2 прод(n)+ ... +Vi прод(n) – объем продукции, поставленной в отчетном году с использованием инструментов поддержки* в АПК;  S1с(n)+S2с(n) +⋯+ Siс(n) – фактический объем средств, предоставленных в соответствующем году в целях реализации инструментов поддержки в АПК;  K_min⁡(n)  – годовая минимальная допустимая эффективность мер поддержки экспорта в АПК, установленная в соответствии с федеральным проектом «Экспорт продукции АПК» национального проекта «Международная кооперация и экспорт», со следующими значениями:  на 2022 год – 6,0;  на 2023 год – 9,0;  на 2024 год – 9,0.  * Под инструментами поддержки в целях применения данной методологии понимаются мероприятия федерального проекта «Экспорт продукции АПК», результатами по которым является наращивание объемов производства (выпуска, реализации, отгрузок, поставок) новой продукции АПК, коды   ТН ВЭД ЕАЭС которой учитываются при расчете объема экспорта продукции агропромышленного комплекса в сопоставимых ценах."/>
+		<Organization value="Министерство сельского хозяйства Российской Федерации"/>
+		<Department value="Департамент международного сотрудничества и развития экспорта продукции АПК (Депсотрудничество)"/>
+		<Allocations>
+			<Allocation id="2.12.T.11.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Международная кооперация и экспорт» / Минимальная годовая средняя эффективность мер поддержки по федеральному проекту &quot;Экспорт продукции АПК&quot; (T2)</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Шамсиев Артур Айратович</Name>
+			<Contacts xml:lang="ru">+7 960 031 74 70 a.shamsiev@mcx.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="7,95"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="0"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="9,94"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="9,01"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

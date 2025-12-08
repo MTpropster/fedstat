@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24581960</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:16</Prepared>
+	<Extracted>2025-12-08T18:16:16</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>03.2.8.53</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="58367" name="Доля взрослого населения (от 18 лет и старше), использующего не менее одного открытого счета физического лица в банке (кредитной организации) (8.10.2)">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - на конец отчетного года" releases="31 июля" next-release="31.07.2026"/>
+		</Periodicities>
+		<DataRange start="2014" end="2024"/>
+		<LastUpdate value="2025-07-07T16:02:21"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="«Для показателя 2.8.53 опросные периоды соответствуют последним 12 месяцам до опроса в октябре-ноябре 2015 года («2014», за 2014 год), опроса в мае-июне 2016 года («2015»), опроса в апреле-мае 2017 года («2016»), опроса в апреле-мае 2018 года («2017»), опроса в мае-июне 2019 года («2018»)», опроса в мае 2020 года («2019»), опроса в мае 2021 года («2020»), опроса в мае 2022 года («2021»), опроса в июле 2023 года («2022»), опроса в мае 2024 года («2023») и опроса в июне 2025 года («2024»). Данные за 2015-2018, 2020 и 2023 годы получены в рамках замера индикаторов финансовой доступности Банка России, за 2019, 2021-2022 и 2024 годы - в рамках исследования инфляционных ожиданий и потребительских настроений населения. Разбивка относительно социально-демографических характеристик соответствуют опросному инструментарию соответствующего года опроса.»    "/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики"/>
+		<Allocations>
+			<Allocation id="2.8.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели достижения целей устойчивого развития Российской Федерации</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Источником информации для расчета значения показателя является опрос взрослого населения (от 18 лет и старше), проводимый по заказу Банка России.    "/>
+		<Responsible>
+			<Name xml:lang="ru">Сорокина О.С.</Name>
+			<Contacts xml:lang="ru">0000 sorokinaos@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="89,4"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

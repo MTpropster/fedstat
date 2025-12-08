@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-29976182</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:46:22</Prepared>
+	<Extracted>2025-12-08T16:46:22</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>32</DataSetAgency>
+	<DataSetID>D32_2</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="mОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО (межведомственный)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="44472" name="Количество проверенных хозяйствующих субъектов, имеющих удостоверения допуска">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="2 раза в год - за 1 полугодие" releases="4 августа" next-release="04.08.2026"/>
+			<Periodicity value="2 раза в год - за год" releases="12 февраля" next-release="12.02.2026"/>
+		</Periodicities>
+		<DataRange start="2017" end="2025"/>
+		<LastUpdate value="2025-07-30T15:54:19"/>
+		<Dimensions>
+			<Dimension value="mОКАТО">
+				<Name xml:lang="ru">ОКАТО (межведомственный)</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Указывается количество проверенных хозяйствующих субъектов, имеющих удостоверения допуска к осуществлению международных автомобильных перевозок"/>
+		<Organization value="Федеральная служба по надзору в сфере транспорта"/>
+		<Department value="Управление государственного автомобильного и дорожного надзора"/>
+		<Allocations>
+			<Allocation id="32.11.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба по надзору в сфере транспорта / Допуск российских перевозчиков к осуществлению международных автомобильных перевозок</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Жданов В.А.</Name>
+			<Contacts xml:lang="ru">499 231 58 99 zhdanov_VA@rostransnadzor.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="0"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

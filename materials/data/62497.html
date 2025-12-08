@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24591288</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:07</Prepared>
+	<Extracted>2025-12-08T18:16:07</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>75</DataSetAgency>
+	<DataSetID>EMISS_75.04.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="PFR_OVG">
+		<structure:Name xml:lang="ru">Основные возрастные группы</structure:Name>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Всего по основным возрастным группам</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Дети в возрасте до 18 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Дети в возрасте 0-7 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Дети в возрасте 8-17 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">Трудоспособного возраста</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">В возрасте 18-30 лет</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Мужчины в возрасте 31-59 лет, женщины в возрасте 31-54 года</structure:Description>
+		</structure:Code>
+		<structure:Code value="6.1">
+			<structure:Description xml:lang="ru">Мужчины в возрасте 31-63 лет, женщины в возрасте 31-58 года</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Старше трудоспособного возраста</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="PFR_POL">
+		<structure:Name xml:lang="ru">Пол</structure:Name>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Оба пола</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Мужчины</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Женщины</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62497" name="Численность инвалидов по полу, возрасту по Российской Федерации">
+		<Units>
+			<Unit value="человек"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="15 марта" next-release="15.03.2026"/>
+		</Periodicities>
+		<DataRange start="2021" end="2024"/>
+		<LastUpdate value="2025-03-25T17:50:55"/>
+		<Dimensions>
+			<Dimension value="PFR_OVG" agencyID="75">
+				<Name xml:lang="ru">Основные возрастные группы</Name>
+			</Dimension>
+			<Dimension value="PFR_POL" agencyID="75">
+				<Name xml:lang="ru">Пол</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Методика расчета показателя   «Общая численность инвалидов (взрослых и детей)»   Общие положения   Настоящая методика применяется для расчета показателя «Общая численность инвалидов (взрослых и детей)» (далее – Показатель).   Показатель используется для формирования официальной статистической информации в целях ведения мониторинга экономических потерь от смертности, заболеваемости и инвалидизации населения с разбивкой по одногодичным возрастным группам, полу и группе инвалидности и характеризует общую численность инвалидов (взрослых и детей) по возрастным группам, полу и группе инвалидности.  Единица измерения показателя  человек.   Субъектом официального статистического учета, ответственным   за формирование и предоставление (распространение) информации   по Показателю, является Фонд пенсионного и социального страхования Российской Федерации .    Показатель формируется с годовой периодичностью в целом   по Российской Федерации, субъектам Российской Федерации и федеральным округам, по одногодичным возрастным группам, полу, группам инвалидности   на 31 декабря отчетного года и предоставляется не позднее 15 марта года, следующего за отчетным.    Основные понятия    Инвалиды  лица, имеющие нарушение здоровья со стойким расстройством функций организма, обусловленное заболеваниями, последствиями травм или дефектами, приводящее к ограничению жизнедеятельности и вызывающее необходимость его социальной защиты.   В зависимости от степени расстройства функций организма лицам, признанным инвалидами, устанавливается группа инвалидности  .   Дети-инвалиды – лица в возрасте до 18 лет, которым устанавливается категория «ребенок-инвалид»3.   Инвалиды трудоспособного возраста и старше трудоспособного возраста  инвалиды в возрасте от 18 лет до достижения возраста и достигшие возраста соответственно, дающего право на страховую пенсию по старости в соответствии с законодательством. При расчете учитывается часть 1 статьи 8 Федерального закона от 28 декабря 2013 г. № 400-ФЗ «О страховых пенсиях» (далее – Закон   № 400-ФЗ), в которой указан возраст выхода на страховую пенсию по старости   с учетом положений, предусмотренных приложением 6 Закона № 400-ФЗ.      Источник информации   Источником Информации для расчета Показателя является федеральная государственная информационная система «Федеральный реестр инвалидов»  .     Алгоритм расчета показателя   Расчет Показателя в целом по Российской Федерации / субъекту Российской Федерации осуществляется по формуле:    S_числ=S_(I группы)+S_(II группы)+S_(III группы)+S_(дети-инвалиды) , где:  S_числ  общая численность инвалидов (взрослых и детей) в Российской Федерации / субъекте Российской Федерации / федеральном округе в отчетном году, человек;  SI группы  численность инвалидов I группы, имеющих действующую инвалидность на отчетную дату и состоящих на учете в системе обязательного пенсионного страхования в Российской Федерации / субъекте Российской Федерации / федеральном округе в отчетном году, человек;  SII группы  численность инвалидов II группы, имеющих действующую инвалидность на отчетную дату и состоящих на учете в системе обязательного пенсионного страхования в Российской Федерации / субъекте Российской Федерации / федеральном округе в отчетном году, человек;  SIII группы  численность инвалидов III группы, имеющих действующую инвалидность на отчетную дату и состоящих на учете в системе обязательного пенсионного страхования в Российской Федерации / субъекте Российской Федерации / федеральном округе в отчетном году, человек;  Sдети-инвалиды  численность детей-инвалидов, имеющих действующую инвалидность на отчетную дату и состоящих на учете в системе обязательного пенсионного страхования в Российской Федерации / субъекте Российской Федерации / федеральном округе в отчетном году, человек.  10. Расчет общей численности инвалидов (взрослых и детей)   по соответствующему федеральному округу Российской Федерации осуществляется путем суммирования численности взрослых инвалидов   по группам инвалидности и детей-инвалидов, состоящих на учете в системе обязательного пенсионного страхования в Российской Федерации, в субъектах Российской Федерации, входящих в соответствующий федеральный округ Российской Федерации.    "/>
+		<Organization value="Фонд пенсионного и социального страхования Российской Федерации"/>
+		<Department value="Департамент интеграции с региональными ИТ-системами."/>
+		<Allocations>
+			<Allocation id="75.04.">
+				<Name xml:lang="ru">По федеральному плану статработ / Фонд пенсионного и социального страхования Российской Федерации / Информация для ведения мониторинга экономических потерь от смертности, заболеваемости и инвалидизации населения</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Лунева Екатерина Владимировна</Name>
+			<Contacts xml:lang="ru">(495) 986-47-80  доб. 1609  eluneva@sfr.gov.ru  eluneva@sfr.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PFR_OVG" value="0"/>
+			<generic:Value concept="PFR_POL" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="11330574"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PFR_OVG" value="0"/>
+			<generic:Value concept="PFR_POL" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="10932620"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PFR_OVG" value="0"/>
+			<generic:Value concept="PFR_POL" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="11040864"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PFR_OVG" value="0"/>
+			<generic:Value concept="PFR_POL" value="0"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="11122693"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-29919001</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:47:19</Prepared>
+	<Extracted>2025-12-08T16:47:19</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>36</DataSetAgency>
+	<DataSetID>2.10.56.11</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="ED">
+		<structure:Name xml:lang="ru">ССРД - Внешний долг</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Органы государственного управления</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Центральный банк</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">Банки (без участия в капитале)</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">Центральный банк и банки (без участия в капитале)</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Прочие секторы (без участия в капитале)</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="60505" name="Внешний долг Российской Федерации">
+		<Units>
+			<Unit value="миллиард долларов США"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="По специальному графику - за отчетный квартал" releases="по специальному графику" next-release="01.10.2026"/>
+		</Periodicities>
+		<DataRange start="2019" end="2025"/>
+		<LastUpdate value="2025-10-01T17:34:20"/>
+		<Dimensions>
+			<Dimension value="ED" agencyID="36">
+				<Name xml:lang="ru">ССРД - Внешний долг</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="см. методологические материалы Банка России по статистике внешнего сектора, в частности &quot;Методологический комментарий к расчету внешнего долга Российской Федерации&quot;"/>
+		<Organization value="Министерство финансов Российской Федерации"/>
+		<Department value="Департамент бюджетной политики и стратегического планирования"/>
+		<Allocations>
+			<Allocation id="2.10.56.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Официальная статистическая информация, предоставляемая в соответствии с вопросниками международных организаций / Информация, публикуемая в соответствии со Специальным стандартом распространения данных Международного валютного фонда (ССРД МВФ)</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Данные по Российской Федерации"/>
+		<Responsible>
+			<Name xml:lang="ru">Брагина Е.В. Гопта И.А.</Name>
+			<Contacts xml:lang="ru">8 (495) 983-38-83 (1581) (1506) Elena.Bragina@minfin.gov.ru Irina.Gopta@minfin.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="ED" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="I квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="458745"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="ED" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="II квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="483430"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="ED" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="III квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="462760"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="ED" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="IV квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="467604,61"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

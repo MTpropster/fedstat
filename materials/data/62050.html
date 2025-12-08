@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24584254</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:14</Prepared>
+	<Extracted>2025-12-08T18:16:14</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>75</DataSetAgency>
+	<DataSetID>EMISS_75.10</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62050" name="Численность получателей мер социальной поддержки, установленных федеральным и региональным законодательством">
+		<Units>
+			<Unit value="человек"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - в отчетном году" releases="1 апреля" next-release="01.04.2026"/>
+		</Periodicities>
+		<DataRange start="2021" end="2024"/>
+		<LastUpdate value="2025-03-28T10:18:17"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Методика расчета показателя   «Численность получателей мер социальной поддержки,   установленных федеральным и региональным законодательством»      I. Общие положения    1. Настоящая методика применяется для расчета показателя «Численность получателей мер социальной поддержки, установленных федеральными региональным законодательством» (далее  Показатель).   2. Показатель применяется в целях формирования официальной статистической информации о социальном обеспечении граждан по данным Единой государственной информационной системы социального обеспечения (ЕГИССО) по согласованному перечню показателей Федерального плана статистических работ.    Единица измерения – человек.  3. Субъектом официального статистического учета, ответственным   за формирование и предоставление (распространение) информации   по Показателю, является Фонд пенсионного и социального страхования Российской Федерации .  4. Показатель формируется с годовой периодичностью в целом   по Российской Федерации и предоставляется в срок не позднее 1 апреля года, следующего за отчетным.     II. Основные понятия     5. Меры социальной защиты (поддержки) – социальные гарантии отдельным категориям граждан, установленные законодательством Российской Федерации и предоставляемые государством за счет средств соответствующих бюджетов бюджетной системы Российской Федерации в виде социальных пособий, субсидий, социальных услуг и жизненно необходимых товаров.     III. Источник информации    6. Источником информации для формирования Показателя являются данные  Единой государственной информационной системы социального обеспечения.      IV. Алгоритм формирования показателя       7. Показатель представляет собой численность уникальных получателей мер социальной защиты (поддержки), которым в отчетном году назначена хотя бы одна мера социальной защиты (поддержки) за счет средств федерального бюджета, бюджета субъекта Российской Федерации или бюджетов государственных внебюджетных фондов .  "/>
+		<Organization value="Фонд пенсионного и социального страхования Российской Федерации"/>
+		<Department value="Департамент интеграции с региональными ИТ-системами"/>
+		<Allocations>
+			<Allocation id="75.10.">
+				<Name xml:lang="ru">По федеральному плану статработ / Фонд пенсионного и социального страхования Российской Федерации / Сведения о социальном обеспечении граждан по данным Единой государственной информационной системы социального обеспечения (ЕГИССО) по согласованному перечню показателей)</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Приказом фонда пенсионного и социального страхования РФ от 18.09.2023 № 1734"/>
+		<Responsible>
+			<Name xml:lang="ru">Лунева Екатерина Владимировна</Name>
+			<Contacts xml:lang="ru">(495) 986-47-80 (доб. 1609) Eluneva@100.pfr.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="54121803"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="85917314"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="96448246"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="86653709"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28552379</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:10:06</Prepared>
+	<Extracted>2025-12-08T17:10:06</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>39</DataSetAgency>
+	<DataSetID>39.8.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="SPRAV_GFS">
+		<structure:Name xml:lang="ru">Статистика государственных финансов</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Доходы</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Налоги</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Налоги на доходы, прибыль и прирост капитала</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">Налоги на фонд заработной платы и рабочую силу</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">Налоги на имущество</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Налоги на товары и услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Налоги на международную торговлю и операции</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">Другие налоги</structure:Description>
+		</structure:Code>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">Взносы/отчисления на социальные нужды</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">Гранты</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">Другие доходы</structure:Description>
+		</structure:Code>
+		<structure:Code value="12">
+			<structure:Description xml:lang="ru">Расходы</structure:Description>
+		</structure:Code>
+		<structure:Code value="13">
+			<structure:Description xml:lang="ru">Оплата труда работников</structure:Description>
+		</structure:Code>
+		<structure:Code value="14">
+			<structure:Description xml:lang="ru">Использование товаров и услуг</structure:Description>
+		</structure:Code>
+		<structure:Code value="15">
+			<structure:Description xml:lang="ru">Потребление основного капитала</structure:Description>
+		</structure:Code>
+		<structure:Code value="16">
+			<structure:Description xml:lang="ru">Проценты</structure:Description>
+		</structure:Code>
+		<structure:Code value="17">
+			<structure:Description xml:lang="ru">Субсидии</structure:Description>
+		</structure:Code>
+		<structure:Code value="18">
+			<structure:Description xml:lang="ru">Гранты</structure:Description>
+		</structure:Code>
+		<structure:Code value="19">
+			<structure:Description xml:lang="ru">Социальные пособия</structure:Description>
+		</structure:Code>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">Другие расходы</structure:Description>
+		</structure:Code>
+		<structure:Code value="21">
+			<structure:Description xml:lang="ru">Валовое операционное сальдо</structure:Description>
+		</structure:Code>
+		<structure:Code value="22">
+			<structure:Description xml:lang="ru">Чистое операционное сальдо</structure:Description>
+		</structure:Code>
+		<structure:Code value="23">
+			<structure:Description xml:lang="ru">Чистое приобретение нефинансовых активов</structure:Description>
+		</structure:Code>
+		<structure:Code value="24">
+			<structure:Description xml:lang="ru">Чистое кредитование (+) / заимствование (-)</structure:Description>
+		</structure:Code>
+		<structure:Code value="25">
+			<structure:Description xml:lang="ru">Чистое приобретение финансовых активов</structure:Description>
+		</structure:Code>
+		<structure:Code value="26">
+			<structure:Description xml:lang="ru">Валюта и депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="27">
+			<structure:Description xml:lang="ru">Ценные бумаги, кроме акций</structure:Description>
+		</structure:Code>
+		<structure:Code value="28">
+			<structure:Description xml:lang="ru">Кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="29">
+			<structure:Description xml:lang="ru">Акции и другие формы участия в капитале</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">Страховые технические резервы</structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">Производные финансовые инструменты</structure:Description>
+		</structure:Code>
+		<structure:Code value="32">
+			<structure:Description xml:lang="ru">Прочая дебиторская задолженность</structure:Description>
+		</structure:Code>
+		<structure:Code value="33">
+			<structure:Description xml:lang="ru">Внутренние</structure:Description>
+		</structure:Code>
+		<structure:Code value="34">
+			<structure:Description xml:lang="ru">Валюта и депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="35">
+			<structure:Description xml:lang="ru">Ценные бумаги, кроме акций</structure:Description>
+		</structure:Code>
+		<structure:Code value="36">
+			<structure:Description xml:lang="ru">Кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="37">
+			<structure:Description xml:lang="ru">Акции и другие формы участия в капитале</structure:Description>
+		</structure:Code>
+		<structure:Code value="38">
+			<structure:Description xml:lang="ru">Страховые технические резервы</structure:Description>
+		</structure:Code>
+		<structure:Code value="39">
+			<structure:Description xml:lang="ru">Производные финансовые инструменты</structure:Description>
+		</structure:Code>
+		<structure:Code value="40">
+			<structure:Description xml:lang="ru">Прочая дебиторская задолженность</structure:Description>
+		</structure:Code>
+		<structure:Code value="41">
+			<structure:Description xml:lang="ru">Внешние</structure:Description>
+		</structure:Code>
+		<structure:Code value="42">
+			<structure:Description xml:lang="ru">Валюта и депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="43">
+			<structure:Description xml:lang="ru">Ценные бумаги, кроме акций</structure:Description>
+		</structure:Code>
+		<structure:Code value="44">
+			<structure:Description xml:lang="ru">Кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="45">
+			<structure:Description xml:lang="ru">Акции и другие формы участия в капитале</structure:Description>
+		</structure:Code>
+		<structure:Code value="46">
+			<structure:Description xml:lang="ru">Страховые технические резервы</structure:Description>
+		</structure:Code>
+		<structure:Code value="47">
+			<structure:Description xml:lang="ru">Производные финансовые инструменты</structure:Description>
+		</structure:Code>
+		<structure:Code value="48">
+			<structure:Description xml:lang="ru">Прочая дебиторская задолженность</structure:Description>
+		</structure:Code>
+		<structure:Code value="49">
+			<structure:Description xml:lang="ru">Монетарное золото и СДР</structure:Description>
+		</structure:Code>
+		<structure:Code value="50">
+			<structure:Description xml:lang="ru">Чистое принятие обязательств</structure:Description>
+		</structure:Code>
+		<structure:Code value="51">
+			<structure:Description xml:lang="ru">Валюта и депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="52">
+			<structure:Description xml:lang="ru">Ценные бумаги, кроме акций</structure:Description>
+		</structure:Code>
+		<structure:Code value="53">
+			<structure:Description xml:lang="ru">Кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="54">
+			<structure:Description xml:lang="ru">Акции и другие формы участия в капитале</structure:Description>
+		</structure:Code>
+		<structure:Code value="55">
+			<structure:Description xml:lang="ru">Страховые технические резервы</structure:Description>
+		</structure:Code>
+		<structure:Code value="56">
+			<structure:Description xml:lang="ru">Производные финансовые инструменты</structure:Description>
+		</structure:Code>
+		<structure:Code value="57">
+			<structure:Description xml:lang="ru">Прочая кредиторская задолженность</structure:Description>
+		</structure:Code>
+		<structure:Code value="58">
+			<structure:Description xml:lang="ru">Внутренние</structure:Description>
+		</structure:Code>
+		<structure:Code value="59">
+			<structure:Description xml:lang="ru">Валюта и депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="60">
+			<structure:Description xml:lang="ru">Ценные бумаги, кроме акций</structure:Description>
+		</structure:Code>
+		<structure:Code value="61">
+			<structure:Description xml:lang="ru">Кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="62">
+			<structure:Description xml:lang="ru">Акции и другие формы участия в капитале</structure:Description>
+		</structure:Code>
+		<structure:Code value="63">
+			<structure:Description xml:lang="ru">Страховые технические резервы</structure:Description>
+		</structure:Code>
+		<structure:Code value="64">
+			<structure:Description xml:lang="ru">Производные финансовые инструменты</structure:Description>
+		</structure:Code>
+		<structure:Code value="65">
+			<structure:Description xml:lang="ru">Прочая кредиторская задолженность</structure:Description>
+		</structure:Code>
+		<structure:Code value="66">
+			<structure:Description xml:lang="ru">Внешние</structure:Description>
+		</structure:Code>
+		<structure:Code value="67">
+			<structure:Description xml:lang="ru">Валюта и депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="68">
+			<structure:Description xml:lang="ru">Ценные бумаги, кроме акций</structure:Description>
+		</structure:Code>
+		<structure:Code value="69">
+			<structure:Description xml:lang="ru">Кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="70">
+			<structure:Description xml:lang="ru">Акции и другие формы участия в капитале</structure:Description>
+		</structure:Code>
+		<structure:Code value="71">
+			<structure:Description xml:lang="ru">Страховые технические резервы</structure:Description>
+		</structure:Code>
+		<structure:Code value="72">
+			<structure:Description xml:lang="ru">Производные финансовые инструменты</structure:Description>
+		</structure:Code>
+		<structure:Code value="73">
+			<structure:Description xml:lang="ru">Прочая кредиторская задолженность</structure:Description>
+		</structure:Code>
+		<structure:Code value="74">
+			<structure:Description xml:lang="ru">Статистическое расхождение</structure:Description>
+		</structure:Code>
+		<structure:Code value="75">
+			<structure:Description xml:lang="ru">Общие расходы</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="59413" name="Информация по статистике государственных финансов">
+		<Units>
+			<Unit value="миллиард рублей"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - за отчетный квартал" releases="на 180-й календарный день после отчетного периода" next-release="22.10.2026"/>
+			<Periodicity value="Годовая - за отчетный год" releases="31 декабря года, следующего за отчетным" next-release="22.10.2026"/>
+		</Periodicities>
+		<DataRange start="2018" end="2025"/>
+		<LastUpdate value="2025-10-22T16:52:45"/>
+		<Dimensions>
+			<Dimension value="SPRAV_GFS" agencyID="39">
+				<Name xml:lang="ru">Статистика государственных финансов</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Данные показателя формируются на основании отчетности по статистике государственных финансов по сектору государственного управления."/>
+		<Organization value="Федеральное казначейство"/>
+		<Department value="Управление бюджетного учета и отчетности Федерального казначейства"/>
+		<Allocations>
+			<Allocation id="2.10.100.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Официальная статистическая информация, предоставляемая в соответствии с вопросниками международных организаций / Информация по статистике государственных финансов</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Юрина Екатерина Владимировна</Name>
+			<Contacts xml:lang="ru">8(495)214-73-61 ezarubina@roskazna.ru o0205@roskazna.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="SPRAV_GFS" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард рублей"/>
+			<generic:Value concept="PERIOD" value="I квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="10005,2"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

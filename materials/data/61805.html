@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28088432</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:17:50</Prepared>
+	<Extracted>2025-12-08T17:17:50</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>10</DataSetAgency>
+	<DataSetID>10.02.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61805" name="Общее количество обеспеченных охраной  в круглосуточном режиме зданий, помещений арбитражных судов, кассационных и апелляционных судов общей юрисдикции, кассационного и апелляционного военных судов, окружных (флотских) военных судов, верховных судов республик, краевых и областных судов,  судов городов федерального значения, судов автономной области и автономных округов">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="2 раза в год - за 1 полугодие" releases="1 сентября" next-release="01.09.2026"/>
+			<Periodicity value="2 раза в год - за 2 полугодие" releases="15 февраля" next-release="15.02.2026"/>
+		</Periodicities>
+		<DataRange start="2021" end="2025"/>
+		<LastUpdate value="2025-07-24T12:08:49"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="В данном показателе указывается количество зданий, занимаемых судами по видам, установленным законодательством Российской Федерации, расположенных в отдельно стоящих зданиях, охраняемых судебными приставами по обеспечению установленного порядка деятельности судов (далее - ОУПДС) в круглосуточном режиме.   Здание считается охраняемым в круглосуточном режиме, если в нем расположен постоянный пост судебных приставов по ОУПДС в дневное время (рабочее время) и судебные приставы по ОУПДС обеспечивают охрану здания суда в ночное время, а также в нерабочие праздничные и выходные дни"/>
+		<Organization value="Федеральная служба судебных приставов"/>
+		<Department value="Организационно-контрольное управление"/>
+		<Allocations>
+			<Allocation id="10.02.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба судебных приставов / Информация об обеспечении установленного порядка деятельности судов</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Ковалева Ю.В.</Name>
+			<Contacts xml:lang="ru">8(495)-870-9486 stat@fssp.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="70"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24556770</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:41</Prepared>
+	<Extracted>2025-12-08T18:16:41</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>48.28.010101</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="03_0104">
+		<structure:Name xml:lang="ru">Структура обзора банковской системы</structure:Name>
+		<structure:Code value="100000">
+			<structure:Description xml:lang="ru">ЧИСТЫЕ ИНОСТРАННЫЕ АКТИВЫ</structure:Description>
+		</structure:Code>
+		<structure:Code value="200000">
+			<structure:Description xml:lang="ru">ЧИСТЫЕ ТРЕБОВАНИЯ К ОРГАНАМ ГОСУДАРСТВЕННОГО УПРАВЛЕНИЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="300000">
+			<structure:Description xml:lang="ru">ТРЕБОВАНИЯ К ДРУГИМ СЕКТОРАМ</structure:Description>
+		</structure:Code>
+		<structure:Code value="310000">
+			<structure:Description xml:lang="ru">в рублях</structure:Description>
+		</structure:Code>
+		<structure:Code value="320000">
+			<structure:Description xml:lang="ru">в иностранной валюте</structure:Description>
+		</structure:Code>
+		<structure:Code value="331000">
+			<structure:Description xml:lang="ru">Требования к другим финансовым организациям</structure:Description>
+		</structure:Code>
+		<structure:Code value="335000">
+			<structure:Description xml:lang="ru">в рублях</structure:Description>
+		</structure:Code>
+		<structure:Code value="335010">
+			<structure:Description xml:lang="ru">из них: кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="336000">
+			<structure:Description xml:lang="ru">в иностранной валюте</structure:Description>
+		</structure:Code>
+		<structure:Code value="336010">
+			<structure:Description xml:lang="ru">из них: кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="337000">
+			<structure:Description xml:lang="ru">Требования к нефинансовым организациям</structure:Description>
+		</structure:Code>
+		<structure:Code value="337100">
+			<structure:Description xml:lang="ru">в рублях</structure:Description>
+		</structure:Code>
+		<structure:Code value="337200">
+			<structure:Description xml:lang="ru">из них: кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="337300">
+			<structure:Description xml:lang="ru">в иностранной валюте</structure:Description>
+		</structure:Code>
+		<structure:Code value="337400">
+			<structure:Description xml:lang="ru">из них: кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="340000">
+			<structure:Description xml:lang="ru">Требования к домашним хозяйствам</structure:Description>
+		</structure:Code>
+		<structure:Code value="345000">
+			<structure:Description xml:lang="ru">в рублях</structure:Description>
+		</structure:Code>
+		<structure:Code value="345010">
+			<structure:Description xml:lang="ru">из них: кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="346000">
+			<structure:Description xml:lang="ru">в иностранной валюте</structure:Description>
+		</structure:Code>
+		<structure:Code value="346010">
+			<structure:Description xml:lang="ru">из них: кредиты и займы</structure:Description>
+		</structure:Code>
+		<structure:Code value="400000">
+			<structure:Description xml:lang="ru">ОБЯЗАТЕЛЬСТВА, ВКЛЮЧАЕМЫЕ В ШИРОКУЮ ДЕНЕЖНУЮ МАССУ</structure:Description>
+		</structure:Code>
+		<structure:Code value="500000">
+			<structure:Description xml:lang="ru">ДЕНЕЖНАЯ МАССА (национальное определение)</structure:Description>
+		</structure:Code>
+		<structure:Code value="510000">
+			<structure:Description xml:lang="ru">в рублях</structure:Description>
+		</structure:Code>
+		<structure:Code value="512000">
+			<structure:Description xml:lang="ru">Наличная валюта вне банковской системы</structure:Description>
+		</structure:Code>
+		<structure:Code value="513000">
+			<structure:Description xml:lang="ru">Переводные депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="513010">
+			<structure:Description xml:lang="ru">Другие финансовые организации</structure:Description>
+		</structure:Code>
+		<structure:Code value="513015">
+			<structure:Description xml:lang="ru">Нефинансовые организации</structure:Description>
+		</structure:Code>
+		<structure:Code value="513020">
+			<structure:Description xml:lang="ru">Домашние хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="514000">
+			<structure:Description xml:lang="ru">Другие депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="514015">
+			<structure:Description xml:lang="ru">Другие финансовые организации</structure:Description>
+		</structure:Code>
+		<structure:Code value="514016">
+			<structure:Description xml:lang="ru">Нефинансовые организации</structure:Description>
+		</structure:Code>
+		<structure:Code value="514020">
+			<structure:Description xml:lang="ru">Домашние хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="520000">
+			<structure:Description xml:lang="ru">в иностранной валюте</structure:Description>
+		</structure:Code>
+		<structure:Code value="521000">
+			<structure:Description xml:lang="ru">Переводные депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="521510">
+			<structure:Description xml:lang="ru">Другие финансовые организации</structure:Description>
+		</structure:Code>
+		<structure:Code value="521520">
+			<structure:Description xml:lang="ru">Нефинансовые организации</structure:Description>
+		</structure:Code>
+		<structure:Code value="521700">
+			<structure:Description xml:lang="ru">Домашние хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="522000">
+			<structure:Description xml:lang="ru">Другие депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="522100">
+			<structure:Description xml:lang="ru">Другие финансовые организации</structure:Description>
+		</structure:Code>
+		<structure:Code value="522200">
+			<structure:Description xml:lang="ru">Нефинансовые организации</structure:Description>
+		</structure:Code>
+		<structure:Code value="522700">
+			<structure:Description xml:lang="ru">Домашние хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="600000">
+			<structure:Description xml:lang="ru">ДОЛГОВЫЕ ЦЕННЫЕ БУМАГИ, ВКЛЮЧАЕМЫЕ В ШИРОКУЮ ДЕНЕЖНУЮ МАССУ</structure:Description>
+		</structure:Code>
+		<structure:Code value="610000">
+			<structure:Description xml:lang="ru">ДЕПОЗИТЫ, НЕ ВКЛЮЧАЕМЫЕ В ШИРОКУЮ ДЕНЕЖНУЮ МАССУ</structure:Description>
+		</structure:Code>
+		<structure:Code value="620000">
+			<structure:Description xml:lang="ru">ДОЛГОВЫЕ ЦЕННЫЕ БУМАГИ, НЕ ВКЛЮЧАЕМЫЕ В ШИРОКУЮ ДЕНЕЖНУЮ МАССУ</structure:Description>
+		</structure:Code>
+		<structure:Code value="700000">
+			<structure:Description xml:lang="ru">ПРОЧИЕ СТАТЬИ (НЕТТО)</structure:Description>
+		</structure:Code>
+		<structure:Code value="710000">
+			<structure:Description xml:lang="ru">Средства на счетах эскроу физических лиц</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62375" name="ОБЗОР БАНКОВСКОЙ СИСТЕМЫ">
+		<Units>
+			<Unit value="миллион рублей"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Месячная - на конец отчетного месяца" releases="на 30-й день после отчетного периода" next-release="31.12.2025"/>
+		</Periodicities>
+		<DataRange start="1994" end="2025"/>
+		<LastUpdate value="2025-07-30T15:08:04"/>
+		<Dimensions>
+			<Dimension value="03_0104" agencyID="48">
+				<Name xml:lang="ru">Структура обзора банковской системы</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Обзор банковской системы  Общие положения  Таблица является результатом консолидации данных, приведенных в таблицах “Обзор центрального банка” и “Обзор кредитных организаций” (консолидация осуществляется путем вычета всех взаимных требований и обязательств между кредитными организациями и Банком России и суммирования их операций с другими секторами экономики и нерезидентами).  Характеристика отдельных показателей  Чистые иностранные активы представляют собой сальдо активных и пассивных операций органов денежно-кредитного регулирования и кредитных организаций с нерезидентами в иностранной валюте, в валюте Российской Федерации и драгоценных металлах.  Чистые требования к органам государственного управления представляют собой требования со стороны банковской системы к органам государственного управления Российской Федерации, финансовым органам субъектов Российской Федерации и органам местного самоуправления, государственным и другим внебюджетным фондам за вычетом обязательств банковской системы Российской Федерации перед указанными органами государственного управления.  В требованиях к другим секторам выделяются требования организаций банковской системы к другим финансовым и нефинансовым организациям и требования к населению в рублях и иностранной валюте. В составе требований выделяются кредиты и займы.  Требования к другим финансовым организациям учитывают кредиты (включая просроченную задолженность и просроченные проценты), предоставленные банковской системой другим финансовым организациям в валюте Российской Федерации и иностранной валюте, вложения в ценные бумаги других финансовых организаций и дебиторскую задолженность указанных организаций.  Требования к нефинансовым организациям учитывают кредиты (включая просроченную задолженность и просроченные проценты), предоставленные банковской системой нефинансовым организациям в валюте Российской Федерации и иностранной валюте, вложения в ценные бумаги нефинансовых организаций и дебиторскую задолженность указанных организаций.  Требования к населению учитывают кредиты (включая просроченную задолженность и просроченные проценты), предоставленные банковской системой индивидуальным предпринимателям и населению в валюте Российской Федерации и иностранной валюте.  Обязательства, включаемые в широкую денежную массу , учитывают наличную валюту вне банковской системы и все безналичные средства резидентов Российской Федерации (организаций и физических лиц), классифицируемые по уровню ликвидности как переводные депозиты, включающие денежные средства, которые могут быть немедленно использованы как средство платежа, и другие депозиты резидентов Российской Федерации, которые непосредственно не используются как средство платежа, а также долговые ценные бумаги, представленные выпущенными кредитными организациями депозитными и сберегательными сертификатами.  Денежная масса (национальное определение) — сумма наличной валюты вне банковской системы и безналичных средств других финансовых (кроме кредитных) и нефинансовых организаций — резидентов Российской Федерации и физических лиц — резидентов Российской Федерации на счетах в банковской системе Российской Федерации в рублях (см. также комментарий к таблице “Денежная масса (национальное определение)”).  Наличная валюта вне банковской системы включает выпущенные в обращение Банком России наличные деньги, за исключением сумм наличности, находящейся в кассах Банка России и кредитных организаций.  Переводные депозиты включают остатки средств резидентов Российской Федерации (организаций и физических лиц) на расчетных, текущих и иных счетах до востребования (в том числе счетах для расчетов с использованием пластиковых карт), открытых в Банке России и действующих кредитных организациях, в валюте Российской Федерации.  Другие депозиты включают остатки средств резидентов Российской Федерации (организаций и физических лиц) в Банке России и действующих кредитных организациях на счетах срочных депозитов и иных привлеченных на срок средств в валюте Российской Федерации, всех видов депозитов в иностранной валюте, счетов в драгоценных металлах, а также все начисленные проценты по депозитным операциям.  В составе переводных и других депозитов выделяются депозиты других финансовых организаций, депозиты нефинансовых организаций и депозиты населения.  Долговые ценные бумаги, включаемые в широкую денежную массу, представляют собой средства резидентов Российской Федерации (организаций и физических лиц), вложенные в выпущенные кредитными организациями депозитные и сберегательные сертификаты.  Депозиты, не включаемые в широкую денежную массу, представляют собой совокупность средств резидентов Российской Федерации, находящихся в кредитных организациях, которые в соответствии с определением не включаются в состав денежной массы.  Долговые ценные бумаги, не включаемые в широкую денежную массу, учитывают выпущенные кредитными организациями финансовые инструменты, являющиеся близкими заменителями денег, — облигации, векселя и банковские акцепты, обращаемые вне банковской системы.  Прочие статьи (нетто) учитывают сальдо пассивных и активных статей, не вошедших в вышеперечисленные агрегаты. Средства на счетах эскроу физических лиц включают средства по договорам участия в долевом строительстве и по сделкам купли-продажи недвижимого имущества.    "/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики"/>
+		<Allocations>
+			<Allocation id="48.28.">
+				<Name xml:lang="ru">По федеральному плану статработ / Центральный банк Российской Федерации / Обзор банковской системы </Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Дроздова А.А.</Name>
+			<Contacts xml:lang="ru">1-56-88 daa4@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="48723430"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="50551862"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="52512285"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="54300936"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="53348339"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="56800496"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="59561170"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="август"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="62031813"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="61396525"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="октябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="59656831"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="57997605"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_0104" value="100000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион рублей"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="58603130"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

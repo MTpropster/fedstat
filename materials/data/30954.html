@@ -1,0 +1,835 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24431846</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:18:46</Prepared>
+	<Extracted>2025-12-08T18:18:46</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>1</DataSetAgency>
+	<DataSetID>1502019</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="s_OKATO">
+		<structure:Name xml:lang="ru">Классификатор объектов административно-территориального деления (ОКАТО)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="643004.АГ">
+			<structure:Description xml:lang="ru">Российская Федерация без учета новых субъектов (с 01.01.2023)</structure:Description>
+		</structure:Code>
+		<structure:Code value="030">
+			<structure:Description xml:lang="ru">Центральный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="14000000000">
+			<structure:Description xml:lang="ru">Белгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="15000000000">
+			<structure:Description xml:lang="ru">Брянская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="17000000000">
+			<structure:Description xml:lang="ru">Владимирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="20000000000">
+			<structure:Description xml:lang="ru">Воронежская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="24000000000">
+			<structure:Description xml:lang="ru">Ивановская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="29000000000">
+			<structure:Description xml:lang="ru">Калужская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="34000000000">
+			<structure:Description xml:lang="ru">Костромская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="38000000000">
+			<structure:Description xml:lang="ru">Курская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="42000000000">
+			<structure:Description xml:lang="ru">Липецкая область</structure:Description>
+		</structure:Code>
+		<structure:Code value="46000000000">
+			<structure:Description xml:lang="ru">Московская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="54000000000">
+			<structure:Description xml:lang="ru">Орловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="61000000000">
+			<structure:Description xml:lang="ru">Рязанская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="66000000000">
+			<structure:Description xml:lang="ru">Смоленская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="68000000000">
+			<structure:Description xml:lang="ru">Тамбовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="28000000000">
+			<structure:Description xml:lang="ru">Тверская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="70000000000">
+			<structure:Description xml:lang="ru">Тульская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="78000000000">
+			<structure:Description xml:lang="ru">Ярославская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="45000000000">
+			<structure:Description xml:lang="ru">Город Москва столица Российской Федерации город федерального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="031">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="86000000000">
+			<structure:Description xml:lang="ru">Республика Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="87000000000">
+			<structure:Description xml:lang="ru">Республика Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="11000000000">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11100000000">
+			<structure:Description xml:lang="ru">Ненецкий автономный округ (Архангельская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="11001000000">
+			<structure:Description xml:lang="ru">Архангельская область (кроме Ненецкого автономного округа)</structure:Description>
+		</structure:Code>
+		<structure:Code value="19000000000">
+			<structure:Description xml:lang="ru">Вологодская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="27000000000">
+			<structure:Description xml:lang="ru">Калининградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="41000000000">
+			<structure:Description xml:lang="ru">Ленинградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="47000000000">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="49000000000">
+			<structure:Description xml:lang="ru">Новгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="58000000000">
+			<structure:Description xml:lang="ru">Псковская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="40000000000">
+			<structure:Description xml:lang="ru">Город Санкт-Петербург город федерального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="032">
+			<structure:Description xml:lang="ru">Южный федеральный округ (по 2009 год)</structure:Description>
+		</structure:Code>
+		<structure:Code value="037">
+			<structure:Description xml:lang="ru">Южный федеральный округ (с 2010 года)</structure:Description>
+		</structure:Code>
+		<structure:Code value="040">
+			<structure:Description xml:lang="ru">Южный федеральный округ (с 29.07.2016)</structure:Description>
+		</structure:Code>
+		<structure:Code value="79000000000">
+			<structure:Description xml:lang="ru">Республика Адыгея (Адыгея)</structure:Description>
+		</structure:Code>
+		<structure:Code value="85000000000">
+			<structure:Description xml:lang="ru">Республика Калмыкия</structure:Description>
+		</structure:Code>
+		<structure:Code value="35000000000">
+			<structure:Description xml:lang="ru">Республика Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="03000000000">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="12000000000">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="18000000000">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="60000000000">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="67000000000">
+			<structure:Description xml:lang="ru">Город федерального значения Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="038">
+			<structure:Description xml:lang="ru">Северо-Кавказский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="82000000000">
+			<structure:Description xml:lang="ru">Республика Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="26000000000">
+			<structure:Description xml:lang="ru">Республика Ингушетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="83000000000">
+			<structure:Description xml:lang="ru">Кабардино-Балкарская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="91000000000">
+			<structure:Description xml:lang="ru">Карачаево-Черкесская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="90000000000">
+			<structure:Description xml:lang="ru">Республика Северная Осетия-Алания</structure:Description>
+		</structure:Code>
+		<structure:Code value="96000000000">
+			<structure:Description xml:lang="ru">Чеченская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="07000000000">
+			<structure:Description xml:lang="ru">Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="033">
+			<structure:Description xml:lang="ru">Приволжский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="80000000000">
+			<structure:Description xml:lang="ru">Республика Башкортостан</structure:Description>
+		</structure:Code>
+		<structure:Code value="88000000000">
+			<structure:Description xml:lang="ru">Республика Марий Эл</structure:Description>
+		</structure:Code>
+		<structure:Code value="89000000000">
+			<structure:Description xml:lang="ru">Республика Мордовия</structure:Description>
+		</structure:Code>
+		<structure:Code value="92000000000">
+			<structure:Description xml:lang="ru">Республика Татарстан (Татарстан)</structure:Description>
+		</structure:Code>
+		<structure:Code value="94000000000">
+			<structure:Description xml:lang="ru">Удмуртская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="97000000000">
+			<structure:Description xml:lang="ru">Чувашская Республика - Чувашия</structure:Description>
+		</structure:Code>
+		<structure:Code value="57000000000">
+			<structure:Description xml:lang="ru">Пермский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="57100000000">
+			<structure:Description xml:lang="ru">Коми-Пермяцкий округ, входящий в состав Пермского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="33000000000">
+			<structure:Description xml:lang="ru">Кировская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="22000000000">
+			<structure:Description xml:lang="ru">Нижегородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="53000000000">
+			<structure:Description xml:lang="ru">Оренбургская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="56000000000">
+			<structure:Description xml:lang="ru">Пензенская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="36000000000">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="63000000000">
+			<structure:Description xml:lang="ru">Саратовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="73000000000">
+			<structure:Description xml:lang="ru">Ульяновская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="034">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="37000000000">
+			<structure:Description xml:lang="ru">Курганская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="65000000000">
+			<structure:Description xml:lang="ru">Свердловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71000000000">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71100000000">
+			<structure:Description xml:lang="ru">Ханты-Мансийский автономный округ - Югра (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="71140000000">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий автономный округ (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="71001000000">
+			<structure:Description xml:lang="ru">Тюменская область (кроме Ханты-Мансийского автономного округа-Югры и Ямало-Ненецкого автономного округа)</structure:Description>
+		</structure:Code>
+		<structure:Code value="75000000000">
+			<structure:Description xml:lang="ru">Челябинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="035">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="041">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ (с 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="84000000000">
+			<structure:Description xml:lang="ru">Республика Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="93000000000">
+			<structure:Description xml:lang="ru">Республика Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="95000000000">
+			<structure:Description xml:lang="ru">Республика Хакасия</structure:Description>
+		</structure:Code>
+		<structure:Code value="01000000000">
+			<structure:Description xml:lang="ru">Алтайский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="04000000000">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="04100000000">
+			<structure:Description xml:lang="ru">Таймырский (Долгано-Ненецкий) автономный округ (Красноярский край)</structure:Description>
+		</structure:Code>
+		<structure:Code value="04130000000">
+			<structure:Description xml:lang="ru">Эвенкийский автономный округ (Красноярский край)</structure:Description>
+		</structure:Code>
+		<structure:Code value="25000000000">
+			<structure:Description xml:lang="ru">Иркутская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="25100000000">
+			<structure:Description xml:lang="ru">Усть-Ордынский Бурятский округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="32000000000">
+			<structure:Description xml:lang="ru">Кемеровская область - Кузбасс</structure:Description>
+		</structure:Code>
+		<structure:Code value="50000000000">
+			<structure:Description xml:lang="ru">Новосибирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="52000000000">
+			<structure:Description xml:lang="ru">Омская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="69000000000">
+			<structure:Description xml:lang="ru">Томская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="036">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="042">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ (с 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="81000000000">
+			<structure:Description xml:lang="ru">Республика Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="76000000000">
+			<structure:Description xml:lang="ru">Забайкальский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="76100000000">
+			<structure:Description xml:lang="ru">Агинский Бурятский округ (Забайкальский край)</structure:Description>
+		</structure:Code>
+		<structure:Code value="98000000000">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="30000000000">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="30100000000">
+			<structure:Description xml:lang="ru">Корякский округ, входящий в состав Камчатского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="05000000000">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="08000000000">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="10000000000">
+			<structure:Description xml:lang="ru">Амурская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="44000000000">
+			<structure:Description xml:lang="ru">Магаданская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="64000000000">
+			<structure:Description xml:lang="ru">Сахалинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="99000000000">
+			<structure:Description xml:lang="ru">Еврейская автономная область</structure:Description>
+		</structure:Code>
+		<structure:Code value="77000000000">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="039">
+			<structure:Description xml:lang="ru">Крымский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="64300002">
+			<structure:Description xml:lang="ru">Места. традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="03426000000">
+			<structure:Description xml:lang="ru">Сочи</structure:Description>
+		</structure:Code>
+		<structure:Code value="46001000000">
+			<structure:Description xml:lang="ru">Московская обл. в старых границах</structure:Description>
+		</structure:Code>
+		<structure:Code value="45001000000">
+			<structure:Description xml:lang="ru">Москва в старых границах</structure:Description>
+		</structure:Code>
+		<structure:Code value="050">
+			<structure:Description xml:lang="ru">Северный район</structure:Description>
+		</structure:Code>
+		<structure:Code value="051">
+			<structure:Description xml:lang="ru">Северо-Западный район</structure:Description>
+		</structure:Code>
+		<structure:Code value="052">
+			<structure:Description xml:lang="ru">Центральный район</structure:Description>
+		</structure:Code>
+		<structure:Code value="053">
+			<structure:Description xml:lang="ru">Волго-Вятский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="054">
+			<structure:Description xml:lang="ru">Центрально-Черноземный район</structure:Description>
+		</structure:Code>
+		<structure:Code value="055">
+			<structure:Description xml:lang="ru">Поволжский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="056">
+			<structure:Description xml:lang="ru">Северо-Кавказский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="057">
+			<structure:Description xml:lang="ru">Уральский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="058">
+			<structure:Description xml:lang="ru">Западно-Сибирский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="059">
+			<structure:Description xml:lang="ru">Восточно-Сибирский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="060">
+			<structure:Description xml:lang="ru">Дальневосточный район</structure:Description>
+		</structure:Code>
+		<structure:Code value="15009.АГ">
+			<structure:Description xml:lang="ru">Сухопутные территории Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="1000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Алтайского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="10000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Амурской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="76000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Забайкальского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="25000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Иркутской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="30000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Камчатского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="32000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Кемеровской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="4000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Красноярского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="44000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Магаданской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="47000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Мурманской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="11800002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Ненецкого автономного округа</structure:Description>
+		</structure:Code>
+		<structure:Code value="5000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Приморского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="84000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Республики Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="81000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Республики Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="87000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Республики Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="98000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Республики Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="93000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Республики Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="95000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Республики Хакасия</structure:Description>
+		</structure:Code>
+		<structure:Code value="64000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Сахалинской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="65000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Свердловской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="69000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Томской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="71000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Тюменской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="8000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Хабаровского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="71800002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Ханты-Мансийского автономного округа</structure:Description>
+		</structure:Code>
+		<structure:Code value="77000002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Чукотского автономного округа</structure:Description>
+		</structure:Code>
+		<structure:Code value="71900002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока на территории Ямало-Ненецкого автономного округа</structure:Description>
+		</structure:Code>
+		<structure:Code value="64300002000">
+			<structure:Description xml:lang="ru">Места традиционного проживания и традиционной хозяйственной деятельности коренных малочисленных народов Севера, Сибири и Дальнего Востока Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="10000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Амурской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="11000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Архангельской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="11000003100.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Архангельской области (кроме районов Крайнего Севера и приравненных к ним местностей Ненецкого автономного округа)</structure:Description>
+		</structure:Code>
+		<structure:Code value="76000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Забайкальского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="25000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Иркутской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="30000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Камчатского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="44000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Магаданской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="47000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Мурманской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="57000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Пермского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="05000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Приморского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="84000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Республики Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="81000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Республики Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="86000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Республики Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="87000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Республики Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="98000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Республики Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="93000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Республики Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="64300003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="64000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Сахалинской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="69000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Томской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="71000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Тюменской области</structure:Description>
+		</structure:Code>
+		<structure:Code value="71000003100.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Тюменской области (кроме районов Крайнего Севера и приравненных к ним местностей Ханты-Мансийского автономного округа–Югры и Ямало-Ненецкого автономного округа)</structure:Description>
+		</structure:Code>
+		<structure:Code value="08000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Хабаровского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="77000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненные к ним местности Чукотского автономного округа</structure:Description>
+		</structure:Code>
+		<structure:Code value="04000003000.АГ">
+			<structure:Description xml:lang="ru">Районы Крайнего Севера и приравненным к ним местности Красноярского края</structure:Description>
+		</structure:Code>
+		<structure:Code value="951.АГ">
+			<structure:Description xml:lang="ru">Сухопутная территория Мурманской области, входящая в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="952.АГ">
+			<structure:Description xml:lang="ru">Сухопутная территория Ненецкого автономного округа, входящая в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="953.АГ">
+			<structure:Description xml:lang="ru">Сухопутная территория Чукотского автономного округа, входящая в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="954.АГ">
+			<structure:Description xml:lang="ru">Сухопутная территория Ямало-Ненецкого автономного округа, входящая в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="15006.АГ">
+			<structure:Description xml:lang="ru">Сухопутные территории Архангельской области, входящие в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="15005.АГ">
+			<structure:Description xml:lang="ru">Сухопутные территории Красноярского края, входящие в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="15003.АГ">
+			<structure:Description xml:lang="ru">Сухопутные территории Республики Карелия, входящие в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="15002.АГ">
+			<structure:Description xml:lang="ru">Сухопутные территории Республики Коми, входящие в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="15004.АГ">
+			<structure:Description xml:lang="ru">Сухопутные территории Республики Саха (Якутия), входящие в состав Арктической зоны Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="w2:p_okato:955">
+			<structure:Description xml:lang="ru">Территория муниципального образования городского округа «Воркута» (Республика Коми)</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_OKOPF">
+		<structure:Name xml:lang="ru">Классификатор организационно-правовых форм (ОКОПФ)</structure:Name>
+		<structure:Code value="99997">
+			<structure:Description xml:lang="ru">Всего по организационно-правовым формам</structure:Description>
+		</structure:Code>
+		<structure:Code value="20000">
+			<structure:Description xml:lang="ru">ОРГАНИЗАЦИОННО-ПРАВОВЫЕ ФОРМЫ ЮРИДИЧЕСКИХ ЛИЦ, ЯВЛЯЮЩИХСЯ НЕКОММЕРЧЕСКИМИ КОРПОРАТИВНЫМИ ОРГАНИЗАЦИЯМИ</structure:Description>
+		</structure:Code>
+		<structure:Code value="20100">
+			<structure:Description xml:lang="ru">Потребительские кооперативы</structure:Description>
+		</structure:Code>
+		<structure:Code value="20102">
+			<structure:Description xml:lang="ru">Жилищные или жилищно-строительные кооперативы</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_OKFS">
+		<structure:Name xml:lang="ru">Классификатор форм собственности (ОКФС)</structure:Name>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">Всего по формам собственности</structure:Description>
+		</structure:Code>
+		<structure:Code value="199">
+			<structure:Description xml:lang="ru">ВСЕГО (по всем формам собственности)</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">РОССИЙСКАЯ СОБСТВЕННОСТЬ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">Государственная собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="12">
+			<structure:Description xml:lang="ru">Федеральная собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="13">
+			<structure:Description xml:lang="ru">Собственность субъектов Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="14">
+			<structure:Description xml:lang="ru">Муниципальная собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="16">
+			<structure:Description xml:lang="ru">Частная собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="19">
+			<structure:Description xml:lang="ru">Собственность потребительской кооперации</structure:Description>
+		</structure:Code>
+		<structure:Code value="15">
+			<structure:Description xml:lang="ru">Собственность общественных и религиозных организаций (объединений)</structure:Description>
+		</structure:Code>
+		<structure:Code value="50">
+			<structure:Description xml:lang="ru">Собственность благотворительных организаций</structure:Description>
+		</structure:Code>
+		<structure:Code value="52">
+			<structure:Description xml:lang="ru">Собственность профессиональных союзов</structure:Description>
+		</structure:Code>
+		<structure:Code value="53">
+			<structure:Description xml:lang="ru">Собственность общественных объединений</structure:Description>
+		</structure:Code>
+		<structure:Code value="54">
+			<structure:Description xml:lang="ru">Собственность религиозных объединений</structure:Description>
+		</structure:Code>
+		<structure:Code value="17">
+			<structure:Description xml:lang="ru">Смешанная российская собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="40">
+			<structure:Description xml:lang="ru">Смешанная российская собственность с долей государственной собственности</structure:Description>
+		</structure:Code>
+		<structure:Code value="41">
+			<structure:Description xml:lang="ru">Смешанная российская собственность с долей федеральной собственности</structure:Description>
+		</structure:Code>
+		<structure:Code value="42">
+			<structure:Description xml:lang="ru">Смешанная российская собственность с долей собственности субъектов Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="43">
+			<structure:Description xml:lang="ru">Смешанная российская собственность с долями федеральной собственности и собственности субъектов Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="49">
+			<structure:Description xml:lang="ru">Иная смешанная российская собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="61">
+			<structure:Description xml:lang="ru">Собственность государственных корпораций</structure:Description>
+		</structure:Code>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">ИНОСТРАННАЯ СОБСТВЕННОСТЬ</structure:Description>
+		</structure:Code>
+		<structure:Code value="22">
+			<structure:Description xml:lang="ru">Собственность иностранных государств</structure:Description>
+		</structure:Code>
+		<structure:Code value="23">
+			<structure:Description xml:lang="ru">Собственность иностранных юридических лиц</structure:Description>
+		</structure:Code>
+		<structure:Code value="24">
+			<structure:Description xml:lang="ru">Собственность иностранных граждан и лиц без гражданства</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">СОВМЕСТНАЯ РОССИЙСКАЯ И ИНОСТРАННАЯ СОБСТВЕННОСТЬ</structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">Совместная федеральная и иностранная собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="34">
+			<structure:Description xml:lang="ru">Совместная частная и иностранная собственность</structure:Description>
+		</structure:Code>
+		<structure:Code value="w2:p_kfs:61">
+			<structure:Description xml:lang="ru">В крестьянских (фермерских) хозяйствах (включая наемных работников)</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Собственность граждан</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_mosh">
+		<structure:Name xml:lang="ru">Номенклатура мощностей</structure:Name>
+		<structure:Code value="504">
+			<structure:Description xml:lang="ru">Жилые дома в сельской местности,построенные населением</structure:Description>
+		</structure:Code>
+		<structure:Code value="519">
+			<structure:Description xml:lang="ru">Жилые дома и квартиры,подлежащие продаже</structure:Description>
+		</structure:Code>
+		<structure:Code value="520">
+			<structure:Description xml:lang="ru">Жилые дома и общежития в городах и поселкам городского типа,включая построенные населением за свой счет и с помощью кредитов</structure:Description>
+		</structure:Code>
+		<structure:Code value="513">
+			<structure:Description xml:lang="ru">Жилые дома и общежития,построенные за счет бюджетов субъектов Российской и местных бюджетов</structure:Description>
+		</structure:Code>
+		<structure:Code value="512">
+			<structure:Description xml:lang="ru">Жилые дома и общежития,построенные за счет средств федерального бюджета</structure:Description>
+		</structure:Code>
+		<structure:Code value="511">
+			<structure:Description xml:lang="ru">Жилые дома коттеджного типа</structure:Description>
+		</structure:Code>
+		<structure:Code value="503">
+			<structure:Description xml:lang="ru">Жилые дома,построенные населением</structure:Description>
+		</structure:Code>
+		<structure:Code value="501">
+			<structure:Description xml:lang="ru">Жилые здания</structure:Description>
+		</structure:Code>
+		<structure:Code value="529">
+			<structure:Description xml:lang="ru">Жилые здания индивидуальные</structure:Description>
+		</structure:Code>
+		<structure:Code value="528">
+			<structure:Description xml:lang="ru">Жилые здания индивидуальные блокированные</structure:Description>
+		</structure:Code>
+		<structure:Code value="518">
+			<structure:Description xml:lang="ru">Жилые здания многоквартирные</structure:Description>
+		</structure:Code>
+		<structure:Code value="530">
+			<structure:Description xml:lang="ru">Жилые здания многоквартирные малоэтажные блокированнные</structure:Description>
+		</structure:Code>
+		<structure:Code value="527">
+			<structure:Description xml:lang="ru">Жилые здания многоквартирные малоэтажные, состояшие из блок-секций</structure:Description>
+		</structure:Code>
+		<structure:Code value="598">
+			<structure:Description xml:lang="ru">Жилые здания, в сельской местности (всего)</structure:Description>
+		</structure:Code>
+		<structure:Code value="599">
+			<structure:Description xml:lang="ru">Жилые здания, жилые помещения в нежилых зданиях и жилые дома, построенные населением</structure:Description>
+		</structure:Code>
+		<structure:Code value="508">
+			<structure:Description xml:lang="ru">Жилые здания,построенные в сельской местности</structure:Description>
+		</structure:Code>
+		<structure:Code value="515">
+			<structure:Description xml:lang="ru">Жилые здания,построенные по ипотечному кредитованию</structure:Description>
+		</structure:Code>
+		<structure:Code value="4981">
+			<structure:Description xml:lang="ru">Жилье экономического класса</structure:Description>
+		</structure:Code>
+		<structure:Code value="507">
+			<structure:Description xml:lang="ru">Общежития</structure:Description>
+		</structure:Code>
+		<structure:Code value="509">
+			<structure:Description xml:lang="ru">Отдельно стоящие здания жилого назначения квартирного типа</structure:Description>
+		</structure:Code>
+		<structure:Code value="510">
+			<structure:Description xml:lang="ru">Отдельно стоящие здания жилого назначения квартирного типа в сельской местности</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="30954" name="Введено в действие общей площади жилых домов">
+		<Units>
+			<Unit value="тысяча квадратных метров общей площади"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - не охарактеризована" releases="28 марта" next-release="28.03.2026"/>
+		</Periodicities>
+		<DataRange start="1990" end="2024"/>
+		<LastUpdate value="2025-06-14T17:59:38"/>
+		<Dimensions>
+			<Dimension value="s_OKATO" agencyID="1">
+				<Name xml:lang="ru">Классификатор объектов административно-территориального деления (ОКАТО)</Name>
+			</Dimension>
+			<Dimension value="s_OKOPF" agencyID="1">
+				<Name xml:lang="ru">Классификатор организационно-правовых форм (ОКОПФ)</Name>
+			</Dimension>
+			<Dimension value="s_OKFS" agencyID="1">
+				<Name xml:lang="ru">Классификатор форм собственности (ОКФС)</Name>
+			</Dimension>
+			<Dimension value="s_mosh" agencyID="1">
+				<Name xml:lang="ru">Номенклатура мощностей</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Общая площадь жилых помещений во введенных в эксплуатацию жилых и нежилых зданиях, жилых домах определяется как сумма площадей всех частей жилых помещений, включая площадь помещений вспомогательного использования, предназначенных для удовлетворения гражданами бытовых и иных нужд, связанных с их проживанием в жилом помещении, площадей лоджий, балконов, веранд, террас, подсчитываемых с соответствующими понижающими коэффициентами, а также жилых и подсобных помещений в построенных населением индивидуальных жилых домах. К помещениям вспомогательного использования относятся кухни, передние, холлы, внутриквартирные коридоры, ванные или душевые, кладовые или хозяйственные встроенные шкафы. В домах-интернатах для престарелых и инвалидов, ветеранов, специальных домах для одиноких престарелых, детских домах к подсобным помещениям относятся столовые, буфеты, клубы, читальни, спортивные залы, приемные пункты бытового обслуживания и медицинского обслуживания. В общую площадь введенных жилых домов не входит площадь вестибюлей, тамбуров, лестничных клеток, лифтовых холлов, общих коридоров, а также площадь в жилых домах, предназначенная для встроено-пристроенных помещений. В индивидуальных жилых домах, построенных населением, в общую площадь жилых помещений не включаются площади балконов, лоджий, веранд и террас.  Официальная статистическая методология утверждена приказом Росстата от 10.09.2025 № 470."/>
+		<Organization value="Федеральная служба государственной статистики"/>
+		<Department value="Управление статистики строительства, инвестиций и жилищно-коммунального хозяйства"/>
+		<Allocations>
+			<Allocation id="1.21.3.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба государственной статистики / Строительство / Ввод в действие жилых домов </Name>
+			</Allocation>
+		</Allocations>
+		<Comment value=" Статистические данные по Российской Федерации публикуются без учета статистической информации по Донецкой Народной Республике (ДНР), Луганской Народной Республике (ЛНР), Запорожской и Херсонской областям"/>
+		<Responsible>
+			<Name xml:lang="ru">Тарасенко Е.А.</Name>
+			<Contacts xml:lang="ru">(495) 607-41-41 (доб. 99304) Tarasenko_E@gks.ru</Contacts>
+		</Responsible>
+		<Forms>
+			<Form value="С-1">
+				<Name xml:lang="ru">Сведения о вводе в эксплуатацию зданий и сооружений</Name>
+			</Form>
+		</Forms>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKFS" value="199"/>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKOPF" value="99997"/>
+			<generic:Value concept="s_mosh" value="599"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча квадратных метров общей площади"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="92560,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKFS" value="199"/>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKOPF" value="99997"/>
+			<generic:Value concept="s_mosh" value="599"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча квадратных метров общей площади"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="102712,7"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

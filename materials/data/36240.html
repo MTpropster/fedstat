@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28339138</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:13:39</Prepared>
+	<Extracted>2025-12-08T17:13:39</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>17</DataSetAgency>
+	<DataSetID>P17_11</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKVED">
+		<structure:Name xml:lang="ru">Справочник видов экономической деятельности</structure:Name>
+		<structure:Code value="AA1">
+			<structure:Description xml:lang="ru">По всем проверенным органнизациям и индивидуальным предпринимателям, осуществляющим деятельность без образования юридического лица</structure:Description>
+		</structure:Code>
+		<structure:Code value="AB1">
+			<structure:Description xml:lang="ru">из них, по юридическим лицам, из них:</structure:Description>
+		</structure:Code>
+		<structure:Code value="A">
+			<structure:Description xml:lang="ru">СЕЛЬСКОЕ, ЛЕСНОЕ ХОЗЯЙСТВО, ОХОТА, РЫБОЛОВСТВО И РЫБОВОДСТВО</structure:Description>
+		</structure:Code>
+		<structure:Code value="B">
+			<structure:Description xml:lang="ru">ДОБЫЧА ПОЛЕЗНЫХ ИСКОПАЕМЫХ</structure:Description>
+		</structure:Code>
+		<structure:Code value="C">
+			<structure:Description xml:lang="ru">ОБРАБАТЫВАЮЩИЕ ПРОИЗВОДСТВА</structure:Description>
+		</structure:Code>
+		<structure:Code value="D">
+			<structure:Description xml:lang="ru">ОБЕСПЕЧЕНИЕ ЭЛЕКТРИЧЕСКОЙ ЭНЕРГИЕЙ, ГАЗОМ И ПАРОМ; КОНДИЦИОНИРОВАНИЕ ВОЗДУХА</structure:Description>
+		</structure:Code>
+		<structure:Code value="E">
+			<structure:Description xml:lang="ru">ВОДОСНАБЖЕНИЕ; ВОДООТВЕДЕНИЕ, ОРГАНИЗАЦИЯ СБОРА И УТИЛИЗАЦИИ ОТХОДОВ, ДЕЯТЕЛЬНОСТЬ ПО ЛИКВИДАЦИИ ЗАГРЯЗНЕНИЙ</structure:Description>
+		</structure:Code>
+		<structure:Code value="F">
+			<structure:Description xml:lang="ru">СТРОИТЕЛЬСТВО</structure:Description>
+		</structure:Code>
+		<structure:Code value="G">
+			<structure:Description xml:lang="ru">ТОРГОВЛЯ ОПТОВАЯ И РОЗНИЧНАЯ; РЕМОНТ АВТОТРАНСПОРТНЫХ СРЕДСТВ И МОТОЦИКЛОВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="H">
+			<structure:Description xml:lang="ru">ТРАНСПОРТИРОВКА И ХРАНЕНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="I">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ГОСТИНИЦ И ПРЕДПРИЯТИЙ ОБЩЕСТВЕННОГО ПИТАНИЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="J">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ ИНФОРМАЦИИ И СВЯЗИ</structure:Description>
+		</structure:Code>
+		<structure:Code value="K">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ФИНАНСОВАЯ И СТРАХОВАЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="L">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ПО ОПЕРАЦИЯМ С НЕДВИЖИМЫМ ИМУЩЕСТВОМ</structure:Description>
+		</structure:Code>
+		<structure:Code value="M">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ПРОФЕССИОНАЛЬНАЯ, НАУЧНАЯ И ТЕХНИЧЕСКАЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="N">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ АДМИНИСТРАТИВНАЯ И СОПУТСТВУЮЩИЕ ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ</structure:Description>
+		</structure:Code>
+		<structure:Code value="O">
+			<structure:Description xml:lang="ru">ГОСУДАРСТВЕННОЕ УПРАВЛЕНИЕ И ОБЕСПЕЧЕНИЕ ВОЕННОЙ БЕЗОПАСНОСТИ; СОЦИАЛЬНОЕ ОБЕСПЕЧЕНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="P">
+			<structure:Description xml:lang="ru">ОБРАЗОВАНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="Q">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ ЗДРАВООХРАНЕНИЯ И СОЦИАЛЬНЫХ УСЛУГ</structure:Description>
+		</structure:Code>
+		<structure:Code value="R">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ КУЛЬТУРЫ, СПОРТА, ОРГАНИЗАЦИИ ДОСУГА И РАЗВЛЕЧЕНИЙ</structure:Description>
+		</structure:Code>
+		<structure:Code value="S">
+			<structure:Description xml:lang="ru">ПРЕДОСТАВЛЕНИЕ ПРОЧИХ ВИДОВ УСЛУГ</structure:Description>
+		</structure:Code>
+		<structure:Code value="T">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ДОМАШНИХ ХОЗЯЙСТВ КАК РАБОТОДАТЕЛЕЙ; НЕДИФФЕРЕНЦИРОВАННАЯ ДЕЯТЕЛЬНОСТЬ ЧАСТНЫХ ДОМАШНИХ ХОЗЯЙСТВ ПО ПРОИЗВОДСТВУ ТОВАРОВ И ОКАЗАНИЮ УСЛУГ ДЛЯ СОБСТВЕННОГО ПОТРЕБЛЕНИЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="U">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ЭКСТЕРРИТОРИАЛЬНЫХ ОРГАНИЗАЦИЙ И ОРГАНОВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="AB2">
+			<structure:Description xml:lang="ru">из них, по индивидуальным предпринимателям, из них:</structure:Description>
+		</structure:Code>
+		<structure:Code value="A1">
+			<structure:Description xml:lang="ru">СЕЛЬСКОЕ, ЛЕСНОЕ ХОЗЯЙСТВО, ОХОТА, РЫБОЛОВСТВО И РЫБОВОДСТВО</structure:Description>
+		</structure:Code>
+		<structure:Code value="B1">
+			<structure:Description xml:lang="ru">ДОБЫЧА ПОЛЕЗНЫХ ИСКОПАЕМЫХ</structure:Description>
+		</structure:Code>
+		<structure:Code value="C1">
+			<structure:Description xml:lang="ru">ОБРАБАТЫВАЮЩИЕ ПРОИЗВОДСТВА</structure:Description>
+		</structure:Code>
+		<structure:Code value="D1">
+			<structure:Description xml:lang="ru">ОБЕСПЕЧЕНИЕ ЭЛЕКТРИЧЕСКОЙ ЭНЕРГИЕЙ, ГАЗОМ И ПАРОМ; КОНДИЦИОНИРОВАНИЕ ВОЗДУХА</structure:Description>
+		</structure:Code>
+		<structure:Code value="E1">
+			<structure:Description xml:lang="ru">ВОДОСНАБЖЕНИЕ; ВОДООТВЕДЕНИЕ, ОРГАНИЗАЦИЯ СБОРА И УТИЛИЗАЦИИ ОТХОДОВ, ДЕЯТЕЛЬНОСТЬ ПО ЛИКВИДАЦИИ ЗАГРЯЗНЕНИЙ</structure:Description>
+		</structure:Code>
+		<structure:Code value="F1">
+			<structure:Description xml:lang="ru">СТРОИТЕЛЬСТВО</structure:Description>
+		</structure:Code>
+		<structure:Code value="G1">
+			<structure:Description xml:lang="ru">ТОРГОВЛЯ ОПТОВАЯ И РОЗНИЧНАЯ; РЕМОНТ АВТОТРАНСПОРТНЫХ СРЕДСТВ И МОТОЦИКЛОВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="H1">
+			<structure:Description xml:lang="ru">ТРАНСПОРТИРОВКА И ХРАНЕНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="I1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ГОСТИНИЦ И ПРЕДПРИЯТИЙ ОБЩЕСТВЕННОГО ПИТАНИЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="J1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ ИНФОРМАЦИИ И СВЯЗИ</structure:Description>
+		</structure:Code>
+		<structure:Code value="K1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ФИНАНСОВАЯ И СТРАХОВАЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="L1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ПО ОПЕРАЦИЯМ С НЕДВИЖИМЫМ ИМУЩЕСТВОМ</structure:Description>
+		</structure:Code>
+		<structure:Code value="M1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ПРОФЕССИОНАЛЬНАЯ, НАУЧНАЯ И ТЕХНИЧЕСКАЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="N1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ АДМИНИСТРАТИВНАЯ И СОПУТСТВУЮЩИЕ ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ</structure:Description>
+		</structure:Code>
+		<structure:Code value="O1">
+			<structure:Description xml:lang="ru">ГОСУДАРСТВЕННОЕ УПРАВЛЕНИЕ И ОБЕСПЕЧЕНИЕ ВОЕННОЙ БЕЗОПАСНОСТИ; СОЦИАЛЬНОЕ ОБЕСПЕЧЕНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="P1">
+			<structure:Description xml:lang="ru">ОБРАЗОВАНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="Q1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ ЗДРАВООХРАНЕНИЯ И СОЦИАЛЬНЫХ УСЛУГ</structure:Description>
+		</structure:Code>
+		<structure:Code value="R1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ КУЛЬТУРЫ, СПОРТА, ОРГАНИЗАЦИИ ДОСУГА И РАЗВЛЕЧЕНИЙ</structure:Description>
+		</structure:Code>
+		<structure:Code value="S1">
+			<structure:Description xml:lang="ru">ПРЕДОСТАВЛЕНИЕ ПРОЧИХ ВИДОВ УСЛУГ</structure:Description>
+		</structure:Code>
+		<structure:Code value="T1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ДОМАШНИХ ХОЗЯЙСТВ КАК РАБОТОДАТЕЛЕЙ; НЕДИФФЕРЕНЦИРОВАННАЯ ДЕЯТЕЛЬНОСТЬ ЧАСТНЫХ ДОМАШНИХ ХОЗЯЙСТВ ПО ПРОИЗВОДСТВУ ТОВАРОВ И ОКАЗАНИЮ УСЛУГ ДЛЯ СОБСТВЕННОГО ПОТРЕБЛЕНИЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="U1">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ЭКСТЕРРИТОРИАЛЬНЫХ ОРГАНИЗАЦИЙ И ОРГАНОВ</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="36240" name="Количество выявленных нарушений при проведении проверок соблюдения трудового законодательства при использовании иностранных работников">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="2 раза в год - на конец отчетного периода" releases="20 июля" next-release="20.07.2026"/>
+			<Periodicity value="2 раза в год - на конец отчетного года" releases="20 января" next-release="20.01.2026"/>
+		</Periodicities>
+		<DataRange start="2020" end="2024"/>
+		<LastUpdate value="2024-07-22T11:25:03"/>
+		<Dimensions>
+			<Dimension value="OKVED" agencyID="17">
+				<Name xml:lang="ru">Справочник видов экономической деятельности</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Указывается количество выявленных нарушений в результате осуществления государственными инспекциями труда в субъектах Российской Федерации надзорно-контрольных мероприятий за соблюдением трудового законодательства при использовании иностранных работников. Ежемесячный отчет представляется по форме 1-нк (труд) (утверждена приказом Росстата от 21 марта 2008 года № 64)."/>
+		<Organization value="Федеральная служба по труду и занятости"/>
+		<Allocations>
+			<Allocation id="17.09.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба по труду и занятости / Информация о результатах проведения надзорно-контрольных мероприятий за соблюдением трудового законодательства при использовании иностранных работников</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Управление надзора и контроля за соблюдением законодательства о труде</Name>
+			<Contacts xml:lang="ru">4020409 lunevey@rostrud.info</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKVED" value="AA1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="I полугодие"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="183"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

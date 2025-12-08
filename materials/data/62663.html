@@ -1,0 +1,1290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24558583</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:40</Prepared>
+	<Extracted>2025-12-08T18:16:40</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>14.48.06.105</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="14_105">
+		<structure:Name xml:lang="ru">Сторона баланса</structure:Name>
+		<structure:Code value="N1">
+			<structure:Description xml:lang="ru">Чистая международная инвестиционная позиция</structure:Description>
+		</structure:Code>
+		<structure:Code value="A1">
+			<structure:Description xml:lang="ru">Активы</structure:Description>
+		</structure:Code>
+		<structure:Code value="L1">
+			<structure:Description xml:lang="ru">Обязательство</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="03_22">
+		<structure:Name xml:lang="ru">Финансовые инструменты</structure:Name>
+		<structure:Code value="F">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="F5">
+			<structure:Description xml:lang="ru">Участие в капитале и паи/акции инвестиционных фондов</structure:Description>
+		</structure:Code>
+		<structure:Code value="FL">
+			<structure:Description xml:lang="ru">Долговые инструменты</structure:Description>
+		</structure:Code>
+		<structure:Code value="F519">
+			<structure:Description xml:lang="ru">Прочее участие в капитале</structure:Description>
+		</structure:Code>
+		<structure:Code value="F2_F4">
+			<structure:Description xml:lang="ru">Cсуды и займы, наличная валюта и депозиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="F8">
+			<structure:Description xml:lang="ru">Прочая задолженность</structure:Description>
+		</structure:Code>
+		<structure:Code value="F_SDR">
+			<structure:Description xml:lang="ru">Специальные права заимствования</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="14_103">
+		<structure:Name xml:lang="ru">Функциональные категории</structure:Name>
+		<structure:Code value="_T">
+			<structure:Description xml:lang="ru">Все функциональные категории</structure:Description>
+		</structure:Code>
+		<structure:Code value="D">
+			<structure:Description xml:lang="ru">Прямые инвестиции</structure:Description>
+		</structure:Code>
+		<structure:Code value="P">
+			<structure:Description xml:lang="ru">Портфельные инвестиции</structure:Description>
+		</structure:Code>
+		<structure:Code value="O">
+			<structure:Description xml:lang="ru">Прочие инвестиции</structure:Description>
+		</structure:Code>
+		<structure:Code value="F">
+			<structure:Description xml:lang="ru">Производные финансовые инструменты (кроме резервов) и опционы на акции для работников</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62663" name="Международная инвестиционная позиция Российской Федерации (основные агрегаты)">
+		<Units>
+			<Unit value="миллион долларов США"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - на конец отчетного периода" releases="через 3,5 месяца после окончания отчетного квартала" next-release="16.10.2026"/>
+			<Periodicity value="Годовая - на конец отчетного года" releases="через 3,5 месяца после окончания отчетного квартала" next-release="16.10.2026"/>
+		</Periodicities>
+		<DataRange start="1991" end="2025"/>
+		<LastUpdate value="2025-10-16T13:21:36"/>
+		<Dimensions>
+			<Dimension value="14_105" agencyID="48">
+				<Name xml:lang="ru">Сторона баланса</Name>
+			</Dimension>
+			<Dimension value="03_22" agencyID="48">
+				<Name xml:lang="ru">Финансовые инструменты</Name>
+			</Dimension>
+			<Dimension value="14_103" agencyID="48">
+				<Name xml:lang="ru">Функциональные категории</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Международная инвестиционная позиция представляет собой статистический отчет, отражающий на определенный момент времени стоимость финансовых требований резидентов Российской Федерации к нерезидентам и золота в слитках, служащего резервным активом, и обязательств резидентов Российской Федерации перед нерезидентами.   Разница между внешними финансовыми активами и обязательствами представляет собой чистую инвестиционную позицию, которая может быть положительной — Российская Федерация является чистым кредитором по отношению к остальному миру — или отрицательной — Российская Федерация является чистым заемщиком.   Международная инвестиционная позиция разрабатывается и публикуется ежеквартально. Методологической основой формирования показателей таблицы является шестое издание “Руководства по платежному балансу и международной инвестиционной позиции” (РПБ6) МВФ.   Источниками информации служат отчетность Минфина России, ФТС России, других министерств и ведомств, международных финансовых организаций, органов управления субъектов Российской Федерации, кредитных организаций, некредитных финансовых организаций, нефинансовых организаций, данные стран-партнеров, а также собственные данные и система оценок Банка России.   Данные международной инвестиционной позиции за предыдущие периоды подвергаются пересмотру, основными причинами которого являются: изменения в отчетных данных, появление новых источников информации, совершенствование методологии и (или) методики расчета отдельных показателей, переклассификация инструментов (показателей). Данные о международной инвестиционной позиции Российской Федерации размещаются на официальном сайте Банка России.   Основными классификационными группами подлежащего таблицы являются финансовые активы и обязательства резидентов Российской Федерации. Дальнейшая детализация активов и обязательств осуществляется следующим образом:   — по функциональным категориям: прямые инвестиции, портфельные инвестиции, производные финансовые инструменты, прочие инвестиции, международные резервы (резервные активы);   — по финансовым инструментам: инструменты участия в капитале и паи/акции инвестиционных фондов, долговые ценные бумаги, ссуды и займы, наличная валюта и депозиты и другие инструменты;  — по секторам (органы денежно-кредитного регулирования, органы государственного управления, банки, прочие секторы);  — по срокам погашения (долгосрочные – предоставленные на срок более 1 года; краткосрочные – предоставленные на срок 1 год и менее).   В сказуемом таблицы содержатся данные о стоимости внешних активов и обязательств российских резидентов на дату отчетного периода. Внешние активы и обязательства оцениваются преимущественно по рыночным ценам. Остатки по долговым ценным бумагам, включая ценные бумаги государственного сектора, оцениваются с учетом начисленного купонного дохода. Данные о накопленных остатках по кредитам, включая торговые кредиты, отражаются по амортизированной стоимости. Монетарное золото оценивается по текущим котировкам Банка России.  "/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики"/>
+		<Allocations>
+			<Allocation id="48.06.">
+				<Name xml:lang="ru">По федеральному плану статработ / Центральный банк Российской Федерации / Информация о международной инвестиционной позиции Российской Федерации</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Тихонова Н.С.</Name>
+			<Contacts xml:lang="ru">-- tns1@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="N1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="486585"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="N1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="768059"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="N1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="857046"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="1659508"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="1601843"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="1553175"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="487004"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="381194"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="313731"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="392802"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="298317"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="247645"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="94202"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="82877"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="66086"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="117413"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="80641"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="67951"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="34473"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="21847"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="29779"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="82940"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="58794"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="38172"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="630627"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="581989"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="598592"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F519"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="8559"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F519"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="8575"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F519"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="8590"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F2_F4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="347710"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F2_F4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="406757"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F2_F4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="409434"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="61751"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="141404"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="154484"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="F"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="6444"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="F"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="1282"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="A1"/>
+			<generic:Value concept="14_103" value="F"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="393"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="1172922"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="833783"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="_T"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="696129"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="610083"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="442045"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="333714"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="474695"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="341179"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="262285"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="135387"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="100866"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="D"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="71429"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="273636"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="155097"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="148190"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="197807"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="104129"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="F5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="115612"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="75828"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="50968"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="P"/>
+			<generic:Value concept="03_22" value="FL"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="32578"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="283446"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="235360"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="213426"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F519"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="4128"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F519"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="4410"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F519"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="3537"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F2_F4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="221073"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F2_F4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="182564"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F2_F4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="154723"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="32995"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="24269"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="30795"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F_SDR"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="25250"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F_SDR"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="24118"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="O"/>
+			<generic:Value concept="03_22" value="F_SDR"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="24371"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="F"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="5757"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="F"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="1282"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="14_105" value="L1"/>
+			<generic:Value concept="14_103" value="F"/>
+			<generic:Value concept="03_22" value="F"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="800"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

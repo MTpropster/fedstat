@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24575369</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:23</Prepared>
+	<Extracted>2025-12-08T18:16:23</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>48.58.05</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="03_155">
+		<structure:Name xml:lang="ru">Виды экономической деятельности</structure:Name>
+		<structure:Code value="AA">
+			<structure:Description xml:lang="ru">ВСЕГО ПО ВИДАМ ЭКОНОМИЧЕСКОЙ ДЕЯТЕЛЬНОСТИ РЕЗИДЕНТОВ РФ</structure:Description>
+		</structure:Code>
+		<structure:Code value="A">
+			<structure:Description xml:lang="ru">СЕЛЬСКОЕ, ЛЕСНОЕ ХОЗЯЙСТВО,ОХОТА И РЫБОЛОВСТВО</structure:Description>
+		</structure:Code>
+		<structure:Code value="B">
+			<structure:Description xml:lang="ru">ДОБЫЧА ПОЛЕЗНЫХ ИСКОПАЕМЫХ</structure:Description>
+		</structure:Code>
+		<structure:Code value="C">
+			<structure:Description xml:lang="ru">ОБРАБАТЫВАЮЩИЕ ПРОИЗВОДСТВА</structure:Description>
+		</structure:Code>
+		<structure:Code value="D">
+			<structure:Description xml:lang="ru">ОБЕСПЕЧЕНИЕ ЭЛЕКТРИЧЕСКОЙ ЭНЕРГИЕЙ, ГАЗОМ И ПАРОМ, КОНДИЦИОНИРОВАНИЕ ВОЗДУХА</structure:Description>
+		</structure:Code>
+		<structure:Code value="E">
+			<structure:Description xml:lang="ru">ВОДОСНАБЖЕНИЕ; ВОДООТВЕДЕНИЕ, ОРГАНИЗАЦИЯ СБОРА И УТИЛИЗАЦИИ ОТХОДОВ, ДЕЯТЕЛЬНОСТЬ ПО ЛИКВИДАЦИИ ЗАГРЯЗНЕНИЙ</structure:Description>
+		</structure:Code>
+		<structure:Code value="F">
+			<structure:Description xml:lang="ru">СТРОИТЕЛЬСТВО</structure:Description>
+		</structure:Code>
+		<structure:Code value="G">
+			<structure:Description xml:lang="ru">ТОРГОВЛЯ ОПТОВАЯ И РОЗНИЧНАЯ; РЕМОНТ АВТОТРАНСПОРТНЫХ СРЕДСТВ И МОТОЦИКЛОВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="H">
+			<structure:Description xml:lang="ru">ТРАНСПОРТИРОВКА И ХРАНЕНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="I">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ГОСТИНИЦ И ПРЕДПРИЯТИЙ ОБЩЕСТВЕННОГО ПИТАНИЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="J">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ ИНФОРМАЦИИ И СВЯЗИ</structure:Description>
+		</structure:Code>
+		<structure:Code value="K">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ФИНАНСОВАЯ И СТРАХОВАЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="L">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ПО ОПЕРАЦИЯМ С НЕДВИЖИМЫМ ИМУЩЕСТВОМ</structure:Description>
+		</structure:Code>
+		<structure:Code value="M">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ПРОФЕССИОНАЛЬНАЯ, НАУЧНАЯ И ТЕХНИЧЕСКАЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="N">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ АДМИНИСТРАТИВНАЯ И СОПУТСТВУЮЩИЕ ДОПОЛНИТЕЛЬНЫЕ УСЛУГИ</structure:Description>
+		</structure:Code>
+		<structure:Code value="O">
+			<structure:Description xml:lang="ru">ГОСУДАРСТВЕННОЕ УПРАВЛЕНИЕ И ОБЕСПЕЧЕНИЕ ВОЕННОЙ БЕЗОПАСНОСТИ; СОЦИАЛЬНОЕ ОБЕСПЕЧЕНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="P">
+			<structure:Description xml:lang="ru">ОБРАЗОВАНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="Q">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ ЗДРАВООХРАНЕНИЯ И СОЦИАЛЬНЫХ УСЛУГ</structure:Description>
+		</structure:Code>
+		<structure:Code value="R">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ КУЛЬТУРЫ, СПОРТА, ОРГАНИЗАЦИИ ДОСУГА И РАЗВЛЕЧЕНИЙ</structure:Description>
+		</structure:Code>
+		<structure:Code value="S">
+			<structure:Description xml:lang="ru">ПРЕДОСТАВЛЕНИЕ ПРОЧИХ ВИДОВ УСЛУГ</structure:Description>
+		</structure:Code>
+		<structure:Code value="T">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ДОМАШНИХ ХОЗЯЙСТВ КАК РАБОТОДАТЕЛЕЙ; НЕДИФФЕРЕНЦИРОВАННАЯ ДЕЯТЕЛЬНОСТЬ ЧАСТНЫХ ДОМАШНИХ ХОЗЯЙСТВ ПО ПРОИЗВОДСТВУ ТОВАРОВ И ОКАЗАНИЮ УСЛУГ ДЛЯ СОБСТВЕННОГО ПОТРЕБЛЕНИЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="U">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ЭКСТЕРРИТОРИАЛЬНЫХ ОРГАНИЗАЦИЙ И ОРГАНОВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="Y">
+			<structure:Description xml:lang="ru">НЕ РАСПРЕДЕЛЕНО ПО ВИДАМ ДЕЯТЕЛЬНОСТИ</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="03_101">
+		<structure:Name xml:lang="ru">Услуги</structure:Name>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Транспортные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Услуги по переработке товаров, принадлежащих другим сторонам</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">Услуги по техническому обслуживанию и ремонту товаров</structure:Description>
+		</structure:Code>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">Строительство</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">Телекоммуникационные, компьютерные, информационные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">Страхование и услуги негосударственных пенсионных фондов</structure:Description>
+		</structure:Code>
+		<structure:Code value="12">
+			<structure:Description xml:lang="ru">Финансовые услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="13">
+			<structure:Description xml:lang="ru">Плата за пользование интеллектуальной собственностью</structure:Description>
+		</structure:Code>
+		<structure:Code value="14">
+			<structure:Description xml:lang="ru">Прочие деловые услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="15">
+			<structure:Description xml:lang="ru">Услуги частным лицам и услуги в сфере культуры и отдыха</structure:Description>
+		</structure:Code>
+		<structure:Code value="350">
+			<structure:Description xml:lang="ru">Прочие услуги</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61374" name="Импорт отдельных видов услуг по видам экономической деятельности резидентов Российской Федерации">
+		<Units>
+			<Unit value="миллион долларов США"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - за отчетный квартал" releases="через 4 месяца после отчетного периода" next-release="31.10.2026"/>
+			<Periodicity value="Годовая - за отчетный год" releases="через 4 месяца после отчетного периода" next-release="31.10.2026"/>
+		</Periodicities>
+		<DataRange start="1990" end="2025"/>
+		<LastUpdate value="2025-10-31T11:45:56"/>
+		<Dimensions>
+			<Dimension value="03_155" agencyID="48">
+				<Name xml:lang="ru">Виды экономической деятельности</Name>
+			</Dimension>
+			<Dimension value="03_101" agencyID="48">
+				<Name xml:lang="ru">Услуги</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="-"/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики"/>
+		<Allocations>
+			<Allocation id="48.58.">
+				<Name xml:lang="ru">По федеральному плану статработ / Центральный банк Российской Федерации / Показатели внешней торговли Российской Федерации услугами</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Елизарова М.Г.</Name>
+			<Contacts xml:lang="ru">(495)771-46-47 emg@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_155" value="AA"/>
+			<generic:Value concept="03_101" value="3"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="I квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="3461,12"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

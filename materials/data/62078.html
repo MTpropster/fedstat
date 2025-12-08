@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28267982</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:14:50</Prepared>
+	<Extracted>2025-12-08T17:14:50</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>61</DataSetAgency>
+	<DataSetID>2.12.G7.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="b">
+		<structure:Name xml:lang="ru">Байкальская природная территория</structure:Name>
+		<structure:Code value="01">
+			<structure:Description xml:lang="ru">Категория 1</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="62078" name="Общая площадь территорий, подвергшихся высокому и экстремально высокому загрязнению и оказывающих воздействие на озеро Байкал">
+		<Units>
+			<Unit value="гектар"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за предыдущий год" releases="на 6-й рабочий день после отчетного периода" next-release="08.01.2026"/>
+		</Periodicities>
+		<DataRange start="2019" end="2024"/>
+		<LastUpdate value="2025-01-15T14:12:52"/>
+		<Dimensions>
+			<Dimension value="b" agencyID="61">
+				<Name xml:lang="ru">Байкальская природная территория</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показатель «Общая площадь территорий, подвергшихся высокому и экстремально высокому загрязнению и оказывающих воздействие на озеро Байкал» федерального проекта « Сохранение озера Байкал» (далее – ФП «Байкал») рассчитывается Минприроды России по формуле:  S = Sзагряз пред.год – Sмер отчет.год  Где:  S - общая площадь территорий, подвергшихся высокому и экстремально высокому загрязнению и оказывающих воздействие на озеро Байкал, после проведения мероприятий по сокращению и ликвидации экологического вреда, нанесенного в результате прошлой хозяйственной деятельности, га;  Sзагряз пред.год - общая площадь территорий, подвергшихся высокому и экстремально высокому загрязнению и оказывающих воздействие на озеро Байкал, га;  Sмер отчет.год  - общая площадь территорий, подвергшихся высокому и экстремально высокому загрязнению и оказывающих воздействие на озеро Байкал, на которых в отчетном году проведены мероприятия по сокращению и ликвидации экологического вреда, нанесенного в результате прошлой хозяйственной деятельности, га.  Базовое значение базового показателя Sзагряз пред.год за 2018 год согласно Паспорту ФП «Байкал» получено на основе административных данных и составило 448,9 га.  Источник данных: ежегодные отчеты участников ФП «Байкал» о реализации мероприятий по ликвидации накопленного вреда окружающей среде на территориях, подвергшихся высокому и экстремально высокому загрязнению и оказывающие воздействие на озеро Байкал, предоставляемые в соответствии с пунктом 50 Положения об организации проектной деятельности в Правительстве Российской Федерации, утвержденного Постановлением Правительства Российской Федерации от 31 октября 2018  № 1288.  Респонденты: органы исполнительной власти субъектов Российской Федерации - участники ФП «Байкал», реализующие в рамках ФП «Байкал» мероприятия по ликвидации накопленного ущерба окружающей среде на территориях, подвергшихся высокому и экстремально высокому загрязнению и оказывающие воздействие на озеро Байкал (Правительство Республики Бурятия и Правительство Иркутской области)."/>
+		<Organization value="Министерство природных ресурсов и экологии Российской Федерации"/>
+		<Department value="Отдел сопровождения федерального проекта Сохранение озера Байкал"/>
+		<Allocations>
+			<Allocation id="G7.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Экология» / Федеральный проект «Сохранение озера Байкал»</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Методология расчета показателя «Общая площадь территорий, подвергшихся высокому и экстремально высокому загрязнению и оказывающих воздействие на озеро Байкал» федерального проекта «Сохранение озера Байкал», утверждена приказом Министерства природных ресурсов и экологии Российской Федерации от 10.08.2022 № 526."/>
+		<Responsible>
+			<Name xml:lang="ru">Кирюхин Никита Сергеевич</Name>
+			<Contacts xml:lang="ru">(499)254-02-35 (17-92) nkiryukhin@mnr.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="b" value="01"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="гектар"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="408,24"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="b" value="01"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="гектар"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="305,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="b" value="01"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="гектар"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="305,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="b" value="01"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="гектар"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="277,0034"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

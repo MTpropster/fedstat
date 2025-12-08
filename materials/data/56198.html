@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28547316</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:10:11</Prepared>
+	<Extracted>2025-12-08T17:10:11</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>39</DataSetAgency>
+	<DataSetID>39.5.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="3.5-1">
+		<structure:Name xml:lang="ru">Федеральные целевые программы</structure:Name>
+		<structure:Code value="2130000">
+			<structure:Description xml:lang="ru">Федеральная космическая программа России на 2006 - 2015 годы в рамках государственной программы Российской Федерации &#39;Космическая деятельность России на 2013 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2170000000">
+			<structure:Description xml:lang="ru">Федеральная космическая программа России на 2016 - 2025 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="2150200000">
+			<structure:Description xml:lang="ru">Федеральная космическая программа России на 2016 - 2025 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="4750000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Государственная программа Российской Федерации &quot;Научно-технологическое развитие Российской Федерации&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="0540000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Жилище&quot; на 2015 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="4760000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Исследования и разработки по приоритетным направлениям развития научно-технологического комплекса России на 2014 - 2020 годы&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="10Б0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Национальная система химической и биологической безопасности Российской Федерации (2015 - 2020 годы)&quot; в рамках государственной программы Российской Федерации &quot;Защита населения и территорий от чрезвычайных ситуаций, обеспечение пожарной безопасности и безопасности людей на водных объектах&quot;  </structure:Description>
+		</structure:Code>
+		<structure:Code value="2250100000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Обеспечение ядерной и радиационной безопасности на 2016 - 2020 годы и на период до 2030 года&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="4750200000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Обеспечение ядерной и радиационной безопасности на 2016 - 2020 годы и на период до 2030 года&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="0850000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Повышение безопасности дорожного движения в 2013 - 2020 годах&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="0560000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Повышение устойчивости жилых домов, основных объектов и систем жизнеобеспечения в сейсмических районах Российской Федерации на 2009 - 2018 годы&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="3160000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Промышленная утилизация вооружения и военной техники на 2011 - 2015 годы и на период до 2020 года&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2250000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Развитие атомного энергопромышленного комплекса&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2150100000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Развитие космодромов на период 2017 - 2025 годов в обеспечение космической деятельности Российской Федерации&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="4750100000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Развитие космодромов на период 2017 - 2025 годов в обеспечение космической деятельности Российской Федерации&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="4250100000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Развитие уголовно-исполнительной системы (2018 - 2026 годы)&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="4270000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Развитие уголовно-исполнительной системы (2018-2026)&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="0290000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Русский язык&quot; на 2016 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="3150000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Создание системы базирования Черноморского флота на территории Российской Федерации в 2005 - 2021 годах&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="3450000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Социально-экономическое развитие Дальневосточного федерального округа!</structure:Description>
+		</structure:Code>
+		<structure:Code value="3450100000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Социально-экономическое развитие Курильских островов (Сахалинская область) на 2016 - 2025 годы&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="3150100000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Увековечение памяти погибших при защите Отечества на 2019 - 2024 годы&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="3180000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Увековечение памяти погибших при защите Отечества на 2019-2024 годы&quot;&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="3340000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &quot;Укрепление единства российской нации и этнокультурное развитие народов России (2014 - 2020 годы)&quot; в рамках государственной программы Российской Федерации &quot;Региональная политика и федеративные отношения&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="4250000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа Государственная программа Российской Федерации &quot;Юстиция&quot; </structure:Description>
+		</structure:Code>
+		<structure:Code value="0540000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Жилище&#39; на 2011 - 2015 годы в рамках государственной программы Российской Федерации &#39;Обеспечение доступным и комфортным жильем и коммунальными услугами граждан Российской Федерации&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1470000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Исследования и разработки по приоритетным направлениям развития научно-технологического комплекса России на 2014 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1470000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Исследования и разработки по приоритетным направлениям развития научно-технологического комплекса России на 2014 - 2020 годы&#39; в рамках государственной программы Российской Федерации &#39;Развитие науки и технологий&#39; на 2013 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1150000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Культура России (2012 - 2018 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1150000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Культура России (2012 - 2018 годы)&#39; в рамках государственной программы Российской Федерации &#39;Развитие культуры и туризма&#39; на 2013 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1490000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Мировой океан&#39; в рамках государственной программы Российской Федерации &#39;Развитие науки и технологий&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="24Г0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Модернизация Единой системы организации воздушного движения Российской Федерации (2009 - 2020 годы)&#39; в рамках государственной программы Российской Федерации &#39;Развитие транспортной системы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1480000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Научные и научно-педагогические кадры инновационной России&#39; на 2014 - 2020 годы в рамках государственной программы Российской Федерации &#39;Развитие науки и технологий&#39; на 2013 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1070000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Национальная система химической и биологической безопасности Российской Федерации (2009 - 2014 годы)&#39; в рамках государственной программы Российской Федерации &#39;Защита населения и территорий от чрезвычайных ситуаций, обеспечение пожарной безопасности и безопасности людей на водных объектах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="10Б0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Национальная система химической и биологической безопасности Российской Федерации (2015 - 2020 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2260000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Обеспечение ядерной и радиационной безопасности на 2008 год и на период до 2015 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2260000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Обеспечение ядерной и радиационной безопасности на 2008 год и на период до 2015 года&#39; в рамках государственной программы Российской Федерации &#39;Развитие атомного энергопромышленного комплекса&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="22Б0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Обеспечение ядерной и радиационной безопасности на 2016 - 2020 годы и на период до 2030 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1260000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Охрана озера Байкал и социально-экономическое развитие Байкальской природной территории на 2012 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1260000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Охрана озера Байкал и социально-экономическое развитие Байкальской природной территории на 2012 - 2020 годы&#39; в рамках государственной программы Российской Федерации &#39;Охрана окружающей среды&#39; на 2012 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="0850000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Повышение безопасности дорожного движения в 2013 - 2020 годах&#39; в рамках государственной программы Российской Федерации &#39;Обеспечение общественного порядка и противодействие преступности&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1080000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Повышение устойчивости жилых домов, основных объектов и систем жизнеобеспечения в сейсмических районах Российской Федерации на 2009 - 2018 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1080000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Повышение устойчивости жилых домов, основных объектов и систем жизнеобеспечения в сейсмических районах Российской Федерации на 2009 - 2018 годы&#39; в рамках государственной программы Российской Федерации &#39;Защита населения и территорий от чрезвычайных ситуаций, обеспечение пожарной безопасности и безопасности людей на водных объектах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2140000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Поддержание, развитие и использование системы ГЛОНАСС на 2012 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2140000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Поддержание, развитие и использование системы ГЛОНАСС на 2012 - 2020 годы&#39; в рамках государственной программы Российской Федерации &#39;Космическая деятельность России на 2013 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1060000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Пожарная безопасность в Российской Федерации на период до 2017 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1060000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Пожарная безопасность в Российской Федерации на период до 2017 года&#39; в рамках государственной программы Российской Федерации &#39;Защита населения и территорий от чрезвычайных ситуаций, обеспечение пожарной безопасности и безопасности людей на водных объектах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1050000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Преодоление последствий радиационных аварий на период до 2015 года&#39; в рамках государственной программы Российской Федерации &#39;Защита населения и территорий от чрезвычайных ситуаций, обеспечение пожарной безопасности и безопасности людей на водных объектах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9940000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Промышленная утилизация вооружения и военной техники на 2011 - 2015 годы и на период до 2020 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9940000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Промышленная утилизация вооружения и военной техники на 2011 - 2015 годы и на период до 2020 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1160000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие внутреннего и въездного туризма в Российской Федерации (2011 - 2018 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1160000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие внутреннего и въездного туризма в Российской Федерации (2011 - 2018 годы)&#39; в рамках государственной программы Российской Федерации &#39;Развитие культуры и туризма&#39; на 2013 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="2860000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие водохозяйственного комплекса Российской Федерации в 2012 - 2020 годах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2860000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие водохозяйственного комплекса Российской Федерации в 2012 - 2020 годах&#39; в рамках государственной программы Российской Федерации &#39;Воспроизводство и использование природных ресурсов&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="17Б0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие гражданской авиационной техники России на 2002 - 2010 годы и на период до 2015 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="17Б0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие гражданской авиационной техники России на 2002 - 2010 годы и на период до 2015 года&#39; в рамках государственной программы Российской Федерации &#39;Развитие авиационной промышленности на 2013 - 2025 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1870000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие гражданской морской техники&#39; на 2009 - 2016 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1870000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие гражданской морской техники&#39; на 2009 - 2016 годы в рамках государственной программы Российской Федерации &#39;Развитие судостроения на 2013 - 2030 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="15Г0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие единой государственной системы регистрации прав и кадастрового учета недвижимости (2014 - 2019 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="15Г0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие единой государственной системы регистрации прав и кадастрового учета недвижимости (2014 - 2019 годы)&#39; в рамках государственной программы Российской Федерации &#39;Экономическое развитие и инновационная экономика&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2160000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие космодромов на период 2016 - 2025 годов в обеспечение космической деятельности Российской Федерации&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2580000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие мелиорации земель сельскохозяйственного назначения России на 2014 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2580000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие мелиорации земель сельскохозяйственного назначения России на 2014 - 2020 годы&#39; в рамках государственной программы Российской Федерации &#39;Государственная программа развития сельского хозяйства и регулирования рынков сельскохозяйственной продукции, сырья и продовольствия на 2013 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9980000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие Республики Карелия на период до 2023 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2150000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие российских космодромов на 2006 - 2015 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2150000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие российских космодромов на 2006 - 2015 годы&#39; в рамках государственной программы Российской Федерации &#39;Космическая деятельность России на 2013 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9910000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие судебной системы России на 2013 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9910000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие судебной системы России на 2013 - 2024 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2350000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие телерадиовещания в Российской Федерации на 2009 - 2015 годы&#39; в рамках государственной программы Российской Федерации &#39;Информационное общество (2011 - 2020 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2350000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие телерадиовещания в Российской Федерации на 2009 - 2018 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="24Б0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие транспортной системы России (2010 - 2020 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="24Б0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие транспортной системы России (2010 - 2020 годы)&#39; в рамках государственной программы Российской Федерации &#39;Развитие транспортной системы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="4260000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие уголовно-исполнительной системы (2007 - 2016 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="4260000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие уголовно-исполнительной системы (2007-2016 годы) в рамках государственной программы Российской Федерации &#39;Юстиция&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2040000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие фармацевтической и медицинской промышленности Российской Федерации на период до 2020 года и дальнейшую перспективу&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2040000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие фармацевтической и медицинской промышленности Российской Федерации на период до 2020 года и дальнейшую перспективу&#39; в рамках государственной программы Российской Федерации &#39;Развитие фармацевтической и медицинской промышленности&#39; на 2013 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1350000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие физической культуры и спорта в Российской Федерации на 2006 - 2015 годы&#39; в рамках государственной программы Российской Федерации &#39;Развитие физической культуры и спорта&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1360000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие физической культуры и спорта в Российской Федерации на 2016 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1920000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие электронной компонентной базы и радиоэлектроники&#39; на 2008 - 2015 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1920000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Развитие электронной компонентной базы и радиоэлектроники&#39; на 2008 - 2015 годы в рамках государственной программы Российской Федерации &#39;Развитие электронной и радиоэлектронной промышленности на 2013 - 2025 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="3740000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа развития Калининградской области на период до 2020 года</structure:Description>
+		</structure:Code>
+		<structure:Code value="3740000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа развития Калининградской области на период до 2020 года в рамках государственной программы Российской Федерации &#39;Социально-экономическое развитие Калининградской области до 2020 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="0260000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа развития образования на 2011 - 2015 годы в рамках государственной программы Российской Федерации &#39;Развитие образования&#39; на 2013 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="0280000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа развития образования на 2016 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="0270000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Русский язык&#39; на 2011 - 2015 годы в рамках государственной программы Российской Федерации &#39;Развитие образования&#39; на 2013 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1040000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Снижение рисков и смягчение последствий чрезвычайных ситуаций природного и техногенного характера в Российской Федерации до 2015 года&#39; в рамках государственной программы Российской Федерации &#39;Защита населения и территорий от чрезвычайных ситуаций, обеспечение пожарной безопасности и безопасности людей на водных объектах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9950000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Совершенствование системы комплектования должностей сержантов и солдат военнослужащими, переведенными на военную службу по контракту, и осуществление перехода к комплектованию должностей сержантов (старшин) Вооруженных Сил Российской Федерации, других войск, воинских формирований и органов, а также матросов плавсостава Военно-Морского Флота военнослужащими, проходящими военную службу по контракту (2009 - 2015 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9960000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Совершенствование федеральной системы разведки и контроля воздушного пространства Российской Федерации (2007 - 2015 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9920000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Создание системы базирования Черноморского флота на территории Российской Федерации в 2005 - 2020 годах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="9920000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Создание системы базирования Черноморского флота на территории Российской Федерации в 2005 - 2020 годах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1090000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Создание системы обеспечения вызова экстренных оперативных служб по единому номеру &#39;112&#39; в Российской Федерации на 2013 - 2017 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1090000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Создание системы обеспечения вызова экстренных оперативных служб по единому номеру &#39;112&#39; в Российской Федерации на 2013 - 2017 годы&#39; в рамках государственной программы Российской Федерации &#39;Защита населения и территорий от чрезвычайных ситуаций, обеспечение пожарной безопасности и безопасности людей на водных объектах&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="34И0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Социально-экономическое развитие Курильских островов (Сахалинская область) на 2007 - 2015 годы&#39; в рамках государственной программы Российской Федерации &#39;Социально-экономическое развитие Дальнего Востока и Байкальского региона&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="34К0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Социально-экономическое развитие Курильских островов (Сахалинская область) на 2016 - 2025 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="35Д0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Социально-экономическое развитие Республики Ингушетия на 2010 - 2016 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="35Д0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Социально-экономическое развитие Республики Ингушетия на 2010 - 2016 годы&#39; в рамках государственной программы Российской Федерации &#39;Развитие Северо-Кавказского федерального округа&#39; на период до 2025 года</structure:Description>
+		</structure:Code>
+		<structure:Code value="9970000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Социально-экономическое развитие Республики Крым и г. Севастополя до 2020 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="4520000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Социально-экономическое развитие Республики Крым и г. Севастополя до 2020 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1180000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Укрепление единства российской нации и этнокультурное развитие народов России (2014 - 2020 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="1180000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Укрепление единства российской нации и этнокультурное развитие народов России (2014 - 2020 годы)&#39; в рамках государственной программы Российской Федерации &#39;Развитие культуры и туризма&#39; на 2013 - 2020 годы</structure:Description>
+		</structure:Code>
+		<structure:Code value="2570000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Устойчивое развитие сельских территорий на 2014 - 2017 годы и на период до 2020 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2570000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Устойчивое развитие сельских территорий на 2014 - 2017 годы и на период до 2020 года&#39; в рамках государственной программы Российской Федерации &#39;Государственная программа развития сельского хозяйства и регулирования рынков сельскохозяйственной продукции, сырья и продовольствия на 2013 - 2020 годы&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="0550000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Чистая вода&#39; на 2011 - 2017 годы в рамках государственной программы Российской Федерации &#39;Обеспечение доступным и комфортным жильем и коммунальными услугами граждан Российской Федерации&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="34Ж0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Экономическое и социальное развитие Дальнего Востока и Байкальского региона на период до 2018 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="34Ж0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Экономическое и социальное развитие Дальнего Востока и Байкальского региона на период до 2018 года&#39; в рамках государственной программы Российской Федерации &#39;Социально-экономическое развитие Дальнего Востока и Байкальского региона&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="35Ж0000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Юг России (2014 - 2020 годы)&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="35Ж0000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Юг России (2014 - 2020 годы)&#39; в рамках государственной программы Российской Федерации &#39;Развитие Северо-Кавказского федерального округа&#39; на период до 2025 года</structure:Description>
+		</structure:Code>
+		<structure:Code value="2270000000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Ядерные энерготехнологии нового поколения на период 2010 - 2015 годов и на перспективу до 2020 года&#39;</structure:Description>
+		</structure:Code>
+		<structure:Code value="2270000">
+			<structure:Description xml:lang="ru">Федеральная целевая программа &#39;Ядерные энерготехнологии нового поколения на период 2010 - 2015 годов и на перспективу до 2020 года&#39; в рамках государственной программы Российской Федерации &#39;Развитие атомного энергопромышленного комплекса&#39;</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="56198" name="Кассовое исполнение федерального бюджета по федеральным целевым программам">
+		<Units>
+			<Unit value="рубль"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - за отчетный квартал" releases="на 35-й рабочий день после отчетного периода" next-release="15.02.2026"/>
+		</Periodicities>
+		<DataRange start="2014" end="2025"/>
+		<LastUpdate value="2025-11-19T11:33:20"/>
+		<Dimensions>
+			<Dimension value="3.5-1" agencyID="39">
+				<Name xml:lang="ru">Федеральные целевые программы</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Данные показателей формируются на основании графы 9 раздела &quot; 2. Расходы федерального бюджета&quot; Отчета об исполнении федерального бюджета (ф.0507011) (далее - Отчет ф. 0507011), утвержденного приказом Министерства финансов Российской Федерации от 11.04.2016 года № 116н «Об утверждении форм ежеквартальной и годовой бюджетной отчетности об исполнении федерального бюджета, консолидированного бюджета Российской Федерации и бюджетов государственных внебюджетных фондов, представляемой в Правительство Российской Федерации, перечня таких форм, а также рекомендаций по формированию некоторых форм», представляемой в Правительство Российской Федерации&amp;amp;raquo;.  Отчет ф. 0507011 формируется Межрегиональным операционным управлением Федерального казначейства на основании Отчета об исполнении бюджета главного распорядителя, распорядителя, получателя бюджетных средств, главного администратора, администратора источников финансирования дефицита бюджета, главного администратора, администратора доходов бюджета (ф.&amp;amp;nbsp;0503127), составленного в соответствии с Инструкцией о порядке составления и представления годовой, квартальной и месячной отчетности об исполнении бюджетов бюджетной системы Российской Федерации, утвержденной приказом Министерства финансов Российской Федерации от 28 декабря 2010 г. № 191н.  &amp;amp;nbsp;"/>
+		<Organization value="Федеральное казначейство"/>
+		<Department value="Управление бюджетного учета и отчетности"/>
+		<Allocations>
+			<Allocation id="39.05.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральное казначейство / Исполнение федерального бюджета по федеральным целевым программам (подпрограммам), финансирование которых предусмотрено за счет средств федерального бюджета</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Боровиков Владислав Анатольевич; </Name>
+			<Contacts xml:lang="ru">8 (495)214-79-64 5n@roskazna.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="3.5-1" value="2130000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="рубль"/>
+			<generic:Value concept="PERIOD" value="I квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2015</generic:Time>
+			<generic:ObsValue value="12462699321,61"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="3.5-1" value="2130000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="рубль"/>
+			<generic:Value concept="PERIOD" value="II квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2015</generic:Time>
+			<generic:ObsValue value="32243282930,89"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="3.5-1" value="2130000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="рубль"/>
+			<generic:Value concept="PERIOD" value="III квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2015</generic:Time>
+			<generic:ObsValue value="40922333548,72"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="3.5-1" value="2130000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="рубль"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2015</generic:Time>
+			<generic:ObsValue value="95877747869,27"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28341743</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:13:36</Prepared>
+	<Extracted>2025-12-08T17:13:36</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>17</DataSetAgency>
+	<DataSetID>17_17</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="43142" name="Заявленная работодателями потребность в работниках для замещения рабочих профессий на конец отчетного периода">
+		<Units>
+			<Unit value="человек"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - на конец отчетного периода" releases="на 30-й рабочий день после отчетного периода" next-release="11.02.2026"/>
+		</Periodicities>
+		<DataRange start="2012" end="2024"/>
+		<LastUpdate value="2025-02-06T10:58:20"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">643 (ОКСМ)</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Приводится количество вакантных рабочих мест, заявленных работодателем в органы службы занятости населения для замещения рабочих профессий в течении отчетного периода. (накопительно).  С 2014 года внесены изменения в форму № 2-Т (трудоустройство), показатель формируется за отчетный период  &amp;nbsp;"/>
+		<Organization value="Федеральная служба по труду и занятости"/>
+		<Department value="Управление информационных технологий"/>
+		<Allocations>
+			<Allocation id="17.02.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба по труду и занятости / Предоставление мер государственной поддержки в сфере занятости населения</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="ф.2-Т (трудоустройство)"/>
+		<Responsible>
+			<Name xml:lang="ru">Лунев Евгений Юрьевич</Name>
+			<Contacts xml:lang="ru">402-04-09 lunevey@rostrud.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="I квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="1433144"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="II квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="3400393"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+			<generic:Value concept="PERIOD" value="III квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="4829493"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

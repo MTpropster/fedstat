@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24561782</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:36</Prepared>
+	<Extracted>2025-12-08T18:16:36</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>44.7.3.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="80000000000">
+			<structure:Description xml:lang="ru">Республика Башкортостан</structure:Description>
+		</structure:Code>
+		<structure:Code value="81000000000">
+			<structure:Description xml:lang="ru">Республика Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="98000000000">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="92000000000">
+			<structure:Description xml:lang="ru">Республика Татарстан (Татарстан)</structure:Description>
+		</structure:Code>
+		<structure:Code value="94000000000">
+			<structure:Description xml:lang="ru">Удмуртская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="03000000000">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="04000000000">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="57000000000">
+			<structure:Description xml:lang="ru">Пермский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="05000000000">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="07000000000">
+			<structure:Description xml:lang="ru">Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="08000000000">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="17000000000">
+			<structure:Description xml:lang="ru">Владимирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="18000000000">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="19000000000">
+			<structure:Description xml:lang="ru">Вологодская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="25000000000">
+			<structure:Description xml:lang="ru">Иркутская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="32000000000">
+			<structure:Description xml:lang="ru">Кемеровская область - Кузбасс</structure:Description>
+		</structure:Code>
+		<structure:Code value="42000000000">
+			<structure:Description xml:lang="ru">Липецкая область</structure:Description>
+		</structure:Code>
+		<structure:Code value="46000000000">
+			<structure:Description xml:lang="ru">Московская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="22000000000">
+			<structure:Description xml:lang="ru">Нижегородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="50000000000">
+			<structure:Description xml:lang="ru">Новосибирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="53000000000">
+			<structure:Description xml:lang="ru">Оренбургская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="60000000000">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="36000000000">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="65000000000">
+			<structure:Description xml:lang="ru">Свердловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="28000000000">
+			<structure:Description xml:lang="ru">Тверская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="70000000000">
+			<structure:Description xml:lang="ru">Тульская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71000000000">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="73000000000">
+			<structure:Description xml:lang="ru">Ульяновская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="75000000000">
+			<structure:Description xml:lang="ru">Челябинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="45000000000">
+			<structure:Description xml:lang="ru">Город Москва столица Российской Федерации город федерального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="40000000000">
+			<structure:Description xml:lang="ru">Город Санкт-Петербург город федерального значения</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="cl_sfo">
+		<structure:Name xml:lang="ru">Справочник Федереальных округов</structure:Name>
+		<structure:Code value="cl_sfo_1">
+			<structure:Description xml:lang="ru">Центральный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl_sfo_2">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl_sfo_3">
+			<structure:Description xml:lang="ru">Южный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl_sfo_4">
+			<structure:Description xml:lang="ru">Приволжский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl_sfo_5">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl_sfo_6">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl_sfo_7">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl_sfo_8">
+			<structure:Description xml:lang="ru">Северо-Кавказский федеральный округ</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="39046" name="Количество участников негосударственных пенсионных фондов, получающих негосударственную пенсию">
+		<Units>
+			<Unit value="человек"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="30 апреля" next-release="30.04.2026"/>
+			<Periodicity value="Квартальная - 3 раза в год" releases="на 55-й рабочий день после отчетного периода" next-release="18.03.2026"/>
+		</Periodicities>
+		<DataRange start="2010" end="2025"/>
+		<LastUpdate value="2025-09-10T16:36:09"/>
+		<Dimensions>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+			<Dimension value="cl_sfo" agencyID="48">
+				<Name xml:lang="ru">Справочник Федереальных округов</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показатель формируется на основе агрегированных данных из форм отчетности негосударственных пенсионных фондов в соответствии с Указанием Банка России от 27.11.2017 г. №4623-У &quot;О формах, сроках и порядке составления и представления в Банк России отчетности о деятельности, в том числе требованиях к отчетности по обязательному пенсионному страхованию, негосударственных пенсионных фондов&quot;."/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Allocations>
+			<Allocation id="48.46.">
+				<Name xml:lang="ru">По федеральному плану статработ / Центральный банк Российской Федерации / Деятельность негосударственных пенсионных фондов</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Ранее показатель формировался на основе агрегированных данных форм отчетности негосударственного пенсионного фонда, утвержденных Приказом Федеральной службы по финансовым рынкам от 30.08.2007 N 07-92/пз-н &quot;Об утверждении Положения о годовом отчете и квартальной отчетности негосударственного пенсионного фонда и Инструкции по их заполнению&quot;, представляемыми негосударственными пенсионными фондами в течение 90 дней по окончании отчетного года.Показатель отражает количество участников негосударственных пенсионных фондов, получающих негосударственную пенсию в негосударственно пенсионном фонде в отчетном году"/>
+		<Responsible>
+			<Name xml:lang="ru">Каменев Д.С.</Name>
+			<Contacts xml:lang="ru">8 495 772 74 95 kamenevds@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="80000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="4455"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="81000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_6"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="20"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="98000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="17457"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="92000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="15531"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="94000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="613"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="03000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_3"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="0"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="57000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="10656"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="05000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="1040"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="07000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_8"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="220"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="08000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="994"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="17000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="17997"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="18000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_3"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="3003"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="19000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="23593"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="25000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_6"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="6451"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="32000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_6"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="2403"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="42000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="4486"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="46000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="281"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="22000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="7781"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="50000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_6"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="39"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="53000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="465"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="60000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_3"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="10987"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="36000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="39565"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="65000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="16269"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="28000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="82"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="70000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="235"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="71000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="224169"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="73000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="28"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="75000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_5"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="14320"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="45000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="901103"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="30-ОКАТО" value="40000000000"/>
+			<generic:Value concept="cl_sfo" value="cl_sfo_2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="человек"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:ObsValue value="13564"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

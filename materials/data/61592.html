@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28414988</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:12:23</Prepared>
+	<Extracted>2025-12-08T17:12:23</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>16</DataSetAgency>
+	<DataSetID>2.5.7.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="okato">
+		<structure:Name xml:lang="ru">Территории</structure:Name>
+		<structure:Code value="6430">
+			<structure:Description xml:lang="ru">Арктическая зона Российской Федерации</structure:Description>
+		</structure:Code>
+		<structure:Code value="86000000">
+			<structure:Description xml:lang="ru">Республика Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="87000000">
+			<structure:Description xml:lang="ru">Республика Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="11000000">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11100000">
+			<structure:Description xml:lang="ru">Ненецкий автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="47000000">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71140000">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="4000000">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="98000000">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="77000000">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61592" name="Доля населения Арктической зоны Российской Федерации, имеющего постоянный доступ к качественной питьевой воде, в общей численности населения Арктической зоны Российской Федерации">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за отчетный год" releases="25 марта" next-release="25.03.2026"/>
+		</Periodicities>
+		<DataRange start="2019" end="2024"/>
+		<LastUpdate value="2025-03-25T16:19:49"/>
+		<Dimensions>
+			<Dimension value="okato" agencyID="16">
+				<Name xml:lang="ru">Территории</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показатель отражает процентное отношение численности населения Арктической зоны Российской Федерации (субъекта Российской Федерации), имеющего постоянный доступ к качественной питьевой воде, в общей численности населения Арктической зоны Российской Федерации (субъекта Российской Федерации).  Для оценки качества воды, подаваемой системами централизованного питьевого водоснабжения, в 2019-2020 гг. применялись Методические рекомендации МР 2.1.4.0143-19 &quot;Методика по оценке повышения качества питьевой воды, подаваемой системами централизованного питьевого водоснабжения&quot;, с 2021 г. - Методические рекомендации МР 2.1.4.0266-21 «Методика по оценке повышения качества питьевой воды, подаваемой централизованными системами водоснабжения» (утверждены Главным государственным санитарным врачом Российской Федерации 10 ноября 2021 г. и введены взамен МР 2.1.4.0143-19).  Временной ряд показателя начат с 2019 г. (за 2015-2018 гг. публиковался аналогичный показатель - &quot;Доля населения Арктической зоны Российской Федерации, имеющего постоянный доступ к отвечающему санитарно-эпидемиологическим нормам питьевому снабжению, в общей численности населения Арктической зоны Российской Федерации&quot;, который был переименован распоряжением Правительства Российской Федерации от 30.06.2021 № 1785-р)."/>
+		<Organization value="Федеральная служба по надзору в сфере защиты прав потребителей и благополучия человека"/>
+		<Department value="Отдел организации и обеспечения контрольно-надзорной деятельности Управления организации контрольно-надзорной деятельности и оказания государственных услуг"/>
+		<Allocations>
+			<Allocation id="2.5.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Арктической зоны Российской Федерации и обеспечения национальной безопасности </Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Глушакова Елена Николаевна</Name>
+			<Contacts xml:lang="ru">(495) 633-13-57 glushakovaen@fcgie.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="okato" value="6430"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="84,55"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="okato" value="47000000"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="89,19"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

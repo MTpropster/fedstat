@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-28235598</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T17:15:23</Prepared>
+	<Extracted>2025-12-08T17:15:23</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>69</DataSetAgency>
+	<DataSetID>69.02.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="60453" name="Изменение энергоемкости валового внутреннего продукта Российской Федерации за счет технологического фактора, по отношению к предыдущему году">
+		<Units>
+			<Unit value="процент"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - года, следующего за отчетным" releases="1 сентября года, следующего за отчетным" next-release="26.08.2026"/>
+		</Periodicities>
+		<DataRange start="2019" end="2024"/>
+		<LastUpdate value="2025-08-26T11:52:14"/>
+		<Dimensions>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Расчет показателя проведен в соответствии с Методикой расчета энергоемкости валового внутреннего продукта Российской Федерации и оценки вклада отдельных факторов в динамику энергоемкости валового внутреннего продукта Российской Федерации, утвержденной приказом Минэкономразвития России от 1 августа 2019 г. № 471."/>
+		<Organization value="Министерство экономического развития Российской Федерации"/>
+		<Department value="Департамент конкуренции, энергоэффективности и экологии Минэкономразвития России"/>
+		<Allocations>
+			<Allocation id="69.02.">
+				<Name xml:lang="ru">По федеральному плану статработ / Министерство экономического развития Российской Федерации / Динамика энергоемкости валового внутреннего продукта Российской Федерации за счет технологического фактора</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Самошина Светлана Юрьевна</Name>
+			<Contacts xml:lang="ru">8(495) 870-89-21, 10583 SamoshinaSJ@economy.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="процент"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="-1,9"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

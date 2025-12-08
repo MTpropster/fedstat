@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-29771352</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:49:47</Prepared>
+	<Extracted>2025-12-08T16:49:47</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>72</DataSetAgency>
+	<DataSetID>72.1.5</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="59868" name="Количество железнодорожных вокзалов, в которых имеется в наличии медпункт, адаптированный для оказания медицинской помощи инвалидам">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="1 мая" next-release="01.05.2026"/>
+		</Periodicities>
+		<DataRange start="2017" end="2024"/>
+		<LastUpdate value="2025-08-26T08:01:40"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Предоставление респондентами данных о количестве железнодорожных вокзалов, в которых имеется в наличии медпункт, адаптированный для оказания медицинской помощи инвалидам"/>
+		<Organization value="Федеральное агентство железнодорожного транспорта"/>
+		<Department value="Управление инфраструктуры и перевозок"/>
+		<Allocations>
+			<Allocation id="72.01.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральное агентство железнодорожного транспорта / Информация о доступности объектов и услуг на железнодорожном транспорте для инвалидов и других маломобильных групп населения</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Тарасов Е.В.</Name>
+			<Contacts xml:lang="ru">(499)550-34-36 (1098) e.tarasov@roszeldor.ru</Contacts>
+		</Responsible>
+		<Forms>
+			<Form value="1-ИНВ (ЖД)">
+				<Name xml:lang="ru">Сведения о доступности для инвалидов объектов и услуг в сфере железнодорожного транспорта</Name>
+			</Form>
+		</Forms>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="240"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

@@ -1,0 +1,2219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24436475</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:18:42</Prepared>
+	<Extracted>2025-12-08T18:18:42</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>1</DataSetAgency>
+	<DataSetID>9460366</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="s_OKVED2">
+		<structure:Name xml:lang="ru">Классификатор видов экономической деятельности (ОКВЭД2)</structure:Name>
+		<structure:Code value="101.АГ">
+			<structure:Description xml:lang="ru">Всего по обследуемым видам экономической деятельности</structure:Description>
+		</structure:Code>
+		<structure:Code value="A">
+			<structure:Description xml:lang="ru">СЕЛЬСКОЕ, ЛЕСНОЕ ХОЗЯЙСТВО, ОХОТА, РЫБОЛОВСТВО И РЫБОВОДСТВО</structure:Description>
+		</structure:Code>
+		<structure:Code value="01">
+			<structure:Description xml:lang="ru">Растениеводство и животноводство, охота и предоставление соответствующих услуг в этих областях</structure:Description>
+		</structure:Code>
+		<structure:Code value="02">
+			<structure:Description xml:lang="ru">Лесоводство и лесозаготовки</structure:Description>
+		</structure:Code>
+		<structure:Code value="03">
+			<structure:Description xml:lang="ru">Рыболовство и рыбоводство</structure:Description>
+		</structure:Code>
+		<structure:Code value="B">
+			<structure:Description xml:lang="ru">ДОБЫЧА ПОЛЕЗНЫХ ИСКОПАЕМЫХ</structure:Description>
+		</structure:Code>
+		<structure:Code value="05">
+			<structure:Description xml:lang="ru">Добыча угля</structure:Description>
+		</structure:Code>
+		<structure:Code value="06">
+			<structure:Description xml:lang="ru">Добыча нефти и природного газа</structure:Description>
+		</structure:Code>
+		<structure:Code value="07">
+			<structure:Description xml:lang="ru">Добыча металлических руд</structure:Description>
+		</structure:Code>
+		<structure:Code value="08">
+			<structure:Description xml:lang="ru">Добыча прочих полезных ископаемых</structure:Description>
+		</structure:Code>
+		<structure:Code value="09">
+			<structure:Description xml:lang="ru">Предоставление услуг в области добычи полезных ископаемых</structure:Description>
+		</structure:Code>
+		<structure:Code value="C">
+			<structure:Description xml:lang="ru">ОБРАБАТЫВАЮЩИЕ ПРОИЗВОДСТВА</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">Производство пищевых продуктов</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">Производство напитков</structure:Description>
+		</structure:Code>
+		<structure:Code value="13">
+			<structure:Description xml:lang="ru">Производство текстильных изделий</structure:Description>
+		</structure:Code>
+		<structure:Code value="14">
+			<structure:Description xml:lang="ru">Производство одежды</structure:Description>
+		</structure:Code>
+		<structure:Code value="15">
+			<structure:Description xml:lang="ru">Производство кожи и изделий из кожи</structure:Description>
+		</structure:Code>
+		<structure:Code value="16">
+			<structure:Description xml:lang="ru">Обработка древесины и производство изделий из дерева и пробки, кроме мебели, производство изделий из соломки и материалов для плетения</structure:Description>
+		</structure:Code>
+		<structure:Code value="17">
+			<structure:Description xml:lang="ru">Производство бумаги и бумажных изделий</structure:Description>
+		</structure:Code>
+		<structure:Code value="18">
+			<structure:Description xml:lang="ru">Деятельность полиграфическая и копирование носителей информации</structure:Description>
+		</structure:Code>
+		<structure:Code value="19">
+			<structure:Description xml:lang="ru">Производство кокса и нефтепродуктов</structure:Description>
+		</structure:Code>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">Производство химических веществ и химических продуктов</structure:Description>
+		</structure:Code>
+		<structure:Code value="21">
+			<structure:Description xml:lang="ru">Производство лекарственных средств и материалов, применяемых в медицинских целях и ветеринарии</structure:Description>
+		</structure:Code>
+		<structure:Code value="22">
+			<structure:Description xml:lang="ru">Производство резиновых и пластмассовых изделий</structure:Description>
+		</structure:Code>
+		<structure:Code value="23">
+			<structure:Description xml:lang="ru">Производство прочей неметаллической минеральной продукции</structure:Description>
+		</structure:Code>
+		<structure:Code value="24">
+			<structure:Description xml:lang="ru">Производство металлургическое</structure:Description>
+		</structure:Code>
+		<structure:Code value="25">
+			<structure:Description xml:lang="ru">Производство готовых металлических изделий, кроме машин и оборудования</structure:Description>
+		</structure:Code>
+		<structure:Code value="26">
+			<structure:Description xml:lang="ru">Производство компьютеров, электронных и оптических изделий</structure:Description>
+		</structure:Code>
+		<structure:Code value="27">
+			<structure:Description xml:lang="ru">Производство электрического оборудования</structure:Description>
+		</structure:Code>
+		<structure:Code value="28">
+			<structure:Description xml:lang="ru">Производство машин и оборудования, не включенных в другие группировки</structure:Description>
+		</structure:Code>
+		<structure:Code value="29">
+			<structure:Description xml:lang="ru">Производство автотранспортных средств, прицепов и полуприцепов</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">Производство прочих транспортных средств и оборудования</structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">Производство мебели</structure:Description>
+		</structure:Code>
+		<structure:Code value="D">
+			<structure:Description xml:lang="ru">ОБЕСПЕЧЕНИЕ ЭЛЕКТРИЧЕСКОЙ ЭНЕРГИЕЙ, ГАЗОМ И ПАРОМ; КОНДИЦИОНИРОВАНИЕ ВОЗДУХА</structure:Description>
+		</structure:Code>
+		<structure:Code value="35">
+			<structure:Description xml:lang="ru">Обеспечение электрической энергией, газом и паром; кондиционирование воздуха</structure:Description>
+		</structure:Code>
+		<structure:Code value="E">
+			<structure:Description xml:lang="ru">ВОДОСНАБЖЕНИЕ; ВОДООТВЕДЕНИЕ, ОРГАНИЗАЦИЯ СБОРА И УТИЛИЗАЦИИ ОТХОДОВ, ДЕЯТЕЛЬНОСТЬ ПО ЛИКВИДАЦИИ ЗАГРЯЗНЕНИЙ</structure:Description>
+		</structure:Code>
+		<structure:Code value="36">
+			<structure:Description xml:lang="ru">Забор, очистка и распределение воды</structure:Description>
+		</structure:Code>
+		<structure:Code value="37">
+			<structure:Description xml:lang="ru">Сбор и обработка сточных вод</structure:Description>
+		</structure:Code>
+		<structure:Code value="37.0">
+			<structure:Description xml:lang="ru">Сбор и обработка сточных вод</structure:Description>
+		</structure:Code>
+		<structure:Code value="F">
+			<structure:Description xml:lang="ru">СТРОИТЕЛЬСТВО</structure:Description>
+		</structure:Code>
+		<structure:Code value="42">
+			<structure:Description xml:lang="ru">Строительство инженерных сооружений</structure:Description>
+		</structure:Code>
+		<structure:Code value="G">
+			<structure:Description xml:lang="ru">ТОРГОВЛЯ ОПТОВАЯ И РОЗНИЧНАЯ; РЕМОНТ АВТОТРАНСПОРТНЫХ СРЕДСТВ И МОТОЦИКЛОВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="45">
+			<structure:Description xml:lang="ru">Торговля оптовая и розничная автотранспортными средствами и мотоциклами и их ремонт</structure:Description>
+		</structure:Code>
+		<structure:Code value="47">
+			<structure:Description xml:lang="ru">Торговля розничная, кроме торговли автотранспортными средствами и мотоциклами</structure:Description>
+		</structure:Code>
+		<structure:Code value="H">
+			<structure:Description xml:lang="ru">ТРАНСПОРТИРОВКА И ХРАНЕНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="49">
+			<structure:Description xml:lang="ru">Деятельность сухопутного и трубопроводного транспорта</structure:Description>
+		</structure:Code>
+		<structure:Code value="50">
+			<structure:Description xml:lang="ru">Деятельность водного транспорта</structure:Description>
+		</structure:Code>
+		<structure:Code value="51">
+			<structure:Description xml:lang="ru">Деятельность воздушного и космического транспорта</structure:Description>
+		</structure:Code>
+		<structure:Code value="52">
+			<structure:Description xml:lang="ru">Складское хозяйство и вспомогательная транспортная деятельность</structure:Description>
+		</structure:Code>
+		<structure:Code value="53">
+			<structure:Description xml:lang="ru">Деятельность почтовой связи и курьерская деятельность</structure:Description>
+		</structure:Code>
+		<structure:Code value="I">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ГОСТИНИЦ И ПРЕДПРИЯТИЙ ОБЩЕСТВЕННОГО ПИТАНИЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="56">
+			<structure:Description xml:lang="ru">Деятельность по предоставлению продуктов питания и напитков</structure:Description>
+		</structure:Code>
+		<structure:Code value="J">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ В ОБЛАСТИ ИНФОРМАЦИИ И СВЯЗИ</structure:Description>
+		</structure:Code>
+		<structure:Code value="61">
+			<structure:Description xml:lang="ru">Деятельность в сфере телекоммуникаций</structure:Description>
+		</structure:Code>
+		<structure:Code value="L">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ПО ОПЕРАЦИЯМ С НЕДВИЖИМЫМ ИМУЩЕСТВОМ</structure:Description>
+		</structure:Code>
+		<structure:Code value="68">
+			<structure:Description xml:lang="ru">Операции с недвижимым имуществом</structure:Description>
+		</structure:Code>
+		<structure:Code value="M">
+			<structure:Description xml:lang="ru">ДЕЯТЕЛЬНОСТЬ ПРОФЕССИОНАЛЬНАЯ, НАУЧНАЯ И ТЕХНИЧЕСКАЯ</structure:Description>
+		</structure:Code>
+		<structure:Code value="72">
+			<structure:Description xml:lang="ru">Научные исследования и разработки</structure:Description>
+		</structure:Code>
+		<structure:Code value="75">
+			<structure:Description xml:lang="ru">Деятельность ветеринарная</structure:Description>
+		</structure:Code>
+		<structure:Code value="O">
+			<structure:Description xml:lang="ru">ГОСУДАРСТВЕННОЕ УПРАВЛЕНИЕ И ОБЕСПЕЧЕНИЕ ВОЕННОЙ БЕЗОПАСНОСТИ; СОЦИАЛЬНОЕ ОБЕСПЕЧЕНИЕ</structure:Description>
+		</structure:Code>
+		<structure:Code value="84">
+			<structure:Description xml:lang="ru">Деятельность органов государственного управления по обеспечению военной безопасности, обязательному социальному обеспечению</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_OKEI">
+		<structure:Name xml:lang="ru">Классификатор единиц измерения (ОКЕИ)</structure:Name>
+		<structure:Code value="008">
+			<structure:Description xml:lang="ru">Километр;^тысяча метров</structure:Description>
+		</structure:Code>
+		<structure:Code value="055">
+			<structure:Description xml:lang="ru">Квадратный метр</structure:Description>
+		</structure:Code>
+		<structure:Code value="058">
+			<structure:Description xml:lang="ru">Тысяча квадратных метров</structure:Description>
+		</structure:Code>
+		<structure:Code value="059">
+			<structure:Description xml:lang="ru">Гектар</structure:Description>
+		</structure:Code>
+		<structure:Code value="168">
+			<structure:Description xml:lang="ru">Тонна;^метрическая тонна (1000 кг)</structure:Description>
+		</structure:Code>
+		<structure:Code value="214">
+			<structure:Description xml:lang="ru">Киловатт</structure:Description>
+		</structure:Code>
+		<structure:Code value="215">
+			<structure:Description xml:lang="ru">Мегаватт;^тысяча киловатт</structure:Description>
+		</structure:Code>
+		<structure:Code value="228">
+			<structure:Description xml:lang="ru">Мегавольт-ампер (тысяча киловольт-ампер)</structure:Description>
+		</structure:Code>
+		<structure:Code value="598">
+			<structure:Description xml:lang="ru">Кубический метр в час</structure:Description>
+		</structure:Code>
+		<structure:Code value="796">
+			<structure:Description xml:lang="ru">Штука</structure:Description>
+		</structure:Code>
+		<structure:Code value="798">
+			<structure:Description xml:lang="ru">Тысяча штук</structure:Description>
+		</structure:Code>
+		<structure:Code value="799">
+			<structure:Description xml:lang="ru">Миллион штук</structure:Description>
+		</structure:Code>
+		<structure:Code value="018">
+			<structure:Description xml:lang="ru">Погонный метр</structure:Description>
+		</structure:Code>
+		<structure:Code value="056">
+			<structure:Description xml:lang="ru">Миллион квадратных дециметров</structure:Description>
+		</structure:Code>
+		<structure:Code value="057">
+			<structure:Description xml:lang="ru">Миллион квадратных метров</structure:Description>
+		</structure:Code>
+		<structure:Code value="060">
+			<structure:Description xml:lang="ru">Тысяча гектаров</structure:Description>
+		</structure:Code>
+		<structure:Code value="082">
+			<structure:Description xml:lang="ru">Тысяча квадратных метров общей площади</structure:Description>
+		</structure:Code>
+		<structure:Code value="114">
+			<structure:Description xml:lang="ru">Тысяча кубических метров</structure:Description>
+		</structure:Code>
+		<structure:Code value="115">
+			<structure:Description xml:lang="ru">Миллиард кубических метров</structure:Description>
+		</structure:Code>
+		<structure:Code value="120">
+			<structure:Description xml:lang="ru">Миллион декалитров</structure:Description>
+		</structure:Code>
+		<structure:Code value="125">
+			<structure:Description xml:lang="ru">Миллион кубических метров переработки газа</structure:Description>
+		</structure:Code>
+		<structure:Code value="129">
+			<structure:Description xml:lang="ru">Миллион полулитров</structure:Description>
+		</structure:Code>
+		<structure:Code value="169">
+			<structure:Description xml:lang="ru">Тысяча тонн</structure:Description>
+		</structure:Code>
+		<structure:Code value="177">
+			<structure:Description xml:lang="ru">Тысяча тонн единовременного хранения</structure:Description>
+		</structure:Code>
+		<structure:Code value="178">
+			<structure:Description xml:lang="ru">Тысяча тонн переработки</structure:Description>
+		</structure:Code>
+		<structure:Code value="238">
+			<structure:Description xml:lang="ru">Гигакалория в час</structure:Description>
+		</structure:Code>
+		<structure:Code value="242">
+			<structure:Description xml:lang="ru">Миллион киловольт-ампер</structure:Description>
+		</structure:Code>
+		<structure:Code value="252">
+			<structure:Description xml:lang="ru">Тысяча лошадиных сил</structure:Description>
+		</structure:Code>
+		<structure:Code value="385">
+			<structure:Description xml:lang="ru">Миллион рублей</structure:Description>
+		</structure:Code>
+		<structure:Code value="386">
+			<structure:Description xml:lang="ru">Миллиард рублей</structure:Description>
+		</structure:Code>
+		<structure:Code value="534">
+			<structure:Description xml:lang="ru">Тонна в час</structure:Description>
+		</structure:Code>
+		<structure:Code value="535">
+			<structure:Description xml:lang="ru">Тонна в сутки</structure:Description>
+		</structure:Code>
+		<structure:Code value="536">
+			<structure:Description xml:lang="ru">Тонна в смену</structure:Description>
+		</structure:Code>
+		<structure:Code value="543">
+			<structure:Description xml:lang="ru">Тысяча условных банок в смену</structure:Description>
+		</structure:Code>
+		<structure:Code value="545">
+			<structure:Description xml:lang="ru">Посещение в смену</structure:Description>
+		</structure:Code>
+		<structure:Code value="550">
+			<structure:Description xml:lang="ru">Миллион тонн в год</structure:Description>
+		</structure:Code>
+		<structure:Code value="552">
+			<structure:Description xml:lang="ru">Тонна переработки в сутки</structure:Description>
+		</structure:Code>
+		<structure:Code value="555">
+			<structure:Description xml:lang="ru">Тысяча центнеров переработки в сутки</structure:Description>
+		</structure:Code>
+		<structure:Code value="557">
+			<structure:Description xml:lang="ru">Миллион голов в год</structure:Description>
+		</structure:Code>
+		<structure:Code value="558">
+			<structure:Description xml:lang="ru">Тысяча птицемест</structure:Description>
+		</structure:Code>
+		<structure:Code value="559">
+			<structure:Description xml:lang="ru">Тысяча кур-несушек</structure:Description>
+		</structure:Code>
+		<structure:Code value="642">
+			<structure:Description xml:lang="ru">Единица</structure:Description>
+		</structure:Code>
+		<structure:Code value="661">
+			<structure:Description xml:lang="ru">Канал</structure:Description>
+		</structure:Code>
+		<structure:Code value="698">
+			<structure:Description xml:lang="ru">Место</structure:Description>
+		</structure:Code>
+		<structure:Code value="699">
+			<structure:Description xml:lang="ru">Тысяча мест</structure:Description>
+		</structure:Code>
+		<structure:Code value="709">
+			<structure:Description xml:lang="ru">Тысяча номеров</structure:Description>
+		</structure:Code>
+		<structure:Code value="792">
+			<structure:Description xml:lang="ru">Человек</structure:Description>
+		</structure:Code>
+		<structure:Code value="838">
+			<structure:Description xml:lang="ru">Миллион пар</structure:Description>
+		</structure:Code>
+		<structure:Code value="839">
+			<structure:Description xml:lang="ru">Комплект</structure:Description>
+		</structure:Code>
+		<structure:Code value="883">
+			<structure:Description xml:lang="ru">Миллион условных банок</structure:Description>
+		</structure:Code>
+		<structure:Code value="886">
+			<structure:Description xml:lang="ru">Миллион условных кусков</structure:Description>
+		</structure:Code>
+		<structure:Code value="895">
+			<structure:Description xml:lang="ru">Миллион условных кирпичей</structure:Description>
+		</structure:Code>
+		<structure:Code value="906">
+			<structure:Description xml:lang="ru">Посадочное место</structure:Description>
+		</structure:Code>
+		<structure:Code value="916">
+			<structure:Description xml:lang="ru">Условный ремонт в год</structure:Description>
+		</structure:Code>
+		<structure:Code value="987">
+			<structure:Description xml:lang="ru">Миллион краско-оттисков</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_OKATO">
+		<structure:Name xml:lang="ru">Классификатор объектов административно-территориального деления (ОКАТО)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="643004.АГ">
+			<structure:Description xml:lang="ru">Российская Федерация без учета новых субъектов (с 01.01.2023)</structure:Description>
+		</structure:Code>
+		<structure:Code value="030">
+			<structure:Description xml:lang="ru">Центральный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="14000000000">
+			<structure:Description xml:lang="ru">Белгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="15000000000">
+			<structure:Description xml:lang="ru">Брянская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="17000000000">
+			<structure:Description xml:lang="ru">Владимирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="20000000000">
+			<structure:Description xml:lang="ru">Воронежская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="24000000000">
+			<structure:Description xml:lang="ru">Ивановская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="29000000000">
+			<structure:Description xml:lang="ru">Калужская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="34000000000">
+			<structure:Description xml:lang="ru">Костромская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="38000000000">
+			<structure:Description xml:lang="ru">Курская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="42000000000">
+			<structure:Description xml:lang="ru">Липецкая область</structure:Description>
+		</structure:Code>
+		<structure:Code value="46000000000">
+			<structure:Description xml:lang="ru">Московская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="54000000000">
+			<structure:Description xml:lang="ru">Орловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="61000000000">
+			<structure:Description xml:lang="ru">Рязанская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="66000000000">
+			<structure:Description xml:lang="ru">Смоленская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="68000000000">
+			<structure:Description xml:lang="ru">Тамбовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="28000000000">
+			<structure:Description xml:lang="ru">Тверская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="70000000000">
+			<structure:Description xml:lang="ru">Тульская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="78000000000">
+			<structure:Description xml:lang="ru">Ярославская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="45000000000">
+			<structure:Description xml:lang="ru">Город Москва столица Российской Федерации город федерального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="031">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="86000000000">
+			<structure:Description xml:lang="ru">Республика Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="87000000000">
+			<structure:Description xml:lang="ru">Республика Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="11000000000">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11100000000">
+			<structure:Description xml:lang="ru">Ненецкий автономный округ (Архангельская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="11001000000">
+			<structure:Description xml:lang="ru">Архангельская область (кроме Ненецкого автономного округа)</structure:Description>
+		</structure:Code>
+		<structure:Code value="19000000000">
+			<structure:Description xml:lang="ru">Вологодская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="27000000000">
+			<structure:Description xml:lang="ru">Калининградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="41000000000">
+			<structure:Description xml:lang="ru">Ленинградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="47000000000">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="49000000000">
+			<structure:Description xml:lang="ru">Новгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="58000000000">
+			<structure:Description xml:lang="ru">Псковская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="40000000000">
+			<structure:Description xml:lang="ru">Город Санкт-Петербург город федерального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="040">
+			<structure:Description xml:lang="ru">Южный федеральный округ (с 29.07.2016)</structure:Description>
+		</structure:Code>
+		<structure:Code value="79000000000">
+			<structure:Description xml:lang="ru">Республика Адыгея (Адыгея)</structure:Description>
+		</structure:Code>
+		<structure:Code value="85000000000">
+			<structure:Description xml:lang="ru">Республика Калмыкия</structure:Description>
+		</structure:Code>
+		<structure:Code value="35000000000">
+			<structure:Description xml:lang="ru">Республика Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="03000000000">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="12000000000">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="18000000000">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="60000000000">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="67000000000">
+			<structure:Description xml:lang="ru">Город федерального значения Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="038">
+			<structure:Description xml:lang="ru">Северо-Кавказский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="82000000000">
+			<structure:Description xml:lang="ru">Республика Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="26000000000">
+			<structure:Description xml:lang="ru">Республика Ингушетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="83000000000">
+			<structure:Description xml:lang="ru">Кабардино-Балкарская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="91000000000">
+			<structure:Description xml:lang="ru">Карачаево-Черкесская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="90000000000">
+			<structure:Description xml:lang="ru">Республика Северная Осетия-Алания</structure:Description>
+		</structure:Code>
+		<structure:Code value="96000000000">
+			<structure:Description xml:lang="ru">Чеченская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="07000000000">
+			<structure:Description xml:lang="ru">Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="033">
+			<structure:Description xml:lang="ru">Приволжский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="80000000000">
+			<structure:Description xml:lang="ru">Республика Башкортостан</structure:Description>
+		</structure:Code>
+		<structure:Code value="88000000000">
+			<structure:Description xml:lang="ru">Республика Марий Эл</structure:Description>
+		</structure:Code>
+		<structure:Code value="89000000000">
+			<structure:Description xml:lang="ru">Республика Мордовия</structure:Description>
+		</structure:Code>
+		<structure:Code value="92000000000">
+			<structure:Description xml:lang="ru">Республика Татарстан (Татарстан)</structure:Description>
+		</structure:Code>
+		<structure:Code value="94000000000">
+			<structure:Description xml:lang="ru">Удмуртская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="97000000000">
+			<structure:Description xml:lang="ru">Чувашская Республика - Чувашия</structure:Description>
+		</structure:Code>
+		<structure:Code value="57000000000">
+			<structure:Description xml:lang="ru">Пермский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="33000000000">
+			<structure:Description xml:lang="ru">Кировская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="22000000000">
+			<structure:Description xml:lang="ru">Нижегородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="53000000000">
+			<structure:Description xml:lang="ru">Оренбургская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="56000000000">
+			<structure:Description xml:lang="ru">Пензенская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="36000000000">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="63000000000">
+			<structure:Description xml:lang="ru">Саратовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="73000000000">
+			<structure:Description xml:lang="ru">Ульяновская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="034">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="37000000000">
+			<structure:Description xml:lang="ru">Курганская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="65000000000">
+			<structure:Description xml:lang="ru">Свердловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71000000000">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="71100000000">
+			<structure:Description xml:lang="ru">Ханты-Мансийский автономный округ - Югра (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="71140000000">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий автономный округ (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="71001000000">
+			<structure:Description xml:lang="ru">Тюменская область (кроме Ханты-Мансийского автономного округа-Югры и Ямало-Ненецкого автономного округа)</structure:Description>
+		</structure:Code>
+		<structure:Code value="75000000000">
+			<structure:Description xml:lang="ru">Челябинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="035">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="041">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ (с 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="84000000000">
+			<structure:Description xml:lang="ru">Республика Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="93000000000">
+			<structure:Description xml:lang="ru">Республика Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="95000000000">
+			<structure:Description xml:lang="ru">Республика Хакасия</structure:Description>
+		</structure:Code>
+		<structure:Code value="01000000000">
+			<structure:Description xml:lang="ru">Алтайский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="04000000000">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="25000000000">
+			<structure:Description xml:lang="ru">Иркутская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="32000000000">
+			<structure:Description xml:lang="ru">Кемеровская область - Кузбасс</structure:Description>
+		</structure:Code>
+		<structure:Code value="50000000000">
+			<structure:Description xml:lang="ru">Новосибирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="52000000000">
+			<structure:Description xml:lang="ru">Омская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="69000000000">
+			<structure:Description xml:lang="ru">Томская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="036">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="042">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ (с 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="81000000000">
+			<structure:Description xml:lang="ru">Республика Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="76000000000">
+			<structure:Description xml:lang="ru">Забайкальский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="98000000000">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="30000000000">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="05000000000">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="08000000000">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="10000000000">
+			<structure:Description xml:lang="ru">Амурская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="44000000000">
+			<structure:Description xml:lang="ru">Магаданская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="64000000000">
+			<structure:Description xml:lang="ru">Сахалинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="99000000000">
+			<structure:Description xml:lang="ru">Еврейская автономная область</structure:Description>
+		</structure:Code>
+		<structure:Code value="77000000000">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="s_mosh">
+		<structure:Name xml:lang="ru">Номенклатура мощностей</structure:Name>
+		<structure:Code value="3531">
+			<structure:Description xml:lang="ru">Автобусы</structure:Description>
+		</structure:Code>
+		<structure:Code value="120">
+			<structure:Description xml:lang="ru">Автовокзал (пассажиров в час)</structure:Description>
+		</structure:Code>
+		<structure:Code value="1472">
+			<structure:Description xml:lang="ru">Автозаправочные станции</structure:Description>
+		</structure:Code>
+		<structure:Code value="3344">
+			<structure:Description xml:lang="ru">Автоматические линии и комплекты деревообрабатывающего оборудования для производства столярных строительных изделий и мебели</structure:Description>
+		</structure:Code>
+		<structure:Code value="3511">
+			<structure:Description xml:lang="ru">Автомобили грузовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="3521">
+			<structure:Description xml:lang="ru">Автомобили легковые</structure:Description>
+		</structure:Code>
+		<structure:Code value="1471">
+			<structure:Description xml:lang="ru">Автомобильные газозаправочные станции сжиженного нефтяного газа</structure:Description>
+		</structure:Code>
+		<structure:Code value="1470">
+			<structure:Description xml:lang="ru">Автомобильные газонаполнительные компрессорные станции</structure:Description>
+		</structure:Code>
+		<structure:Code value="6514">
+			<structure:Description xml:lang="ru">Автомобильные дороги общего пользования асфальтобетонные</structure:Description>
+		</structure:Code>
+		<structure:Code value="6516">
+			<structure:Description xml:lang="ru">Автомобильные дороги общего пользования из щебеночных,гравийных и других материалов,обработанных вяжущими материалами</structure:Description>
+		</structure:Code>
+		<structure:Code value="6513">
+			<structure:Description xml:lang="ru">Автомобильные дороги общего пользования цементнобетонные</structure:Description>
+		</structure:Code>
+		<structure:Code value="6515">
+			<structure:Description xml:lang="ru">Автомобильные дороги общего пользования щебеночные и гравийные</structure:Description>
+		</structure:Code>
+		<structure:Code value="6510">
+			<structure:Description xml:lang="ru">Автомобильные дороги с твердым покрытием</structure:Description>
+		</structure:Code>
+		<structure:Code value="6511">
+			<structure:Description xml:lang="ru">Автомобильные дороги с твердым покрытием необщего пользования</structure:Description>
+		</structure:Code>
+		<structure:Code value="7781">
+			<structure:Description xml:lang="ru">Автомобильные дороги с твердым покрытием необщего пользования в сельском хозяйстве</structure:Description>
+		</structure:Code>
+		<structure:Code value="7830">
+			<structure:Description xml:lang="ru">Автомобильные дороги с твердым покрытием необщего пользования для фермерских хозяйств</structure:Description>
+		</structure:Code>
+		<structure:Code value="6512">
+			<structure:Description xml:lang="ru">Автомобильные дороги с твердым покрытием общего пользования</structure:Description>
+		</structure:Code>
+		<structure:Code value="6540">
+			<structure:Description xml:lang="ru">Автомобильные дороги с твердым покрытием общего пользования местного значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="6517">
+			<structure:Description xml:lang="ru">Автомобильные дороги с твердым покрытием общего пользования регионального или межмуниципального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="6520">
+			<structure:Description xml:lang="ru">Автомобильные дороги с твердым покрытием общего пользования федерального значения</structure:Description>
+		</structure:Code>
+		<structure:Code value="151">
+			<structure:Description xml:lang="ru">Автомойка (единиц)</structure:Description>
+		</structure:Code>
+		<structure:Code value="121">
+			<structure:Description xml:lang="ru">Автомойка (моечных постов)</structure:Description>
+		</structure:Code>
+		<structure:Code value="554">
+			<structure:Description xml:lang="ru">Автоцентр</structure:Description>
+		</structure:Code>
+		<structure:Code value="3194">
+			<structure:Description xml:lang="ru">Аккумуляторы и аккумуляторные батареи свинцовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="1961">
+			<structure:Description xml:lang="ru">Алюминий вторичный</structure:Description>
+		</structure:Code>
+		<structure:Code value="1922">
+			<structure:Description xml:lang="ru">Алюминий первичный, включая силумин</structure:Description>
+		</structure:Code>
+		<structure:Code value="2111">
+			<structure:Description xml:lang="ru">Аммиак синтетический</structure:Description>
+		</structure:Code>
+		<structure:Code value="6341">
+			<structure:Description xml:lang="ru">Аммиакопроводы магистральные</structure:Description>
+		</structure:Code>
+		<structure:Code value="144">
+			<structure:Description xml:lang="ru">Антенно-мачтовое сооружение цифрового наземного телерадиовещания</structure:Description>
+		</structure:Code>
+		<structure:Code value="6752">
+			<structure:Description xml:lang="ru">Антенно-мачтовые сооружения для сотовой связи</structure:Description>
+		</structure:Code>
+		<structure:Code value="9010">
+			<structure:Description xml:lang="ru">Аппаратура видеозаписи и воспроизведения бытовая</structure:Description>
+		</structure:Code>
+		<structure:Code value="3225">
+			<structure:Description xml:lang="ru">Аппаратура высоковольтная электрическая</structure:Description>
+		</structure:Code>
+		<structure:Code value="3221">
+			<structure:Description xml:lang="ru">Аппаратура низковольтная электрическая</structure:Description>
+		</structure:Code>
+		<structure:Code value="3271">
+			<structure:Description xml:lang="ru">Арматура промышленная трубопроводная, задвижки и затворы</structure:Description>
+		</structure:Code>
+		<structure:Code value="7752">
+			<structure:Description xml:lang="ru">Артезианские скважины</structure:Description>
+		</structure:Code>
+		<structure:Code value="4323">
+			<structure:Description xml:lang="ru">Асфальтобетон</structure:Description>
+		</structure:Code>
+		<structure:Code value="6722">
+			<structure:Description xml:lang="ru">АТС в сельской местности</structure:Description>
+		</structure:Code>
+		<structure:Code value="6432">
+			<structure:Description xml:lang="ru">Аэровокзалы, пропускная способность (пассажиров в час)</structure:Description>
+		</structure:Code>
+		<structure:Code value="6753">
+			<structure:Description xml:lang="ru">Башня сотовой связи</structure:Description>
+		</structure:Code>
+		<structure:Code value="5352">
+			<structure:Description xml:lang="ru">Безалкогольные напитки</structure:Description>
+		</structure:Code>
+		<structure:Code value="5681">
+			<structure:Description xml:lang="ru">Белок кормовой микробиологический</structure:Description>
+		</structure:Code>
+		<structure:Code value="48500">
+			<structure:Description xml:lang="ru">Бетон товарный</structure:Description>
+		</structure:Code>
+		<structure:Code value="4415">
+			<structure:Description xml:lang="ru">Блоки</structure:Description>
+		</structure:Code>
+		<structure:Code value="4417">
+			<structure:Description xml:lang="ru">Блоки из естественного камня</structure:Description>
+		</structure:Code>
+		<structure:Code value="4418">
+			<structure:Description xml:lang="ru">Блоки крупные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4416">
+			<structure:Description xml:lang="ru">Блоки мелкие (без блоков из ячеистого бетона)</structure:Description>
+		</structure:Code>
+		<structure:Code value="4221">
+			<structure:Description xml:lang="ru">Бумага</structure:Description>
+		</structure:Code>
+		<structure:Code value="7741">
+			<structure:Description xml:lang="ru">Буровые колодцы</structure:Description>
+		</structure:Code>
+		<structure:Code value="2302">
+			<structure:Description xml:lang="ru">Бутадиен</structure:Description>
+		</structure:Code>
+		<structure:Code value="5159">
+			<structure:Description xml:lang="ru">Быстрозамороженные мясные блюда</structure:Description>
+		</structure:Code>
+		<structure:Code value="4335">
+			<structure:Description xml:lang="ru">Ванны</structure:Description>
+		</structure:Code>
+		<structure:Code value="146">
+			<structure:Description xml:lang="ru">Вертодром (единиц)</structure:Description>
+		</structure:Code>
+		<structure:Code value="129">
+			<structure:Description xml:lang="ru">Вертодром (тыс. кв. м.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="127">
+			<structure:Description xml:lang="ru">Ветеринарный пункт</structure:Description>
+		</structure:Code>
+		<structure:Code value="6271">
+			<structure:Description xml:lang="ru">Взлетно-посадочные полосы с твердым покрытием количество полос</structure:Description>
+		</structure:Code>
+		<structure:Code value="6272">
+			<structure:Description xml:lang="ru">Взлетно-посадочные полосы с твердым покрытием тыс. кв. м.</structure:Description>
+		</structure:Code>
+		<structure:Code value="5355">
+			<structure:Description xml:lang="ru">Винные изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="5721">
+			<structure:Description xml:lang="ru">Витамины</structure:Description>
+		</structure:Code>
+		<structure:Code value="7723">
+			<structure:Description xml:lang="ru">Внутрихозяйственный водопровод</structure:Description>
+		</structure:Code>
+		<structure:Code value="5350">
+			<structure:Description xml:lang="ru">Вода минеральная</structure:Description>
+		</structure:Code>
+		<structure:Code value="5356">
+			<structure:Description xml:lang="ru">Водка и ликеро-водочные изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="7786">
+			<structure:Description xml:lang="ru">Водопроводные сети к производственным объектам</structure:Description>
+		</structure:Code>
+		<structure:Code value="7721">
+			<structure:Description xml:lang="ru">Водопроводы магистральные сельскохозяйственного назначения</structure:Description>
+		</structure:Code>
+		<structure:Code value="1133">
+			<structure:Description xml:lang="ru">Волокна и нити синтетические и искусственные</structure:Description>
+		</structure:Code>
+		<structure:Code value="2160">
+			<structure:Description xml:lang="ru">Волокна и нити химические</structure:Description>
+		</structure:Code>
+		<structure:Code value="6754">
+			<structure:Description xml:lang="ru">Волоконно-оптические линии связи (передачи)</structure:Description>
+		</structure:Code>
+		<structure:Code value="6221">
+			<structure:Description xml:lang="ru">Вторые пути</structure:Description>
+		</structure:Code>
+		<structure:Code value="1421">
+			<structure:Description xml:lang="ru">Газопроводы магистральные и отводы от них</structure:Description>
+		</structure:Code>
+		<structure:Code value="7777">
+			<structure:Description xml:lang="ru">Газопроводы-отводы высокого давления для газификации села</structure:Description>
+		</structure:Code>
+		<structure:Code value="1444">
+			<structure:Description xml:lang="ru">Газораспределительные станции, куб м/час</structure:Description>
+		</structure:Code>
+		<structure:Code value="1443">
+			<structure:Description xml:lang="ru">Газораспределительные станции, штук</structure:Description>
+		</structure:Code>
+		<structure:Code value="1361">
+			<structure:Description xml:lang="ru">Гидрокрекинг сырья</structure:Description>
+		</structure:Code>
+		<structure:Code value="145">
+			<structure:Description xml:lang="ru">Гидроксид калия (калий едкий, кали едкое)</structure:Description>
+		</structure:Code>
+		<structure:Code value="1347">
+			<structure:Description xml:lang="ru">Гидроочистка дизельного топлива</structure:Description>
+		</structure:Code>
+		<structure:Code value="1115">
+			<structure:Description xml:lang="ru">Гидроэлектростанции</structure:Description>
+		</structure:Code>
+		<structure:Code value="9002">
+			<structure:Description xml:lang="ru">Гипс</structure:Description>
+		</structure:Code>
+		<structure:Code value="1921">
+			<structure:Description xml:lang="ru">Глинозем</structure:Description>
+		</structure:Code>
+		<structure:Code value="6721">
+			<structure:Description xml:lang="ru">Городские АТС</structure:Description>
+		</structure:Code>
+		<structure:Code value="5743">
+			<structure:Description xml:lang="ru">Готовые лекарственные препараты</structure:Description>
+		</structure:Code>
+		<structure:Code value="8712">
+			<structure:Description xml:lang="ru">Гофрокартон</structure:Description>
+		</structure:Code>
+		<structure:Code value="1352">
+			<structure:Description xml:lang="ru">Депарафинизация дизельных и керосиновых фракций парафина</structure:Description>
+		</structure:Code>
+		<structure:Code value="1351">
+			<structure:Description xml:lang="ru">Депарафинизация дизельных и керосиновых фракций тыс.т сырья</structure:Description>
+		</structure:Code>
+		<structure:Code value="3032">
+			<structure:Description xml:lang="ru">Дизели и дизель-генераторы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1117">
+			<structure:Description xml:lang="ru">Дизельные электростанции в районах Крайнего Севера</structure:Description>
+		</structure:Code>
+		<structure:Code value="553">
+			<structure:Description xml:lang="ru">Железнодорожные вокзалы, расчетной единовременной вместимости</structure:Description>
+		</structure:Code>
+		<structure:Code value="6222">
+			<structure:Description xml:lang="ru">Железнодорожные пути к производственным объектам</structure:Description>
+		</structure:Code>
+		<structure:Code value="7526">
+			<structure:Description xml:lang="ru">Замена вышедших из строя трубопроводов на оросительной сети</structure:Description>
+		</structure:Code>
+		<structure:Code value="3545">
+			<structure:Description xml:lang="ru">Запасные части к автомобилям /детали механической обработки/</structure:Description>
+		</structure:Code>
+		<structure:Code value="1135">
+			<structure:Description xml:lang="ru">Здания сборные из бетона</structure:Description>
+		</structure:Code>
+		<structure:Code value="7211">
+			<structure:Description xml:lang="ru">Зерносеменохранилища</structure:Description>
+		</structure:Code>
+		<structure:Code value="5815">
+			<structure:Description xml:lang="ru">Зерносклады механизированные</structure:Description>
+		</structure:Code>
+		<structure:Code value="5821">
+			<structure:Description xml:lang="ru">Зерносушилки стационарные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4375">
+			<structure:Description xml:lang="ru">Известняковая и доломитовая мука</structure:Description>
+		</structure:Code>
+		<structure:Code value="9001">
+			<structure:Description xml:lang="ru">Известь</structure:Description>
+		</structure:Code>
+		<structure:Code value="4413">
+			<structure:Description xml:lang="ru">Изделие (блоки) из ячеистого бетона</structure:Description>
+		</structure:Code>
+		<structure:Code value="1127">
+			<structure:Description xml:lang="ru">Изделия деревянные строительные</structure:Description>
+		</structure:Code>
+		<structure:Code value="1119">
+			<structure:Description xml:lang="ru">Изделия из стекла полые</structure:Description>
+		</structure:Code>
+		<structure:Code value="3210">
+			<structure:Description xml:lang="ru">Изделия кабельные</structure:Description>
+		</structure:Code>
+		<structure:Code value="5021">
+			<structure:Description xml:lang="ru">Изделия кондитерские</structure:Description>
+		</structure:Code>
+		<structure:Code value="4550">
+			<structure:Description xml:lang="ru">Изделия санитарные керамические и из полимербетона</structure:Description>
+		</structure:Code>
+		<structure:Code value="4690">
+			<structure:Description xml:lang="ru">Изделия столярные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4770">
+			<structure:Description xml:lang="ru">Изделия трикотажные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4811">
+			<structure:Description xml:lang="ru">Изделия фарфоро-фаянсовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="4821">
+			<structure:Description xml:lang="ru">Изделия швейные /в нормативной стоимости обработки/</structure:Description>
+		</structure:Code>
+		<structure:Code value="132">
+			<structure:Description xml:lang="ru">Инкубатор по выведению цыплят</structure:Description>
+		</structure:Code>
+		<structure:Code value="3331">
+			<structure:Description xml:lang="ru">Инструмент металлообрабатывающий</structure:Description>
+		</structure:Code>
+		<structure:Code value="1138">
+			<structure:Description xml:lang="ru">Инструменты, оборудование,  приспособления, применяемые в медицинских целях, млн.руб</structure:Description>
+		</structure:Code>
+		<structure:Code value="3214">
+			<structure:Description xml:lang="ru">Кабели дальней и городской телефонной связи,волоконнооптические кабели и провода для воздушных линий электропередачи сечением 120 кв.мм и выше</structure:Description>
+		</structure:Code>
+		<structure:Code value="135">
+			<structure:Description xml:lang="ru">Канализационные сети к производственным объектам</structure:Description>
+		</structure:Code>
+		<structure:Code value="1473">
+			<structure:Description xml:lang="ru">Капитальные гаражи</structure:Description>
+		</structure:Code>
+		<structure:Code value="1474">
+			<structure:Description xml:lang="ru">Капитальные гаражи, количество машиномест</structure:Description>
+		</structure:Code>
+		<structure:Code value="4225">
+			<structure:Description xml:lang="ru">Картон</structure:Description>
+		</structure:Code>
+		<structure:Code value="5133">
+			<structure:Description xml:lang="ru">Картофелепродукты</structure:Description>
+		</structure:Code>
+		<structure:Code value="7226">
+			<structure:Description xml:lang="ru">Картофелехранилища для организаций сельского хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="8122">
+			<structure:Description xml:lang="ru">Картофелехранилища для организаций торговли</structure:Description>
+		</structure:Code>
+		<structure:Code value="2290">
+			<structure:Description xml:lang="ru">Катализаторы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1321">
+			<structure:Description xml:lang="ru">Каталитическое крекирование сырья</structure:Description>
+		</structure:Code>
+		<structure:Code value="1330">
+			<structure:Description xml:lang="ru">Каталитическое риформирование сырья</structure:Description>
+		</structure:Code>
+		<structure:Code value="4421">
+			<structure:Description xml:lang="ru">Керамзитовые блоки</structure:Description>
+		</structure:Code>
+		<structure:Code value="4419">
+			<structure:Description xml:lang="ru">Кирпич керамический</structure:Description>
+		</structure:Code>
+		<structure:Code value="4414">
+			<structure:Description xml:lang="ru">Кирпич силикатный</structure:Description>
+		</structure:Code>
+		<structure:Code value="4411">
+			<structure:Description xml:lang="ru">Кирпич строительный</structure:Description>
+		</structure:Code>
+		<structure:Code value="2112">
+			<structure:Description xml:lang="ru">Кислород</structure:Description>
+		</structure:Code>
+		<structure:Code value="2142">
+			<structure:Description xml:lang="ru">Кислота серная в моногидрате</structure:Description>
+		</structure:Code>
+		<structure:Code value="4791">
+			<structure:Description xml:lang="ru">Кожи мягкие</structure:Description>
+		</structure:Code>
+		<structure:Code value="5321">
+			<structure:Description xml:lang="ru">Колбасные изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="1691">
+			<structure:Description xml:lang="ru">Количество прокатных станов,шт</structure:Description>
+		</structure:Code>
+		<structure:Code value="1721">
+			<structure:Description xml:lang="ru">Количество станов холодного проката</structure:Description>
+		</structure:Code>
+		<structure:Code value="1731">
+			<structure:Description xml:lang="ru">Количество трубных станов</structure:Description>
+		</structure:Code>
+		<structure:Code value="7751">
+			<structure:Description xml:lang="ru">Колодцы шахтные</structure:Description>
+		</structure:Code>
+		<structure:Code value="7265">
+			<structure:Description xml:lang="ru">Комбинаты тепличные</structure:Description>
+		</structure:Code>
+		<structure:Code value="7525">
+			<structure:Description xml:lang="ru">Комплексная реконструкция орошаемых земель</structure:Description>
+		</structure:Code>
+		<structure:Code value="2119">
+			<structure:Description xml:lang="ru">Комплексные удобрения</structure:Description>
+		</structure:Code>
+		<structure:Code value="6582">
+			<structure:Description xml:lang="ru">Комплексы дорожного сервиса</structure:Description>
+		</structure:Code>
+		<structure:Code value="1441">
+			<structure:Description xml:lang="ru">Компрессорные станции на магистральных газопроводах, газовых промыслах и подземных хранилищах газа штук</structure:Description>
+		</structure:Code>
+		<structure:Code value="1442">
+			<structure:Description xml:lang="ru">Компрессорные станции на магистральных газопроводах, газовых промыслах и подземных хранилищах газа,тыс.квт</structure:Description>
+		</structure:Code>
+		<structure:Code value="5361">
+			<structure:Description xml:lang="ru">Консервы молочные</structure:Description>
+		</structure:Code>
+		<structure:Code value="5331">
+			<structure:Description xml:lang="ru">Консервы мясные</structure:Description>
+		</structure:Code>
+		<structure:Code value="5511">
+			<structure:Description xml:lang="ru">Консервы рыбные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4692">
+			<structure:Description xml:lang="ru">Конструкции деревянные клееные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4640">
+			<structure:Description xml:lang="ru">Конструкции и изделия сборные железобетонные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4621">
+			<structure:Description xml:lang="ru">Конструкции и изделия строительные из алюминия и алюминиевых сплавов</structure:Description>
+		</structure:Code>
+		<structure:Code value="4369">
+			<structure:Description xml:lang="ru">Конструкции легкие металлические</structure:Description>
+		</structure:Code>
+		<structure:Code value="1126">
+			<structure:Description xml:lang="ru">Конструкции сборные деревянные строительные (здания сборные деревянные)</structure:Description>
+		</structure:Code>
+		<structure:Code value="1615">
+			<structure:Description xml:lang="ru">Концентрат железной руды</structure:Description>
+		</structure:Code>
+		<structure:Code value="147">
+			<structure:Description xml:lang="ru">Корма для домашних животных</structure:Description>
+		</structure:Code>
+		<structure:Code value="7180">
+			<structure:Description xml:lang="ru">Кормоцехи для животноводства</structure:Description>
+		</structure:Code>
+		<structure:Code value="7222">
+			<structure:Description xml:lang="ru">Корнеплодохранилища (для кормов)</structure:Description>
+		</structure:Code>
+		<structure:Code value="5752">
+			<structure:Description xml:lang="ru">Косметические и парфюмерные средства</structure:Description>
+		</structure:Code>
+		<structure:Code value="6740">
+			<structure:Description xml:lang="ru">Космические аппараты</structure:Description>
+		</structure:Code>
+		<structure:Code value="1164">
+			<structure:Description xml:lang="ru">Котлы водогрейные на теплоэлектроцентралях</structure:Description>
+		</structure:Code>
+		<structure:Code value="1151">
+			<structure:Description xml:lang="ru">Котлы паровые на теплоэлектроцентралях</structure:Description>
+		</structure:Code>
+		<structure:Code value="4557">
+			<structure:Description xml:lang="ru">Краны-смесители</structure:Description>
+		</structure:Code>
+		<structure:Code value="2251">
+			<structure:Description xml:lang="ru">Лаки и краски</structure:Description>
+		</structure:Code>
+		<structure:Code value="2313">
+			<structure:Description xml:lang="ru">Лента конвейерная резинотканевая /транспортерная лента/</structure:Description>
+		</structure:Code>
+		<structure:Code value="3342">
+			<structure:Description xml:lang="ru">Линии автоматические и полуавтоматические станочные</structure:Description>
+		</structure:Code>
+		<structure:Code value="1132">
+			<structure:Description xml:lang="ru">Линии электропередачи для электрификации сельского хозяйства напряжением 0,4 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="1131">
+			<structure:Description xml:lang="ru">Линии электропередачи для электрификации сельского хозяйства напряжением 6-20 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="1120">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением   35   кВ   и   выше</structure:Description>
+		</structure:Code>
+		<structure:Code value="142">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением 0,4 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="7832">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением 0,4 кВ для фермерских хозяйств</structure:Description>
+		</structure:Code>
+		<structure:Code value="1123">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением 220 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="1142">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением 300-400 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="1121">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением 35 кВ и выше для  электрификации сельского хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="1122">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением 35-110 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="1124">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением 500 кВ и выше</structure:Description>
+		</structure:Code>
+		<structure:Code value="65880">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением 6-20 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="141">
+			<structure:Description xml:lang="ru">Линии электропередачи напряжением до 35 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="3641">
+			<structure:Description xml:lang="ru">Лифты</structure:Description>
+		</structure:Code>
+		<structure:Code value="3642">
+			<structure:Description xml:lang="ru">Лифты пассажирские</structure:Description>
+		</structure:Code>
+		<structure:Code value="20300">
+			<structure:Description xml:lang="ru">Магний</structure:Description>
+		</structure:Code>
+		<structure:Code value="5124">
+			<structure:Description xml:lang="ru">Макаронные изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="6786">
+			<structure:Description xml:lang="ru">Маломощные ретрансляторы УКВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="5129">
+			<structure:Description xml:lang="ru">Маргариновая продукция</structure:Description>
+		</structure:Code>
+		<structure:Code value="5009">
+			<structure:Description xml:lang="ru">Масло животное</structure:Description>
+		</structure:Code>
+		<structure:Code value="5032">
+			<structure:Description xml:lang="ru">Масло растительное методом отжима</structure:Description>
+		</structure:Code>
+		<structure:Code value="5031">
+			<structure:Description xml:lang="ru">Масло растительное методом экстракции</structure:Description>
+		</structure:Code>
+		<structure:Code value="1345">
+			<structure:Description xml:lang="ru">Масло смазочное</structure:Description>
+		</structure:Code>
+		<structure:Code value="7313">
+			<structure:Description xml:lang="ru">Материально-технические базы хранения машин</structure:Description>
+		</structure:Code>
+		<structure:Code value="3621">
+			<structure:Description xml:lang="ru">Машины сельскохозяйственные и запасные части к ним</structure:Description>
+		</structure:Code>
+		<structure:Code value="3781">
+			<structure:Description xml:lang="ru">Машины стиральные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4141">
+			<structure:Description xml:lang="ru">Мебель</structure:Description>
+		</structure:Code>
+		<structure:Code value="5731">
+			<structure:Description xml:lang="ru">Медицинская техника и запасные части к ней</structure:Description>
+		</structure:Code>
+		<structure:Code value="6751">
+			<structure:Description xml:lang="ru">Междугородние кабельные линии связи</structure:Description>
+		</structure:Code>
+		<structure:Code value="6715">
+			<structure:Description xml:lang="ru">Междугородные телефонные станции</structure:Description>
+		</structure:Code>
+		<structure:Code value="7451">
+			<structure:Description xml:lang="ru">Мельницы-крупорушки</structure:Description>
+		</structure:Code>
+		<structure:Code value="551">
+			<structure:Description xml:lang="ru">Метрополитены :единиц</structure:Description>
+		</structure:Code>
+		<structure:Code value="552">
+			<structure:Description xml:lang="ru">Метрополитены :линии в двухпутном исчислении</structure:Description>
+		</structure:Code>
+		<structure:Code value="6255">
+			<structure:Description xml:lang="ru">Механизированные причалы речных портов млн. т. груза в год</structure:Description>
+		</structure:Code>
+		<structure:Code value="6254">
+			<structure:Description xml:lang="ru">Механизированные причалы речных портов пог. м.</structure:Description>
+		</structure:Code>
+		<structure:Code value="4396">
+			<structure:Description xml:lang="ru">Минераловатные изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="5354">
+			<structure:Description xml:lang="ru">Молоко сухое обезжиренное, заменители цельного молока и сухая сыворотка</structure:Description>
+		</structure:Code>
+		<structure:Code value="6584">
+			<structure:Description xml:lang="ru">Мосты (пог.м.)</structure:Description>
+		</structure:Code>
+		<structure:Code value="6583">
+			<structure:Description xml:lang="ru">Мосты, количество</structure:Description>
+		</structure:Code>
+		<structure:Code value="5030">
+			<structure:Description xml:lang="ru">Мощности по производству растительного масла</structure:Description>
+		</structure:Code>
+		<structure:Code value="5380">
+			<structure:Description xml:lang="ru">Мощности по производству сыра</structure:Description>
+		</structure:Code>
+		<structure:Code value="5520">
+			<structure:Description xml:lang="ru">Мощности рыбоводных хозяйств по выращиванию товарной рыбы</structure:Description>
+		</structure:Code>
+		<structure:Code value="1742">
+			<structure:Description xml:lang="ru">Мощность коксовых батарей (кокс 6% влажности)</structure:Description>
+		</structure:Code>
+		<structure:Code value="1510">
+			<structure:Description xml:lang="ru">Мощность по добыче угля</structure:Description>
+		</structure:Code>
+		<structure:Code value="1431">
+			<structure:Description xml:lang="ru">Мощность по переработке газа</structure:Description>
+		</structure:Code>
+		<structure:Code value="1692">
+			<structure:Description xml:lang="ru">Мощность прокатных станов</structure:Description>
+		</structure:Code>
+		<structure:Code value="1722">
+			<structure:Description xml:lang="ru">Мощность станов холодного проката</structure:Description>
+		</structure:Code>
+		<structure:Code value="1732">
+			<structure:Description xml:lang="ru">Мощность трубных станов</structure:Description>
+		</structure:Code>
+		<structure:Code value="5310">
+			<structure:Description xml:lang="ru">Мясо</structure:Description>
+		</structure:Code>
+		<structure:Code value="130">
+			<structure:Description xml:lang="ru">Надземный (подземный) пешеходный переход</structure:Description>
+		</structure:Code>
+		<structure:Code value="155">
+			<structure:Description xml:lang="ru">Научные исследовательские лаборатории</structure:Description>
+		</structure:Code>
+		<structure:Code value="4434">
+			<structure:Description xml:lang="ru">Нерудные материалы</structure:Description>
+		</structure:Code>
+		<structure:Code value="4761">
+			<structure:Description xml:lang="ru">Нетканые материалы типа тканей</structure:Description>
+		</structure:Code>
+		<structure:Code value="6611">
+			<structure:Description xml:lang="ru">Нефтеемкости</structure:Description>
+		</structure:Code>
+		<structure:Code value="6311">
+			<structure:Description xml:lang="ru">Нефтепроводы магистральные</structure:Description>
+		</structure:Code>
+		<structure:Code value="6310">
+			<structure:Description xml:lang="ru">Нефтепроводы магистральные и нефтепродуктопроводы магистральные региональные, км</structure:Description>
+		</structure:Code>
+		<structure:Code value="6321">
+			<structure:Description xml:lang="ru">Нефтепродуктопроводы магистральные региональные</structure:Description>
+		</structure:Code>
+		<structure:Code value="1357">
+			<structure:Description xml:lang="ru">Нефтяной кокс</structure:Description>
+		</structure:Code>
+		<structure:Code value="6211">
+			<structure:Description xml:lang="ru">Новые железнодорожные линии</structure:Description>
+		</structure:Code>
+		<structure:Code value="7541">
+			<structure:Description xml:lang="ru">Обводнение пастбищ</structure:Description>
+		</structure:Code>
+		<structure:Code value="4967">
+			<structure:Description xml:lang="ru">Обои</structure:Description>
+		</structure:Code>
+		<structure:Code value="3258">
+			<structure:Description xml:lang="ru">Оборудование газоочистное</structure:Description>
+		</structure:Code>
+		<structure:Code value="3255">
+			<structure:Description xml:lang="ru">Оборудование для переработки полимерных материалов</structure:Description>
+		</structure:Code>
+		<structure:Code value="3257">
+			<structure:Description xml:lang="ru">Оборудование нефтегазоперерабатывающее</structure:Description>
+		</structure:Code>
+		<structure:Code value="3266">
+			<structure:Description xml:lang="ru">Оборудование нефтепромысловое, буровое геологоразведочное и запасные части к нему</structure:Description>
+		</structure:Code>
+		<structure:Code value="3754">
+			<structure:Description xml:lang="ru">Оборудование технологическое для перерабатывающих отраслей агропромышленного комплекса и запасные части к нему</structure:Description>
+		</structure:Code>
+		<structure:Code value="3756">
+			<structure:Description xml:lang="ru">Оборудование технологическое для предприятий строительной индустрии и строительных материалов</structure:Description>
+		</structure:Code>
+		<structure:Code value="3761">
+			<structure:Description xml:lang="ru">Оборудование технологическое и запасные части к нему для мукомольных комбикормовых предприятий и зернохранилищ</structure:Description>
+		</structure:Code>
+		<structure:Code value="3771">
+			<structure:Description xml:lang="ru">Оборудование технологическое и запасные части к нему для предприятий торговли, общественного питания и пищеблоков</structure:Description>
+		</structure:Code>
+		<structure:Code value="3251">
+			<structure:Description xml:lang="ru">Оборудование химическое и запасные части к нему</structure:Description>
+		</structure:Code>
+		<structure:Code value="4781">
+			<structure:Description xml:lang="ru">Обувь</structure:Description>
+		</structure:Code>
+		<structure:Code value="8190">
+			<structure:Description xml:lang="ru">Общетоварные склады</structure:Description>
+		</structure:Code>
+		<structure:Code value="7227">
+			<structure:Description xml:lang="ru">Овощехранилища для организаций сельского хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="8123">
+			<structure:Description xml:lang="ru">Овощехранилища для организаций торговли</structure:Description>
+		</structure:Code>
+		<structure:Code value="2120">
+			<structure:Description xml:lang="ru">Органические удобрения</structure:Description>
+		</structure:Code>
+		<structure:Code value="7510">
+			<structure:Description xml:lang="ru">Орошение земель</structure:Description>
+		</structure:Code>
+		<structure:Code value="7833">
+			<structure:Description xml:lang="ru">Орошение земель для фермерских хозяйств</structure:Description>
+		</structure:Code>
+		<structure:Code value="7550">
+			<structure:Description xml:lang="ru">Осушение земель</structure:Description>
+		</structure:Code>
+		<structure:Code value="7834">
+			<structure:Description xml:lang="ru">Осушение земель для фермерских хозяйств</structure:Description>
+		</structure:Code>
+		<structure:Code value="4643">
+			<structure:Description xml:lang="ru">Панели и другие конструкции для крупнопанельных домов</structure:Description>
+		</structure:Code>
+		<structure:Code value="4644">
+			<structure:Description xml:lang="ru">Панели и другие конструкции для крупнопанельных зданий социального и культурно-бытового назначения</structure:Description>
+		</structure:Code>
+		<structure:Code value="1311">
+			<structure:Description xml:lang="ru">Первичная переработка нефти</structure:Description>
+		</structure:Code>
+		<structure:Code value="6253">
+			<structure:Description xml:lang="ru">Перегрузочные комплексы морских портов млн. т. груза в год</structure:Description>
+		</structure:Code>
+		<structure:Code value="6252">
+			<structure:Description xml:lang="ru">Перегрузочные комплексы морских портов погон. м. причалов</structure:Description>
+		</structure:Code>
+		<structure:Code value="1772">
+			<structure:Description xml:lang="ru">Переработка металлолома</structure:Description>
+		</structure:Code>
+		<structure:Code value="4317">
+			<structure:Description xml:lang="ru">Песок</structure:Description>
+		</structure:Code>
+		<structure:Code value="4316">
+			<structure:Description xml:lang="ru">Песчано-гравийная смесь</structure:Description>
+		</structure:Code>
+		<structure:Code value="5353">
+			<structure:Description xml:lang="ru">Пиво</structure:Description>
+		</structure:Code>
+		<structure:Code value="4121">
+			<structure:Description xml:lang="ru">Пиломатериалы</structure:Description>
+		</structure:Code>
+		<structure:Code value="5357">
+			<structure:Description xml:lang="ru">Питьевая вода</structure:Description>
+		</structure:Code>
+		<structure:Code value="5160">
+			<structure:Description xml:lang="ru">Пищевые концентраты</structure:Description>
+		</structure:Code>
+		<structure:Code value="1134">
+			<structure:Description xml:lang="ru">Пластмассовые изделия для упаковки</structure:Description>
+		</structure:Code>
+		<structure:Code value="2345">
+			<structure:Description xml:lang="ru">Пленка поливинилхлоридная</structure:Description>
+		</structure:Code>
+		<structure:Code value="2348">
+			<structure:Description xml:lang="ru">Пленка полимерная</structure:Description>
+		</structure:Code>
+		<structure:Code value="4354">
+			<structure:Description xml:lang="ru">Плитки керамические</structure:Description>
+		</structure:Code>
+		<structure:Code value="4358">
+			<structure:Description xml:lang="ru">Плитки керамические для полов</structure:Description>
+		</structure:Code>
+		<structure:Code value="4355">
+			<structure:Description xml:lang="ru">Плитки керамические облицовочные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4132">
+			<structure:Description xml:lang="ru">Плиты древесноволокнистые</structure:Description>
+		</structure:Code>
+		<structure:Code value="4131">
+			<structure:Description xml:lang="ru">Плиты древесностружечные</structure:Description>
+		</structure:Code>
+		<structure:Code value="7229">
+			<structure:Description xml:lang="ru">Плодохранилища для организаций сельского хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="8125">
+			<structure:Description xml:lang="ru">Плодохранилища для организаций торговли</structure:Description>
+		</structure:Code>
+		<structure:Code value="6725">
+			<structure:Description xml:lang="ru">Подвижная радиотелефонная связь</structure:Description>
+		</structure:Code>
+		<structure:Code value="3561">
+			<structure:Description xml:lang="ru">Подшипники качения /без велосипедных/</structure:Description>
+		</structure:Code>
+		<structure:Code value="3036">
+			<structure:Description xml:lang="ru">Подъемно-транспортное оборудование</structure:Description>
+		</structure:Code>
+		<structure:Code value="4763">
+			<structure:Description xml:lang="ru">Полотно трикотажное</structure:Description>
+		</structure:Code>
+		<structure:Code value="7140">
+			<structure:Description xml:lang="ru">Помещение для птицы</structure:Description>
+		</structure:Code>
+		<structure:Code value="7131">
+			<structure:Description xml:lang="ru">Помещения для коз</structure:Description>
+		</structure:Code>
+		<structure:Code value="133">
+			<structure:Description xml:lang="ru">Помещения для кроликов</structure:Description>
+		</structure:Code>
+		<structure:Code value="7110">
+			<structure:Description xml:lang="ru">Помещения для крупного рогатого скота</structure:Description>
+		</structure:Code>
+		<structure:Code value="7112">
+			<structure:Description xml:lang="ru">Помещения для крупного рогатого скота, с материалом стен из дерева (кв. м)</structure:Description>
+		</structure:Code>
+		<structure:Code value="7111">
+			<structure:Description xml:lang="ru">Помещения для крупного рогатого скота, с материалом стен из дерева (тыс мест)</structure:Description>
+		</structure:Code>
+		<structure:Code value="7132">
+			<structure:Description xml:lang="ru">Помещения для лошадей</structure:Description>
+		</structure:Code>
+		<structure:Code value="7130">
+			<structure:Description xml:lang="ru">Помещения для овец</structure:Description>
+		</structure:Code>
+		<structure:Code value="7120">
+			<structure:Description xml:lang="ru">Помещения для свиней</structure:Description>
+		</structure:Code>
+		<structure:Code value="4963">
+			<structure:Description xml:lang="ru">Посуда стальная эмалированная</structure:Description>
+		</structure:Code>
+		<structure:Code value="150">
+			<structure:Description xml:lang="ru">Предприятие по производству предметов гигиены</structure:Description>
+		</structure:Code>
+		<structure:Code value="5041">
+			<structure:Description xml:lang="ru">Предприятия и цеха по производству консервов овощных и фруктовых</structure:Description>
+		</structure:Code>
+		<structure:Code value="5841">
+			<structure:Description xml:lang="ru">Предприятия комбикормовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="5851">
+			<structure:Description xml:lang="ru">Предприятия крупяные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4111">
+			<structure:Description xml:lang="ru">Предприятия лесозаготовительные</structure:Description>
+		</structure:Code>
+		<structure:Code value="5831">
+			<structure:Description xml:lang="ru">Предприятия мельничные сортового помола</structure:Description>
+		</structure:Code>
+		<structure:Code value="8142">
+			<structure:Description xml:lang="ru">Предприятия общественного питания</structure:Description>
+		</structure:Code>
+		<structure:Code value="5556">
+			<structure:Description xml:lang="ru">Предприятия по переработке морских биоресурсов/морепродуктов</structure:Description>
+		</structure:Code>
+		<structure:Code value="4142">
+			<structure:Description xml:lang="ru">Предприятия по производству мебели</structure:Description>
+		</structure:Code>
+		<structure:Code value="1137">
+			<structure:Description xml:lang="ru">Предприятия по ремонту судов</structure:Description>
+		</structure:Code>
+		<structure:Code value="5911">
+			<structure:Description xml:lang="ru">Предприятия полиграфические</structure:Description>
+		</structure:Code>
+		<structure:Code value="5555">
+			<structure:Description xml:lang="ru">Предприятия рыбообрабатывающие</structure:Description>
+		</structure:Code>
+		<structure:Code value="5661">
+			<structure:Description xml:lang="ru">Премиксы</structure:Description>
+		</structure:Code>
+		<structure:Code value="3165">
+			<structure:Description xml:lang="ru">Преобразователи силовые полупроводниковые мощностью 5 кВт и выше</structure:Description>
+		</structure:Code>
+		<structure:Code value="3421">
+			<structure:Description xml:lang="ru">Приборы контроля и регулирования технологических процессов</structure:Description>
+		</structure:Code>
+		<structure:Code value="3431">
+			<structure:Description xml:lang="ru">Приборы электроизмерительные</structure:Description>
+		</structure:Code>
+		<structure:Code value="7279">
+			<structure:Description xml:lang="ru">Прирельсовые (пристанционные) склады</structure:Description>
+		</structure:Code>
+		<structure:Code value="3551">
+			<structure:Description xml:lang="ru">Прицепы и полуприцепы автомобильные и тракторные</structure:Description>
+		</structure:Code>
+		<structure:Code value="6251">
+			<structure:Description xml:lang="ru">Причалы морских портов</structure:Description>
+		</structure:Code>
+		<structure:Code value="6250">
+			<structure:Description xml:lang="ru">Причалы морских портов (включая перегрузочные комплексы морских портов), пог м</structure:Description>
+		</structure:Code>
+		<structure:Code value="5158">
+			<structure:Description xml:lang="ru">Продукция быстрозамороженная из картофеля</structure:Description>
+		</structure:Code>
+		<structure:Code value="5095">
+			<structure:Description xml:lang="ru">Продукция быстрозамороженная плодоовощная</structure:Description>
+		</structure:Code>
+		<structure:Code value="5382">
+			<structure:Description xml:lang="ru">Производство сыра /без плавленых/</structure:Description>
+		</structure:Code>
+		<structure:Code value="1951">
+			<structure:Description xml:lang="ru">Прокат цветных металлов</structure:Description>
+		</structure:Code>
+		<structure:Code value="1139">
+			<structure:Description xml:lang="ru">Прочие пластмассовые изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="7164">
+			<structure:Description xml:lang="ru">Птицефабрики мясного направления</structure:Description>
+		</structure:Code>
+		<structure:Code value="7162">
+			<structure:Description xml:lang="ru">Птицефабрики мясного направления млн.голов мясной птицы в год</structure:Description>
+		</structure:Code>
+		<structure:Code value="7163">
+			<structure:Description xml:lang="ru">Птицефабрики яичного направления</structure:Description>
+		</structure:Code>
+		<structure:Code value="7161">
+			<structure:Description xml:lang="ru">Птицефабрики яичного направления тыс. кур-несушек</structure:Description>
+		</structure:Code>
+		<structure:Code value="152">
+			<structure:Description xml:lang="ru">Пункты пропуска через государственную границу</structure:Description>
+		</structure:Code>
+		<structure:Code value="6731">
+			<structure:Description xml:lang="ru">Радиовещательные станции</structure:Description>
+		</structure:Code>
+		<structure:Code value="6741">
+			<structure:Description xml:lang="ru">Радиорелейные линии связи</structure:Description>
+		</structure:Code>
+		<structure:Code value="1512">
+			<structure:Description xml:lang="ru">Разрезы</structure:Description>
+		</structure:Code>
+		<structure:Code value="7881">
+			<structure:Description xml:lang="ru">Распределительные газопроводы для фермерских хозяйств</structure:Description>
+		</structure:Code>
+		<structure:Code value="7784">
+			<structure:Description xml:lang="ru">Распределительные газопроводы к объектам производственного назначения</structure:Description>
+		</structure:Code>
+		<structure:Code value="7783">
+			<structure:Description xml:lang="ru">Распределительные газопроводы к объектам сельскохозяйственного назначения</structure:Description>
+		</structure:Code>
+		<structure:Code value="2316">
+			<structure:Description xml:lang="ru">Резинотехнические изделия формовые и неформовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="7551">
+			<structure:Description xml:lang="ru">Реконструкция и восстановление осушительных систем</structure:Description>
+		</structure:Code>
+		<structure:Code value="7312">
+			<structure:Description xml:lang="ru">Ремонтные мастерские</structure:Description>
+		</structure:Code>
+		<structure:Code value="1611">
+			<structure:Description xml:lang="ru">Руда железная</structure:Description>
+		</structure:Code>
+		<structure:Code value="1985">
+			<structure:Description xml:lang="ru">Руда золотосодержащая</structure:Description>
+		</structure:Code>
+		<structure:Code value="1911">
+			<structure:Description xml:lang="ru">Руда медная</structure:Description>
+		</structure:Code>
+		<structure:Code value="1938">
+			<structure:Description xml:lang="ru">Руда никелевая</structure:Description>
+		</structure:Code>
+		<structure:Code value="166">
+			<structure:Description xml:lang="ru">Рыборазводное предприятие</structure:Description>
+		</structure:Code>
+		<structure:Code value="8180">
+			<structure:Description xml:lang="ru">Рынки и павильоны</structure:Description>
+		</structure:Code>
+		<structure:Code value="5011">
+			<structure:Description xml:lang="ru">Сахар-песок</structure:Description>
+		</structure:Code>
+		<structure:Code value="4971">
+			<structure:Description xml:lang="ru">Сборные здания /модули/ (из металла)</structure:Description>
+		</structure:Code>
+		<structure:Code value="4972">
+			<structure:Description xml:lang="ru">Сборные здания /модули/ кв.м.</structure:Description>
+		</structure:Code>
+		<structure:Code value="7212">
+			<structure:Description xml:lang="ru">Семенохранилища</structure:Description>
+		</structure:Code>
+		<structure:Code value="7225">
+			<structure:Description xml:lang="ru">Сенохранилища</structure:Description>
+		</structure:Code>
+		<structure:Code value="1161">
+			<structure:Description xml:lang="ru">Сети тепловые магистральные</structure:Description>
+		</structure:Code>
+		<structure:Code value="7250">
+			<structure:Description xml:lang="ru">Силосные и сенажные сооружения</structure:Description>
+		</structure:Code>
+		<structure:Code value="5741">
+			<structure:Description xml:lang="ru">Синтетические лекарственные препараты</structure:Description>
+		</structure:Code>
+		<structure:Code value="1411">
+			<structure:Description xml:lang="ru">Скважины газовые разведочного бурения, ед</structure:Description>
+		</structure:Code>
+		<structure:Code value="1412">
+			<structure:Description xml:lang="ru">Скважины газовые эксплуатационного бурения, ед</structure:Description>
+		</structure:Code>
+		<structure:Code value="1413">
+			<structure:Description xml:lang="ru">Скважины газовые эксплуатационного бурения, тыс куб м добычи газа</structure:Description>
+		</structure:Code>
+		<structure:Code value="1211">
+			<structure:Description xml:lang="ru">Скважины нефтяные разведочного бурения, ед</structure:Description>
+		</structure:Code>
+		<structure:Code value="1214">
+			<structure:Description xml:lang="ru">Скважины нефтяные разведочного бурения, тыс т добычи нефти</structure:Description>
+		</structure:Code>
+		<structure:Code value="1212">
+			<structure:Description xml:lang="ru">Скважины нефтяные эксплуатационного бурения, ед</structure:Description>
+		</structure:Code>
+		<structure:Code value="1213">
+			<structure:Description xml:lang="ru">Скважины нефтяные эксплуатационного бурения, тыс т добычи нефти</structure:Description>
+		</structure:Code>
+		<structure:Code value="7270">
+			<structure:Description xml:lang="ru">Склады для хранения минеральных удобрений, ядохимикатов, микробиологических средств и известковых материалов</structure:Description>
+		</structure:Code>
+		<structure:Code value="7271">
+			<structure:Description xml:lang="ru">Склады для хранения органических удобрений</structure:Description>
+		</structure:Code>
+		<structure:Code value="7304">
+			<structure:Description xml:lang="ru">Склады для хранения пылевидных, известковых удобрений и фосфоритной муки</structure:Description>
+		</structure:Code>
+		<structure:Code value="7228">
+			<structure:Description xml:lang="ru">Смешанные картофеле- и овощехранилища для организаций сельского хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="8124">
+			<structure:Description xml:lang="ru">Смешанные картофеле- и овощехранилища для организаций торговли</structure:Description>
+		</structure:Code>
+		<structure:Code value="2170">
+			<structure:Description xml:lang="ru">Смолы синтетические и пластические массы</structure:Description>
+		</structure:Code>
+		<structure:Code value="2146">
+			<structure:Description xml:lang="ru">Сода кальцинированная 100-процентная</structure:Description>
+		</structure:Code>
+		<structure:Code value="5190">
+			<structure:Description xml:lang="ru">Соль пищевая</structure:Description>
+		</structure:Code>
+		<structure:Code value="5360">
+			<structure:Description xml:lang="ru">Спирт</structure:Description>
+		</structure:Code>
+		<structure:Code value="6711">
+			<structure:Description xml:lang="ru">Спутниковые наземные станции</structure:Description>
+		</structure:Code>
+		<structure:Code value="3411">
+			<structure:Description xml:lang="ru">Средства вычислительной техники и запасные части к ним</structure:Description>
+		</structure:Code>
+		<structure:Code value="5631">
+			<structure:Description xml:lang="ru">Средства защиты растений и животных микробиологические</structure:Description>
+		</structure:Code>
+		<structure:Code value="2151">
+			<structure:Description xml:lang="ru">Средства защиты растений химические /в 100% исчислении по действующему веществу/</structure:Description>
+		</structure:Code>
+		<structure:Code value="2361">
+			<structure:Description xml:lang="ru">Средства синтетические моющие</structure:Description>
+		</structure:Code>
+		<structure:Code value="1660">
+			<structure:Description xml:lang="ru">Сталь конвертерная</structure:Description>
+		</structure:Code>
+		<structure:Code value="1665">
+			<structure:Description xml:lang="ru">Сталь электропечная (количество электрических печей)</structure:Description>
+		</structure:Code>
+		<structure:Code value="1666">
+			<structure:Description xml:lang="ru">Сталь электропечная (мощность электрических печей)</structure:Description>
+		</structure:Code>
+		<structure:Code value="3311">
+			<structure:Description xml:lang="ru">Станки металлорежущие штук</structure:Description>
+		</structure:Code>
+		<structure:Code value="3312">
+			<structure:Description xml:lang="ru">Станки металлорежущие,млн.руб.</structure:Description>
+		</structure:Code>
+		<structure:Code value="6331">
+			<structure:Description xml:lang="ru">Станции насосные на магистральных нефтепроводах и нефтепродуктопроводах</structure:Description>
+		</structure:Code>
+		<structure:Code value="7321">
+			<structure:Description xml:lang="ru">Станции технического обслуживания грузовых автомобилей</structure:Description>
+		</structure:Code>
+		<structure:Code value="6581">
+			<structure:Description xml:lang="ru">Станции технического обслуживания легковых автомобилей</structure:Description>
+		</structure:Code>
+		<structure:Code value="4410">
+			<structure:Description xml:lang="ru">Стеновые материалы (без стеновых железобетонных панелей)</structure:Description>
+		</structure:Code>
+		<structure:Code value="7557">
+			<structure:Description xml:lang="ru">Строительство и переустройство коллекторно-дренажной сети на землях, не требующих комплексной реконструкции оросительных систем</structure:Description>
+		</structure:Code>
+		<structure:Code value="4327">
+			<structure:Description xml:lang="ru">Сухие смеси</structure:Description>
+		</structure:Code>
+		<structure:Code value="5008">
+			<structure:Description xml:lang="ru">Сыр плавленый</structure:Description>
+		</structure:Code>
+		<structure:Code value="5381">
+			<structure:Description xml:lang="ru">Сыр твердых сортов /без плавленых/</structure:Description>
+		</structure:Code>
+		<structure:Code value="5493">
+			<structure:Description xml:lang="ru">Сырохранилища</structure:Description>
+		</structure:Code>
+		<structure:Code value="8735">
+			<structure:Description xml:lang="ru">Тара деревянная</structure:Description>
+		</structure:Code>
+		<structure:Code value="6710">
+			<structure:Description xml:lang="ru">Телевизионные станции мощностью 1 квт и выше</structure:Description>
+		</structure:Code>
+		<structure:Code value="4951">
+			<structure:Description xml:lang="ru">Телевизоры</structure:Description>
+		</structure:Code>
+		<structure:Code value="7267">
+			<structure:Description xml:lang="ru">Теплицы пленочные</structure:Description>
+		</structure:Code>
+		<structure:Code value="7266">
+			<structure:Description xml:lang="ru">Теплицы под стеклом</structure:Description>
+		</structure:Code>
+		<structure:Code value="134">
+			<structure:Description xml:lang="ru">Теплицы с покрытием из полимерных материалов (поликарбонат)</structure:Description>
+		</structure:Code>
+		<structure:Code value="7785">
+			<structure:Description xml:lang="ru">Тепловые сети к производственным объектам</structure:Description>
+		</structure:Code>
+		<structure:Code value="4320">
+			<structure:Description xml:lang="ru">Теплоизоляционные материалы</structure:Description>
+		</structure:Code>
+		<structure:Code value="4831">
+			<structure:Description xml:lang="ru">Ткани готовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="4965">
+			<structure:Description xml:lang="ru">Товары бытовой химии /в мелкой расфасовке/</structure:Description>
+		</structure:Code>
+		<structure:Code value="4324">
+			<structure:Description xml:lang="ru">Топливные брикеты/пеллеты</structure:Description>
+		</structure:Code>
+		<structure:Code value="8132">
+			<structure:Description xml:lang="ru">Торговые предприятия торговая площадь</structure:Description>
+		</structure:Code>
+		<structure:Code value="557">
+			<structure:Description xml:lang="ru">Трамвайные пути (одиночные)</structure:Description>
+		</structure:Code>
+		<structure:Code value="1140">
+			<structure:Description xml:lang="ru">Трансформаторные понизительные подстанции напряжением 35 кВ и выше</structure:Description>
+		</structure:Code>
+		<structure:Code value="1141">
+			<structure:Description xml:lang="ru">Трансформаторные понизительные подстанции напряжением 35 кВ и выше для электрификации сельского хозяйства</structure:Description>
+		</structure:Code>
+		<structure:Code value="143">
+			<structure:Description xml:lang="ru">Трансформаторные понизительные подстанции напряжением до 35 кВ</structure:Description>
+		</structure:Code>
+		<structure:Code value="3161">
+			<structure:Description xml:lang="ru">Трансформаторы силовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="558">
+			<structure:Description xml:lang="ru">Троллейбусные линии (одиночные)</structure:Description>
+		</structure:Code>
+		<structure:Code value="3012">
+			<structure:Description xml:lang="ru">Турбины газовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="2131">
+			<structure:Description xml:lang="ru">Удобрения азотные</structure:Description>
+		</structure:Code>
+		<structure:Code value="2130">
+			<structure:Description xml:lang="ru">Удобрения минеральные /в перерасчете на 100% питательных веществ/</structure:Description>
+		</structure:Code>
+		<structure:Code value="6730">
+			<structure:Description xml:lang="ru">Узловые предприятия почтовой связи</structure:Description>
+		</structure:Code>
+		<structure:Code value="4710">
+			<structure:Description xml:lang="ru">Установка прядильных веретен</structure:Description>
+		</structure:Code>
+		<structure:Code value="4740">
+			<structure:Description xml:lang="ru">Установка ткацких станков</structure:Description>
+		</structure:Code>
+		<structure:Code value="1912">
+			<structure:Description xml:lang="ru">Фабрики по обогащению медной руды</structure:Description>
+		</structure:Code>
+		<structure:Code value="1932">
+			<structure:Description xml:lang="ru">Фабрики по обогащению свинцово-цинковой руды</structure:Description>
+		</structure:Code>
+		<structure:Code value="1531">
+			<structure:Description xml:lang="ru">Фабрики углеобогатительные</structure:Description>
+		</structure:Code>
+		<structure:Code value="4122">
+			<structure:Description xml:lang="ru">Фанера</structure:Description>
+		</structure:Code>
+		<structure:Code value="5121">
+			<structure:Description xml:lang="ru">Хлебобулочные изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="5127">
+			<structure:Description xml:lang="ru">Хлебопекарные дрожжи</structure:Description>
+		</structure:Code>
+		<structure:Code value="8161">
+			<structure:Description xml:lang="ru">Холодильники для организаций торговли</structure:Description>
+		</structure:Code>
+		<structure:Code value="5490">
+			<structure:Description xml:lang="ru">Холодильники для производства мясных и молочных продуктов</structure:Description>
+		</structure:Code>
+		<structure:Code value="5521">
+			<structure:Description xml:lang="ru">Холодильники для рыбообрабатывающих производств</structure:Description>
+		</structure:Code>
+		<structure:Code value="4953">
+			<structure:Description xml:lang="ru">Холодильники и морозильники /бытовые/</structure:Description>
+		</structure:Code>
+		<structure:Code value="8160">
+			<structure:Description xml:lang="ru">Холодильники, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="3783">
+			<structure:Description xml:lang="ru">Холодильное оборудование</structure:Description>
+		</structure:Code>
+		<structure:Code value="1451">
+			<structure:Description xml:lang="ru">Хранилища газа подземные</structure:Description>
+		</structure:Code>
+		<structure:Code value="7224">
+			<structure:Description xml:lang="ru">Хранилища для брикетированных и гранулированных кормосмесей</structure:Description>
+		</structure:Code>
+		<structure:Code value="7220">
+			<structure:Description xml:lang="ru">Хранилища для картофеля, овощей и фруктов в сельском хозяйстве</structure:Description>
+		</structure:Code>
+		<structure:Code value="8121">
+			<structure:Description xml:lang="ru">Хранилища для картофеля, овощей и фруктов для организаций торговли</structure:Description>
+		</structure:Code>
+		<structure:Code value="8120">
+			<structure:Description xml:lang="ru">Хранилища для картофеля, овощей и фруктов, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="7223">
+			<structure:Description xml:lang="ru">Хранилища для травяной муки</structure:Description>
+		</structure:Code>
+		<structure:Code value="4211">
+			<structure:Description xml:lang="ru">Целлюлоза /по варке/</structure:Description>
+		</structure:Code>
+		<structure:Code value="5351">
+			<structure:Description xml:lang="ru">Цельномолочная продукция</structure:Description>
+		</structure:Code>
+		<structure:Code value="4321">
+			<structure:Description xml:lang="ru">Цемент</structure:Description>
+		</structure:Code>
+		<structure:Code value="4676">
+			<structure:Description xml:lang="ru">Цементно-стружечные плиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="148">
+			<structure:Description xml:lang="ru">Цех убоя скота</structure:Description>
+		</structure:Code>
+		<structure:Code value="7181">
+			<structure:Description xml:lang="ru">Цехи комбикормовые</structure:Description>
+		</structure:Code>
+		<structure:Code value="1930">
+			<structure:Description xml:lang="ru">Цинк</structure:Description>
+		</structure:Code>
+		<structure:Code value="1650">
+			<structure:Description xml:lang="ru">Чугун /в пересчете на предельный/, количество доменных печей</structure:Description>
+		</structure:Code>
+		<structure:Code value="1651">
+			<structure:Description xml:lang="ru">Чугун /в пересчете на предельный/, мощность доменных печей</structure:Description>
+		</structure:Code>
+		<structure:Code value="4765">
+			<structure:Description xml:lang="ru">Чулочно-носочные изделия</structure:Description>
+		</structure:Code>
+		<structure:Code value="1511">
+			<structure:Description xml:lang="ru">Шахты</structure:Description>
+		</structure:Code>
+		<structure:Code value="5750">
+			<structure:Description xml:lang="ru">Шприцы однократного применения</structure:Description>
+		</structure:Code>
+		<structure:Code value="4319">
+			<structure:Description xml:lang="ru">Щебень</structure:Description>
+		</structure:Code>
+		<structure:Code value="5811">
+			<structure:Description xml:lang="ru">Элеваторы</structure:Description>
+		</structure:Code>
+		<structure:Code value="6231">
+			<structure:Description xml:lang="ru">Электрификация железных дорог</structure:Description>
+		</structure:Code>
+		<structure:Code value="3235">
+			<structure:Description xml:lang="ru">Электродвигатели переменного тока малой мощности для комплектования электробытовых приборов</structure:Description>
+		</structure:Code>
+		<structure:Code value="3151">
+			<structure:Description xml:lang="ru">Электродвигатели переменного тока с высокой оси вращения 63-450 мм</structure:Description>
+		</structure:Code>
+		<structure:Code value="3170">
+			<structure:Description xml:lang="ru">Электролампы осветительные</structure:Description>
+		</structure:Code>
+		<structure:Code value="1112">
+			<structure:Description xml:lang="ru">Электростанции атомные</structure:Description>
+		</structure:Code>
+		<structure:Code value="140">
+			<structure:Description xml:lang="ru">Электростанции возобновляемых источников энергии</structure:Description>
+		</structure:Code>
+		<structure:Code value="1111">
+			<structure:Description xml:lang="ru">Электростанции тепловые</structure:Description>
+		</structure:Code>
+		<structure:Code value="1110">
+			<structure:Description xml:lang="ru">Электростанции турбинные</structure:Description>
+		</structure:Code>
+		<structure:Code value="1128">
+			<structure:Description xml:lang="ru">Ящики и коробки картонные</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="S_XARST">
+		<structure:Name xml:lang="ru">Характер строительства</structure:Name>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Реконструкция</structure:Description>
+		</structure:Code>
+		<structure:Code value="0">
+			<structure:Description xml:lang="ru">Строительство</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="57605" name="Введено в действие мощностей и объектов с (оперативная) 2017 г.">
+		<Units>
+			<Unit value="-"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - нарастающим итогом" releases="на 19-23-й рабочий день после отчетного периода" next-release="18.11.2026"/>
+		</Periodicities>
+		<DataRange start="2017" end="2025"/>
+		<LastUpdate value="2025-11-18T01:52:58"/>
+		<Dimensions>
+			<Dimension value="s_OKVED2" agencyID="1">
+				<Name xml:lang="ru">Классификатор видов экономической деятельности (ОКВЭД2)</Name>
+			</Dimension>
+			<Dimension value="s_OKEI" agencyID="1">
+				<Name xml:lang="ru">Классификатор единиц измерения (ОКЕИ)</Name>
+			</Dimension>
+			<Dimension value="s_OKATO" agencyID="1">
+				<Name xml:lang="ru">Классификатор объектов административно-территориального деления (ОКАТО)</Name>
+			</Dimension>
+			<Dimension value="s_mosh" agencyID="1">
+				<Name xml:lang="ru">Номенклатура мощностей</Name>
+			</Dimension>
+			<Dimension value="S_XARST" agencyID="1">
+				<Name xml:lang="ru">Характер строительства</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Ввод в действие мощностей и объектов, всего и отдельно за счет строительства и реконструкции.  Официальная статистическая методология утверждена приказом Росстата от 10.09.2025 № 470."/>
+		<Organization value="Федеральная служба государственной статистики"/>
+		<Department value="Управление статистики строительства, инвестиций и жилищно-коммунального хозяйства"/>
+		<Allocations>
+			<Allocation id="1.21.2.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба государственной статистики / Строительство / Ввод в действие производственных мощностей, объектов капитального строительства (по установленной номенклатуре)</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Данные по показателю, начиная с ноября 2018 года, размещаются по Сибирскому и Дальневосточному федеральным округам в соответствии с Указом Президента Российской Федерации от 3 ноября 2018 года № 632 «О внесении изменений в перечень федеральных округов, утвержденный Указом Президента Российской Федерации от 13 мая 2000 года № 849».  Информацию по данному показателю за предыдущие  годы см. по показателю 9000211. Статистические данные по Российской Федерации публикуются без учета статистической информации по Донецкой Народной Республике (ДНР), Луганской Народной Республике (ЛНР), Запорожской и Херсонской областям"/>
+		<Responsible>
+			<Name xml:lang="ru">Сигай Л.Ф. </Name>
+			<Contacts xml:lang="ru">(495) 568-00-42  (доб. 99275) sigailf@rosstat.gov.ru</Contacts>
+		</Responsible>
+		<Forms>
+			<Form value="С-1">
+				<Name xml:lang="ru">Сведения о вводе в эксплуатацию зданий и сооружений</Name>
+			</Form>
+		</Forms>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="150"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="308,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="624"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="1835,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="163"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="358,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="588,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="2112,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="210"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="339,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="578,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="s_OKATO" value="643"/>
+			<generic:Value concept="s_OKVED2" value="49"/>
+			<generic:Value concept="s_mosh" value="6510"/>
+			<generic:Value concept="s_OKEI" value="008"/>
+			<generic:Value concept="S_XARST" value="7"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="-"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="1806,3"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

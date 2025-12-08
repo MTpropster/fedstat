@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-24571495</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:16:27</Prepared>
+	<Extracted>2025-12-08T18:16:27</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>03.2.8.52</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="58366" name="Количество банкоматов на 100 000 человек взрослого населения  (от 18 лет и  старше) (8.10.1 (b)">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - на конец отчетного года" releases="31 июля" next-release="31.07.2026"/>
+		</Periodicities>
+		<DataRange start="2004" end="2024"/>
+		<LastUpdate value="2025-07-07T16:00:28"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Для сопоставимости международной статистики в качестве определения банкомата используется определение Международного валютного фонда из ежегодного обследования &quot;Financial Access Survey&quot;. Для России оно соответствует банкоматам (с функцией выдачи и/или приема наличных денег с использованием платежных карт (их реквизитов)) кредитных организаций и полевых учреждений Банка России. "/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики"/>
+		<Allocations>
+			<Allocation id="2.8.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели достижения целей устойчивого развития Российской Федерации</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Источником информации о количестве банкоматов (с функцией выдачи и/или приема наличных денег с использованием платежных карт (их реквизитов)) является отчетность кредитных организаций Российской Федерации по форме 0409260 «Сведения о точках предоставления платежных услуг кредитных организаций и банковских платежных агентов (субагентов)», а также информация Банка России о банкоматах полевых учреждений Банка России. Источником информации о численности взрослого населения России (от 18 лет и старше) является информация Росстата.  Данные за 2011-2021 гг. публикуются с учетом итогов ВПН-2020."/>
+		<Responsible>
+			<Name xml:lang="ru">Сорокина О.С.</Name>
+			<Contacts xml:lang="ru">0000 sorokinaos@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2016</generic:Time>
+			<generic:ObsValue value="171"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

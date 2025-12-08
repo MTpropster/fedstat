@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-30134334</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:43:44</Prepared>
+	<Extracted>2025-12-08T16:43:44</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>48</DataSetAgency>
+	<DataSetID>48.58.07</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="03_110">
+		<structure:Name xml:lang="ru">Группы стран</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">С дальним зарубежьем</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Со странами СНГ</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="03_105">
+		<structure:Name xml:lang="ru">Компоненты баланса внешней торговли услугами</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Экспорт</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Импорт</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Сальдо</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="03_101">
+		<structure:Name xml:lang="ru">Услуги</structure:Name>
+		<structure:Code value="19">
+			<structure:Description xml:lang="ru">Услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="22">
+			<structure:Description xml:lang="ru">Транспортные услуги, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="23">
+			<structure:Description xml:lang="ru">Транспортные услуги, пассажирские перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="24">
+			<structure:Description xml:lang="ru">Транспортные услуги, грузовые перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="25">
+			<structure:Description xml:lang="ru">Транспортные услуги, вспомогательные и дополнительные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">Морской транспорт, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="35">
+			<structure:Description xml:lang="ru">Морской транспорт, пассажирские перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="40">
+			<structure:Description xml:lang="ru">Морской транспорт, грузовые перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="7">
+			<structure:Description xml:lang="ru">Услуги по переработке товаров, принадлежащих другим сторонам</structure:Description>
+		</structure:Code>
+		<structure:Code value="45">
+			<structure:Description xml:lang="ru">Морской транспорт, вспомогательные и дополнительные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="8">
+			<structure:Description xml:lang="ru">Услуги по техническому обслуживанию и ремонту товаров</structure:Description>
+		</structure:Code>
+		<structure:Code value="50">
+			<structure:Description xml:lang="ru">Воздушный транспорт, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="9">
+			<structure:Description xml:lang="ru">Строительство</structure:Description>
+		</structure:Code>
+		<structure:Code value="55">
+			<structure:Description xml:lang="ru">Воздушный транспорт, пассажирские перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="60">
+			<structure:Description xml:lang="ru">Воздушный транспорт, грузовые перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">Страхование и услуги негосударственных пенсионных фондов</structure:Description>
+		</structure:Code>
+		<structure:Code value="65">
+			<structure:Description xml:lang="ru">Воздушный транспорт, вспомогательные и дополнительные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="12">
+			<structure:Description xml:lang="ru">Финансовые услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="13">
+			<structure:Description xml:lang="ru">Плата за пользование интеллектуальной собственностью</structure:Description>
+		</structure:Code>
+		<structure:Code value="70">
+			<structure:Description xml:lang="ru">Прочие виды транспорта, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="75">
+			<structure:Description xml:lang="ru">Прочие виды транспорта, пассажирские перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="14">
+			<structure:Description xml:lang="ru">Прочие деловые услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="80">
+			<structure:Description xml:lang="ru">Прочие виды транспорта, грузовые перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="15">
+			<structure:Description xml:lang="ru">Услуги частным лицам и услуги в сфере культуры и отдыха</structure:Description>
+		</structure:Code>
+		<structure:Code value="85">
+			<structure:Description xml:lang="ru">Прочие виды транспорта, вспомогательные и дополнительные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="90">
+			<structure:Description xml:lang="ru">Космический транспорт</structure:Description>
+		</structure:Code>
+		<structure:Code value="95">
+			<structure:Description xml:lang="ru">Железнодорожный транспорт, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="100">
+			<structure:Description xml:lang="ru">Железнодорожный транспорт, пассажирские перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="105">
+			<structure:Description xml:lang="ru">Железнодорожный транспорт, грузовые перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="110">
+			<structure:Description xml:lang="ru">Железнодорожный транспорт, вспомогательные и дополнительные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="115">
+			<structure:Description xml:lang="ru">Автомобильный транспор, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="120">
+			<structure:Description xml:lang="ru">Автомобильный транспорт, пассажирские перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="125">
+			<structure:Description xml:lang="ru">Автомобильный транспор, грузовые перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="130">
+			<structure:Description xml:lang="ru">Автомобильный транспор, вспомогательные и дополнительные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="135">
+			<structure:Description xml:lang="ru">Трубопроводный транспорт</structure:Description>
+		</structure:Code>
+		<structure:Code value="140">
+			<structure:Description xml:lang="ru">Прочие сопутствующие и вспомогательные транспортные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="145">
+			<structure:Description xml:lang="ru">Почтовые и курьерские услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="150">
+			<structure:Description xml:lang="ru">Поездки, всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="155">
+			<structure:Description xml:lang="ru">Поездки, деловые</structure:Description>
+		</structure:Code>
+		<structure:Code value="160">
+			<structure:Description xml:lang="ru">Поездки, личные</structure:Description>
+		</structure:Code>
+		<structure:Code value="170">
+			<structure:Description xml:lang="ru">Строительство за рубежом</structure:Description>
+		</structure:Code>
+		<structure:Code value="175">
+			<structure:Description xml:lang="ru">Строительство в России</structure:Description>
+		</structure:Code>
+		<structure:Code value="185">
+			<structure:Description xml:lang="ru">Прямое страхование</structure:Description>
+		</structure:Code>
+		<structure:Code value="190">
+			<structure:Description xml:lang="ru">Страхование жизни</structure:Description>
+		</structure:Code>
+		<structure:Code value="195">
+			<structure:Description xml:lang="ru">Страхование внешнеторговых грузов</structure:Description>
+		</structure:Code>
+		<structure:Code value="200">
+			<structure:Description xml:lang="ru">Другие виды прямого страхования</structure:Description>
+		</structure:Code>
+		<structure:Code value="205">
+			<structure:Description xml:lang="ru">Перестрахование</structure:Description>
+		</structure:Code>
+		<structure:Code value="210">
+			<structure:Description xml:lang="ru">Вспомогательные услуги по страхованию</structure:Description>
+		</structure:Code>
+		<structure:Code value="220">
+			<structure:Description xml:lang="ru">Услуги, за которые взимается плата в явной форме</structure:Description>
+		</structure:Code>
+		<structure:Code value="225">
+			<structure:Description xml:lang="ru">Услуги по финансовому посредничеству, измеряемые косвенным образом (FISIM)</structure:Description>
+		</structure:Code>
+		<structure:Code value="235">
+			<structure:Description xml:lang="ru">Телекоммуникационные, компьютерные и информационные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="240">
+			<structure:Description xml:lang="ru">Телекоммуникационные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="245">
+			<structure:Description xml:lang="ru">Компьютерные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="250">
+			<structure:Description xml:lang="ru">Информационные услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="260">
+			<structure:Description xml:lang="ru">Услуги в области научных исследований и разработок</structure:Description>
+		</structure:Code>
+		<structure:Code value="265">
+			<structure:Description xml:lang="ru">Профессиональные услуги и консультационные услуги в области управления</structure:Description>
+		</structure:Code>
+		<structure:Code value="270">
+			<structure:Description xml:lang="ru">Юридические услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="275">
+			<structure:Description xml:lang="ru">Услуги по аудиту, бухгалтерскому учету, оптимизации налогообложения</structure:Description>
+		</structure:Code>
+		<structure:Code value="280">
+			<structure:Description xml:lang="ru">Консультационные услуги и услуги по связям с общественностью</structure:Description>
+		</structure:Code>
+		<structure:Code value="285">
+			<structure:Description xml:lang="ru">Реклама, маркетинг, изучение общественного мнения</structure:Description>
+		</structure:Code>
+		<structure:Code value="290">
+			<structure:Description xml:lang="ru">Технические, торгово-посреднические и прочие деловые услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="295">
+			<structure:Description xml:lang="ru">Операционный лизинг</structure:Description>
+		</structure:Code>
+		<structure:Code value="300">
+			<structure:Description xml:lang="ru">Услуги в области архитектуры, инженерные услуги, услуги в технических областях</structure:Description>
+		</structure:Code>
+		<structure:Code value="305">
+			<structure:Description xml:lang="ru">Услуги по переработке отходов и очистке окружающей среды, услуги в области сельского хозяйства и добычи полезных ископаемых</structure:Description>
+		</structure:Code>
+		<structure:Code value="310">
+			<structure:Description xml:lang="ru">Прочие</structure:Description>
+		</structure:Code>
+		<structure:Code value="320">
+			<structure:Description xml:lang="ru">Аудиовизуальные и связанные с ними услуги</structure:Description>
+		</structure:Code>
+		<structure:Code value="325">
+			<structure:Description xml:lang="ru">Прочие услуги частным лицам и услуги в сфере культуры и отдыха</structure:Description>
+		</structure:Code>
+		<structure:Code value="330">
+			<structure:Description xml:lang="ru">Государственные товары и услуги, не отнесенные к другим категориям</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61523" name="Внешняя торговля Российской Федерации услугами в структуре расширенной классификации услуг (по методологии платежного баланса)">
+		<Units>
+			<Unit value="миллион долларов США"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - за отчетный квартал" releases="через 4 месяца после отчетного периода" next-release="31.10.2026"/>
+		</Periodicities>
+		<DataRange start="2013" end="2025"/>
+		<LastUpdate value="2025-10-31T11:42:50"/>
+		<Dimensions>
+			<Dimension value="03_110" agencyID="48">
+				<Name xml:lang="ru">Группы стран</Name>
+			</Dimension>
+			<Dimension value="03_105" agencyID="48">
+				<Name xml:lang="ru">Компоненты баланса внешней торговли услугами</Name>
+			</Dimension>
+			<Dimension value="03_101" agencyID="48">
+				<Name xml:lang="ru">Услуги</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="-"/>
+		<Organization value="Центральный банк Российской Федерации"/>
+		<Department value="Департамент статистики"/>
+		<Allocations>
+			<Allocation id="48.58.">
+				<Name xml:lang="ru">По федеральному плану статработ / Центральный банк Российской Федерации / Показатели внешней торговли Российской Федерации услугами</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Елизарова М.Г.</Name>
+			<Contacts xml:lang="ru">(495)771-46-47 emg@cbr.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="03_110" value="1"/>
+			<generic:Value concept="03_105" value="1"/>
+			<generic:Value concept="03_101" value="19"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллион долларов США"/>
+			<generic:Value concept="PERIOD" value="I квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="13939,82"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

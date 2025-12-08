@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-30109454</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T16:44:09</Prepared>
+	<Extracted>2025-12-08T16:44:09</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>33</DataSetAgency>
+	<DataSetID>33.05.1.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="soob">
+		<structure:Name xml:lang="ru">Справочник по видам сообщений</structure:Name>
+		<structure:Code value="vnutr">
+			<structure:Description xml:lang="ru">Внутренние перевозки</structure:Description>
+		</structure:Code>
+		<structure:Code value="mezhd">
+			<structure:Description xml:lang="ru">Международные перевозки</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="tip_vs">
+		<structure:Name xml:lang="ru">Типы воздушных судов</structure:Name>
+		<structure:Code value="a330200">
+			<structure:Description xml:lang="ru">A330-200</structure:Description>
+		</structure:Code>
+		<structure:Code value="a330300">
+			<structure:Description xml:lang="ru">A330-300</structure:Description>
+		</structure:Code>
+		<structure:Code value="atr72">
+			<structure:Description xml:lang="ru">ATR 72</structure:Description>
+		</structure:Code>
+		<structure:Code value="atr42320">
+			<structure:Description xml:lang="ru">ATR42320</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl300">
+			<structure:Description xml:lang="ru">CL-300</structure:Description>
+		</structure:Code>
+		<structure:Code value="cl604">
+			<structure:Description xml:lang="ru">CL-604</structure:Description>
+		</structure:Code>
+		<structure:Code value="crj100">
+			<structure:Description xml:lang="ru">CRJ-100</structure:Description>
+		</structure:Code>
+		<structure:Code value="crj200">
+			<structure:Description xml:lang="ru">CRJ-200</structure:Description>
+		</structure:Code>
+		<structure:Code value="emb120er">
+			<structure:Description xml:lang="ru">EMB120ER</structure:Description>
+		</structure:Code>
+		<structure:Code value="g4sp">
+			<structure:Description xml:lang="ru">G-4SP</structure:Description>
+		</structure:Code>
+		<structure:Code value="md11">
+			<structure:Description xml:lang="ru">MD-11</structure:Description>
+		</structure:Code>
+		<structure:Code value="pc12">
+			<structure:Description xml:lang="ru">PC-12</structure:Description>
+		</structure:Code>
+		<structure:Code value="saab2000">
+			<structure:Description xml:lang="ru">SAAB2000</structure:Description>
+		</structure:Code>
+		<structure:Code value="saab340b">
+			<structure:Description xml:lang="ru">SAAB340B</structure:Description>
+		</structure:Code>
+		<structure:Code value="a310">
+			<structure:Description xml:lang="ru">А-310</structure:Description>
+		</structure:Code>
+		<structure:Code value="a319">
+			<structure:Description xml:lang="ru">А-319</structure:Description>
+		</structure:Code>
+		<structure:Code value="a320">
+			<structure:Description xml:lang="ru">А-320</structure:Description>
+		</structure:Code>
+		<structure:Code value="a321">
+			<structure:Description xml:lang="ru">А-321</structure:Description>
+		</structure:Code>
+		<structure:Code value="an12">
+			<structure:Description xml:lang="ru">АН-12</structure:Description>
+		</structure:Code>
+		<structure:Code value="an124">
+			<structure:Description xml:lang="ru">АН-124</structure:Description>
+		</structure:Code>
+		<structure:Code value="an140">
+			<structure:Description xml:lang="ru">АН-140</structure:Description>
+		</structure:Code>
+		<structure:Code value="an1481">
+			<structure:Description xml:lang="ru">АН-148-1</structure:Description>
+		</structure:Code>
+		<structure:Code value="an2">
+			<structure:Description xml:lang="ru">АН-2</structure:Description>
+		</structure:Code>
+		<structure:Code value="an24">
+			<structure:Description xml:lang="ru">АН-24</structure:Description>
+		</structure:Code>
+		<structure:Code value="an26">
+			<structure:Description xml:lang="ru">АН-26</structure:Description>
+		</structure:Code>
+		<structure:Code value="an28">
+			<structure:Description xml:lang="ru">АН-28</structure:Description>
+		</structure:Code>
+		<structure:Code value="an3">
+			<structure:Description xml:lang="ru">АН-3</structure:Description>
+		</structure:Code>
+		<structure:Code value="an32">
+			<structure:Description xml:lang="ru">АН-32</structure:Description>
+		</structure:Code>
+		<structure:Code value="an38">
+			<structure:Description xml:lang="ru">АН-38</structure:Description>
+		</structure:Code>
+		<structure:Code value="an74">
+			<structure:Description xml:lang="ru">АН-74</structure:Description>
+		</structure:Code>
+		<structure:Code value="b737">
+			<structure:Description xml:lang="ru">Б-737</structure:Description>
+		</structure:Code>
+		<structure:Code value="b737300">
+			<structure:Description xml:lang="ru">Б737-300</structure:Description>
+		</structure:Code>
+		<structure:Code value="b737400">
+			<structure:Description xml:lang="ru">Б737-400</structure:Description>
+		</structure:Code>
+		<structure:Code value="b737500">
+			<structure:Description xml:lang="ru">Б737-500</structure:Description>
+		</structure:Code>
+		<structure:Code value="b737528">
+			<structure:Description xml:lang="ru">Б737-528</structure:Description>
+		</structure:Code>
+		<structure:Code value="b737700">
+			<structure:Description xml:lang="ru">Б737-700</structure:Description>
+		</structure:Code>
+		<structure:Code value="b737800">
+			<structure:Description xml:lang="ru">Б737-800</structure:Description>
+		</structure:Code>
+		<structure:Code value="b747200">
+			<structure:Description xml:lang="ru">Б747-200</structure:Description>
+		</structure:Code>
+		<structure:Code value="b747300">
+			<structure:Description xml:lang="ru">Б747-300</structure:Description>
+		</structure:Code>
+		<structure:Code value="b747400">
+			<structure:Description xml:lang="ru">Б747-400</structure:Description>
+		</structure:Code>
+		<structure:Code value="b757">
+			<structure:Description xml:lang="ru">Б-757</structure:Description>
+		</structure:Code>
+		<structure:Code value="b757200">
+			<structure:Description xml:lang="ru">Б757-200</structure:Description>
+		</structure:Code>
+		<structure:Code value="b767">
+			<structure:Description xml:lang="ru">Б-767</structure:Description>
+		</structure:Code>
+		<structure:Code value="b767200">
+			<structure:Description xml:lang="ru">Б767-200</structure:Description>
+		</structure:Code>
+		<structure:Code value="b767300">
+			<structure:Description xml:lang="ru">Б767-300</structure:Description>
+		</structure:Code>
+		<structure:Code value="b777200">
+			<structure:Description xml:lang="ru">Б777-200</structure:Description>
+		</structure:Code>
+		<structure:Code value="bi125">
+			<structure:Description xml:lang="ru">БИ-125</structure:Description>
+		</structure:Code>
+		<structure:Code value="vert">
+			<structure:Description xml:lang="ru">вертолеты</structure:Description>
+		</structure:Code>
+		<structure:Code value="desh8">
+			<structure:Description xml:lang="ru">ДЭШ-8</structure:Description>
+		</structure:Code>
+		<structure:Code value="desh8300">
+			<structure:Description xml:lang="ru">ДЭШ8-300</structure:Description>
+		</structure:Code>
+		<structure:Code value="il114">
+			<structure:Description xml:lang="ru">ИЛ-114</structure:Description>
+		</structure:Code>
+		<structure:Code value="il18">
+			<structure:Description xml:lang="ru">ИЛ-18</structure:Description>
+		</structure:Code>
+		<structure:Code value="il62">
+			<structure:Description xml:lang="ru">ИЛ-62</structure:Description>
+		</structure:Code>
+		<structure:Code value="il62m">
+			<structure:Description xml:lang="ru">ИЛ-62М</structure:Description>
+		</structure:Code>
+		<structure:Code value="il76t">
+			<structure:Description xml:lang="ru">ИЛ-76Т</structure:Description>
+		</structure:Code>
+		<structure:Code value="il86">
+			<structure:Description xml:lang="ru">ИЛ-86</structure:Description>
+		</structure:Code>
+		<structure:Code value="il96">
+			<structure:Description xml:lang="ru">ИЛ-96</structure:Description>
+		</structure:Code>
+		<structure:Code value="l410">
+			<structure:Description xml:lang="ru">Л-410</structure:Description>
+		</structure:Code>
+		<structure:Code value="tu134">
+			<structure:Description xml:lang="ru">ТУ-134</structure:Description>
+		</structure:Code>
+		<structure:Code value="tu154m">
+			<structure:Description xml:lang="ru">ТУ-154М</structure:Description>
+		</structure:Code>
+		<structure:Code value="tu154p">
+			<structure:Description xml:lang="ru">ТУ-154П</structure:Description>
+		</structure:Code>
+		<structure:Code value="tu204">
+			<structure:Description xml:lang="ru">ТУ-204</structure:Description>
+		</structure:Code>
+		<structure:Code value="tu214">
+			<structure:Description xml:lang="ru">ТУ-214</structure:Description>
+		</structure:Code>
+		<structure:Code value="f900">
+			<structure:Description xml:lang="ru">Ф-900</structure:Description>
+		</structure:Code>
+		<structure:Code value="yak40">
+			<structure:Description xml:lang="ru">ЯК-40</structure:Description>
+		</structure:Code>
+		<structure:Code value="yak42">
+			<structure:Description xml:lang="ru">ЯК-42</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="37010" name="Выполненный пассажирооборот">
+		<Units>
+			<Unit value="тысяча пассажиро-километров"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - для субъектов Российской Федерации" releases="на 30-й рабочий день после отчетного периода" next-release="11.02.2026"/>
+		</Periodicities>
+		<DataRange start="2009" end="2025"/>
+		<LastUpdate value="2025-11-21T15:59:09"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+			<Dimension value="soob" agencyID="33">
+				<Name xml:lang="ru">Справочник по видам сообщений</Name>
+			</Dimension>
+			<Dimension value="tip_vs" agencyID="33">
+				<Name xml:lang="ru">Типы воздушных судов</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Выполненный пассажирооборот - сумма произведений от умножения числа перевезенных пассажиров на каждом этапе полета на протяженность этапа с разделением по типам самолетов и видам сообщения.  Пассажирооборот на этапе полета определяется умножением числа перевезенных на этапе пассажиров на протяженность этапа, соответственно по каждому типу самолетов и виду сообщения.  Количество перевезенных пассажиров на этапе полета равно количеству пассажиров, находящихся на борту воздушного судна на данном этапе полета."/>
+		<Organization value="Федеральное агентство воздушного транспорта"/>
+		<Department value="УЭиПР"/>
+		<Allocations>
+			<Allocation id="33.05.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральное агентство воздушного транспорта / Информация о работе воздушных судов</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Данные по показателю сводятся из представляемых авиапредприятиями данных по форме федерального государственного статистического наблюдения 33-ГА &quot;Сведения о работе воздушных судов&quot;."/>
+		<Responsible>
+			<Name xml:lang="ru">Шевченко Евгений Ильич</Name>
+			<Contacts xml:lang="ru">8 495 645 8555 Shevchenko_EI@scaa.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="soob" value="vnutr"/>
+			<generic:Value concept="tip_vs" value="a330200"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча пассажиро-километров"/>
+			<generic:Value concept="PERIOD" value="I квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="96762,81"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="soob" value="vnutr"/>
+			<generic:Value concept="tip_vs" value="a330200"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча пассажиро-километров"/>
+			<generic:Value concept="PERIOD" value="II квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="282902,87"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="soob" value="vnutr"/>
+			<generic:Value concept="tip_vs" value="a330200"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча пассажиро-километров"/>
+			<generic:Value concept="PERIOD" value="III квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="492963,99"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+			<generic:Value concept="soob" value="vnutr"/>
+			<generic:Value concept="tip_vs" value="a330200"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча пассажиро-километров"/>
+			<generic:Value concept="PERIOD" value="IV квартал"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2019</generic:Time>
+			<generic:ObsValue value="551653,55"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>
