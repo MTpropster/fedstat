@@ -3,310 +3,289 @@ import numpy as np
 import os
 import sys
 
-def normalize_preserve_format(df):
+def normalize_by_indicator_id(df):
     """
-    Нормализует датасет в длинный формат, сохраняя оригинальные значения
-    и формат данных (нули остаются нулями, не заменяются на NaN)
+    Нормализует каждый показатель (по id) в диапазон [0, 1]
     """
     # Находим годовые колонки
     year_cols = []
     for col in df.columns:
         col_str = str(col).strip()
-        if col_str.isdigit() and len(col_str) == 4:
-            try:
-                year = int(col_str)
-                if 1900 <= year <= 2100:
-                    year_cols.append(col)
-            except:
-                continue
+        if col_str.isdigit() and 2000 <= int(col_str) <= 2030:
+            year_cols.append(col)
     
-    if not year_cols:
-        # Второй вариант поиска - если годы не как строки
-        for col in df.columns:
-            try:
-                year = int(float(col)) if '.' in str(col) else int(col)
-                if 1900 <= year <= 2100:
-                    year_cols.append(col)
-            except:
-                continue
+    print(f"Годовые колонки: {year_cols}")
     
-    if not year_cols:
-        raise ValueError("Не найдены колонки с годами!")
+    # Создаем копию для результата
+    df_norm = df.copy()
     
-    # Мета-колонки
-    meta_cols = [col for col in df.columns if col not in year_cols]
-    
-    # Сохраняем оригинальные типы данных для годовых колонок
-    original_dtypes = {}
+    # Для числовых операций конвертируем в float
     for col in year_cols:
-        original_dtypes[col] = df[col].dtype
+        df_norm[col] = pd.to_numeric(df_norm[col], errors='coerce')
     
-    # Расплавляем датасет
-    df_long = pd.melt(
-        df,
-        id_vars=meta_cols,
-        value_vars=year_cols,
-        var_name='Год',
-        value_name='Значение'
-    )
-    
-    # Конвертируем год в число, но сохраняем как строку для точного соответствия
-    df_long['Год'] = df_long['Год'].astype(str).str.strip()
-    
-    # ВОССТАНАВЛИВАЕМ исходный формат - не заменяем нули на NaN!
-    # Оставляем все значения как есть, включая нули и пустые строки
-    
-    # Сортируем аналогично исходному порядку
-    df_long = df_long.sort_values(by=meta_cols + ['Год']).reset_index(drop=True)
-    
-    return df_long, meta_cols
-
-def process_csv_preserve_zeros(input_file, output_file=None):
-    """
-    Обрабатывает CSV файл, сохраняя исходный формат данных
-    """
-    # Определяем выходной файл
-    if output_file is None:
-        name, ext = os.path.splitext(input_file)
-        output_file = f"{name}_нормализованный{ext}"
-    
-    # Автоматическое определение параметров CSV
-    print(f"Чтение файла: {input_file}")
-    
-    # Пробуем разные кодировки
-    encodings = ['utf-8-sig', 'utf-8', 'cp1251', 'windows-1251', 'iso-8859-1']
-    delimiter = None
-    
-    for encoding in encodings:
-        try:
-            # Пытаемся определить разделитель
-            with open(input_file, 'r', encoding=encoding, newline='') as f:
-                first_line = f.readline()
+    # ГРУППИРУЕМ по id (каждый показатель отдельно)
+    if 'id' in df.columns:
+        # Для каждого уникального id
+        for indicator_id in df['id'].unique():
+            # Находим индексы строк с этим id
+            mask = df['id'] == indicator_id
+            idx = df[mask].index
             
-            # Пробуем разные разделители
-            delimiters = ['\t', ';', ',']
-            delimiter_counts = {}
-            
-            for delim in delimiters:
-                delimiter_counts[delim] = first_line.count(delim)
-            
-            # Выбираем разделитель с максимальным количеством
-            detected_delimiter = max(delimiter_counts, key=delimiter_counts.get)
-            
-            if delimiter_counts[detected_delimiter] > 0:
-                delimiter = detected_delimiter
-                print(f"Определены параметры: кодировка={encoding}, разделитель='{delimiter}'")
-                
-                # Читаем файл
-                df = pd.read_csv(
-                    input_file, 
-                    encoding=encoding, 
-                    delimiter=delimiter,
-                    dtype=str  # Читаем все как строки для сохранения точного формата
-                )
-                
-                # Преобразуем числовые колонки (кроме годов) обратно
-                # Но годовые колонки оставляем как строки для точного соответствия
-                break
-                
-        except UnicodeDecodeError:
-            continue
-        except Exception as e:
-            print(f"Ошибка с кодировкой {encoding}: {e}")
-            continue
-    else:
-        # Если не определили, пробуем стандартные параметры
-        try:
-            df = pd.read_csv(input_file, dtype=str)
-            delimiter = ','
-            print("Используются параметры по умолчанию")
-        except Exception as e:
-            print(f"Не удалось прочитать файл: {e}")
-            return False
-    
-    print(f"Успешно прочитано. Размер: {df.shape}")
-    print(f"Колонки: {list(df.columns)}")
-    
-    # Нормализуем с сохранением формата
-    try:
-        df_normalized, meta_cols = normalize_preserve_format(df)
-    except ValueError as e:
-        print(f"Ошибка нормализации: {e}")
-        return False
-    
-    print(f"Нормализовано. Новый размер: {df_normalized.shape}")
-    
-    # Восстанавливаем точный порядок колонок
-    column_order = meta_cols + ['Год', 'Значение']
-    df_normalized = df_normalized[column_order]
-    
-    # Сохраняем в CSV с теми же параметрами
-    try:
-        # Определяем разделитель для записи (такой же как при чтении)
-        output_delimiter = delimiter if delimiter else '\t'
-        
-        # Сохраняем с сохранением оригинального формата
-        df_normalized.to_csv(
-            output_file, 
-            index=False, 
-            encoding='utf-8-sig',
-            sep=output_delimiter
-        )
-        
-        print(f"\nФайл успешно сохранен: {output_file}")
-        print(f"Разделитель: '{output_delimiter}'")
-        
-    except Exception as e:
-        print(f"Ошибка при сохранении: {e}")
-        # Пробуем сохранить с разделителем табуляции
-        try:
-            df_normalized.to_csv(
-                output_file, 
-                index=False, 
-                encoding='utf-8-sig',
-                sep='\t'
-            )
-            print(f"Файл сохранен с разделителем табуляции: {output_file}")
-        except Exception as e2:
-            print(f"Критическая ошибка: {e2}")
-            return False
-    
-    # Показываем статистику
-    print("\n" + "="*60)
-    print("СТАТИСТИКА ОБРАБОТКИ:")
-    print("="*60)
-    print(f"Всего строк в исходном файле: {len(df)}")
-    print(f"Всего строк в нормализованном файле: {len(df_normalized)}")
-    print(f"Коэффициент нормализации: {len(df_normalized)/len(df):.1f}x")
-    
-    # Анализ значений
-    print("\nАнализ значений в колонке 'Значение':")
-    
-    # Считаем разные типы значений
-    value_counts = {
-        'Всего значений': len(df_normalized),
-        'Пустые строки': (df_normalized['Значение'] == '').sum(),
-        'Только пробелы': df_normalized['Значение'].apply(lambda x: isinstance(x, str) and x.strip() == '').sum(),
-        'Значения "0"': (df_normalized['Значение'] == '0').sum(),
-        'Значения "0.0"': (df_normalized['Значение'] == '0.0').sum(),
-    }
-    
-    for key, value in value_counts.items():
-        print(f"  {key}: {value} ({value/len(df_normalized)*100:.1f}%)")
-    
-    # Показываем пример данных
-    print("\nПример данных (первые 5 строк):")
-    print(df_normalized.head().to_string(index=False))
-    
-    # Показываем распределение по годам
-    print("\nРаспределение данных по годам:")
-    year_counts = df_normalized['Год'].value_counts().sort_index()
-    for year, count in year_counts.items():
-        print(f"  {year}: {count} строк")
-    
-    return True
-
-def main():
-    """
-    Основная функция
-    """
-    print("="*70)
-    print("НОРМАЛИЗАЦИЯ CSV С СОХРАНЕНИЕМ ИСХОДНОГО ФОРМАТА ДАННЫХ")
-    print("="*70)
-    
-    # Получаем пути к файлам
-    if len(sys.argv) >= 2:
-        input_file = sys.argv[1]
-        output_file = sys.argv[2] if len(sys.argv) >= 3 else None
-    else:
-        input_file = input("Введите путь к исходному CSV файлу: ").strip(' "\'')
-        
-        if not input_file:
-            print("Ошибка: не указан входной файл!")
-            sys.exit(1)
-        
-        default_output = os.path.splitext(input_file)[0] + "_нормализованный" + os.path.splitext(input_file)[1]
-        output_prompt = f"Введите путь для выходного файла [по умолчанию: {default_output}]: "
-        output_file = input(output_prompt).strip(' "\'')
-        
-        if not output_file:
-            output_file = default_output
-    
-    # Проверяем существование входного файла
-    if not os.path.exists(input_file):
-        print(f"Ошибка: файл '{input_file}' не найден!")
-        sys.exit(1)
-    
-    # Обрабатываем файл
-    success = process_csv_preserve_zeros(input_file, output_file)
-    
-    if success:
-        print("\n" + "="*70)
-        print("ОБРАБОТКА УСПЕШНО ЗАВЕРШЕНА!")
-        print(f"Результат сохранен в: {os.path.abspath(output_file)}")
-        print("="*70)
-    else:
-        print("\n" + "="*70)
-        print("ОБРАБОТКА ЗАВЕРШИЛАСЬ С ОШИБКОЙ!")
-        print("="*70)
-        sys.exit(1)
-
-# Альтернативный простой вариант
-def quick_normalize(input_file, output_file=None):
-    """
-    Быстрая нормализация без лишних проверок
-    """
-    if output_file is None:
-        name, ext = os.path.splitext(input_file)
-        output_file = f"{name}_нормализованный{ext}"
-    
-    # Читаем как есть (все строки)
-    df = pd.read_csv(input_file, dtype=str, sep=None, engine='python')
-    
-    # Находим годовые колонки
-    year_cols = [col for col in df.columns if str(col).strip().isdigit() and 1900 <= int(str(col).strip()) <= 2100]
-    
-    if not year_cols:
-        # Пробуем другой вариант
-        year_cols = []
-        for col in df.columns:
-            try:
-                # Пробуем преобразовать в число, убирая возможные точки
-                col_clean = str(col).replace('.', '').strip()
-                if col_clean.isdigit() and 1900 <= int(col_clean) <= 2100:
-                    year_cols.append(col)
-            except:
+            if len(idx) == 0:
                 continue
+            
+            # Собираем ВСЕ значения этого показателя за все годы
+            all_values = []
+            for col in year_cols:
+                values = df_norm.loc[idx, col].values
+                all_values.extend(values)
+            
+            # Конвертируем в массив и убираем NaN
+            all_values = np.array(all_values)
+            valid_mask = ~np.isnan(all_values)
+            valid_values = all_values[valid_mask]
+            
+            if len(valid_values) == 0:
+                continue
+            
+            # Находим min и max
+            min_val = valid_values.min()
+            max_val = valid_values.max()
+            
+            print(f"\nПоказатель ID {indicator_id}:")
+            print(f"  Min: {min_val}, Max: {max_val}")
+            print(f"  Количество валидных значений: {len(valid_values)}")
+            
+            # Если разница очень маленькая или 0
+            if abs(max_val - min_val) < 1e-10:
+                # Все значения одинаковые
+                if min_val == 0:
+                    # Если все нули - оставляем нули
+                    for col in year_cols:
+                        df_norm.loc[idx, col] = 0.0
+                else:
+                    # Если все одинаковые не-нули - ставим 0.5
+                    for col in year_cols:
+                        df_norm.loc[idx, col] = 0.5
+            else:
+                # Нормализуем каждое значение
+                for col in year_cols:
+                    values = df_norm.loc[idx, col].values.copy()
+                    
+                    # Заменяем NaN на 0 перед нормализацией
+                    nan_mask = np.isnan(values)
+                    values[nan_mask] = min_val  # заменяем на min для нормализации в 0
+                    
+                    # Нормализуем
+                    normalized = (values - min_val) / (max_val - min_val)
+                    
+                    # Восстанавливаем NaN
+                    normalized[nan_mask] = 0.0
+                    
+                    # Записываем обратно
+                    df_norm.loc[idx, col] = normalized
     
-    if not year_cols:
-        raise ValueError(f"Не найдены годовые колонки в файле {input_file}")
+    return df_norm
+
+def process_and_normalize(input_file, output_file=None):
+    """
+    Основная функция обработки
+    """
+    if output_file is None:
+        output_file = input_file.replace('.csv', '_normalized_0_1.csv')
     
-    # Мета-колонки
-    meta_cols = [col for col in df.columns if col not in year_cols]
+    # Читаем с табуляцией как разделителем
+    df = pd.read_csv(input_file, sep='\t', encoding='utf-8-sig')
+    
+    print("Исходные данные:")
+    print(df.head())
     
     # Нормализуем
-    df_long = pd.melt(
-        df,
-        id_vars=meta_cols,
-        value_vars=year_cols,
-        var_name='Год',
-        value_name='Значение'
-    )
-    
-    # Сохраняем оригинальные значения (не преобразуем типы)
-    # Год оставляем как строку
-    df_long['Год'] = df_long['Год'].astype(str)
-    
-    # Значение оставляем как есть
-    df_long['Значение'] = df_long['Значение'].astype(str)
+    df_norm = normalize_by_indicator_id(df)
     
     # Сохраняем
-    df_long.to_csv(output_file, index=False, sep='\t', encoding='utf-8-sig')
+    df_norm.to_csv(output_file, sep='\t', index=False, encoding='utf-8-sig')
     
-    return df_long
+    print(f"\nРезультат сохранен в: {output_file}")
+    
+    # Показываем пример для понимания
+    print("\nПример нормализации:")
+    for idx in range(min(5, len(df))):
+        indicator = df.loc[idx, 'Показатель']
+        indicator_id = df.loc[idx, 'id']
+        
+        # Берем несколько годов для демонстрации
+        years_to_show = ['2000', '2010', '2015', '2020', '2024']
+        
+        print(f"\n{indicator} (id: {indicator_id}):")
+        for year in years_to_show:
+            if year in df.columns:
+                orig = df.loc[idx, year]
+                norm = df_norm.loc[idx, year]
+                print(f"  {year}: {orig} -> {norm:.6f}")
+    
+    return df_norm
+
+# ВАРИАНТ 2: Нормализация по всему показателю (все строки с одинаковым названием)
+def normalize_by_indicator_name(df):
+    """
+    Нормализует по названию показателя (Показатель)
+    """
+    # Находим годовые колонки
+    year_cols = [col for col in df.columns 
+                if str(col).strip().isdigit() and 2000 <= int(col) <= 2030]
+    
+    df_norm = df.copy()
+    
+    # Для каждого уникального названия показателя
+    for indicator_name in df['Показатель'].unique():
+        # Все строки с этим названием показателя
+        mask = df['Показатель'] == indicator_name
+        idx = df[mask].index
+        
+        # Собираем все значения
+        all_values = []
+        for col in year_cols:
+            values = pd.to_numeric(df.loc[idx, col], errors='coerce').values
+            all_values.extend(values)
+        
+        # В массив numpy
+        all_values = np.array(all_values)
+        valid_values = all_values[~np.isnan(all_values)]
+        
+        if len(valid_values) == 0:
+            continue
+        
+        min_val = valid_values.min()
+        max_val = valid_values.max()
+        
+        print(f"\nПоказатель: {indicator_name}")
+        print(f"  Min: {min_val:.2f}, Max: {max_val:.2f}")
+        
+        if abs(max_val - min_val) < 1e-10:
+            # Все значения одинаковые
+            if min_val == 0:
+                norm_value = 0.0
+            else:
+                norm_value = 0.5
+            for col in year_cols:
+                df_norm.loc[idx, col] = norm_value
+        else:
+            # Нормализуем
+            for col in year_cols:
+                values = pd.to_numeric(df.loc[idx, col], errors='coerce').values
+                nan_mask = np.isnan(values)
+                
+                # Заменяем NaN на min_val
+                values[nan_mask] = min_val
+                
+                # Нормализуем
+                normalized = (values - min_val) / (max_val - min_val)
+                
+                # Восстанавливаем NaN
+                normalized[nan_mask] = 0.0
+                
+                # Записываем
+                df_norm.loc[idx, col] = normalized
+    
+    return df_norm
+
+# ВАРИАНТ 3: Самый простой - нормализация каждой строки отдельно
+def normalize_each_row(df):
+    """
+    Нормализует каждую строку отдельно (каждый показатель в каждой строке)
+    """
+    # Находим годовые колонки
+    year_cols = [col for col in df.columns 
+                if str(col).strip().isdigit() and 2000 <= int(col) <= 2030]
+    
+    df_norm = df.copy()
+    
+    for idx, row in df.iterrows():
+        # Значения в этой строке
+        values = []
+        for col in year_cols:
+            try:
+                val = float(row[col])
+                values.append(val)
+            except:
+                values.append(np.nan)
+        
+        values = np.array(values)
+        valid_mask = ~np.isnan(values)
+        
+        if np.any(valid_mask):
+            valid_values = values[valid_mask]
+            min_val = valid_values.min()
+            max_val = valid_values.max()
+            
+            if abs(max_val - min_val) < 1e-10:
+                # Все одинаковые
+                if min_val == 0:
+                    normalized = np.zeros_like(values)
+                else:
+                    normalized = np.full_like(values, 0.5)
+            else:
+                # Нормализуем
+                normalized = (values - min_val) / (max_val - min_val)
+                normalized[~valid_mask] = 0.0
+            
+            # Записываем
+            for i, col in enumerate(year_cols):
+                df_norm.at[idx, col] = normalized[i]
+    
+    return df_norm
 
 if __name__ == "__main__":
-    #main()
+    print("=" * 80)
+    print("НОРМАЛИЗАЦИЯ ПОКАЗАТЕЛЕЙ В [0, 1]")
+    print("=" * 80)
     
-    # Для быстрого использования:
-    quick_normalize('materials/values.csv', 'materials/values_normalized.csv')
+    if len(sys.argv) < 2:
+        print("Использование: python script.py <input.csv> [method]")
+        print("Методы: 1 - по id, 2 - по названию, 3 - по строкам")
+        sys.exit(1)
+    
+    input_file = sys.argv[1]
+    method = int(sys.argv[2]) if len(sys.argv) > 2 else 1
+    
+    if not os.path.exists(input_file):
+        print(f"Файл не найден: {input_file}")
+        sys.exit(1)
+    
+    # Читаем
+    df = pd.read_csv(input_file, sep='\t', encoding='utf-8-sig')
+    
+    # Выбираем метод
+    if method == 1:
+        print("Метод: Нормализация по ID показателя")
+        df_norm = normalize_by_indicator_id(df)
+        output_file = input_file.replace('.csv', '_norm_by_id.csv')
+    elif method == 2:
+        print("Метод: Нормализация по названию показателя")
+        df_norm = normalize_by_indicator_name(df)
+        output_file = input_file.replace('.csv', '_norm_by_name.csv')
+    else:
+        print("Метод: Нормализация каждой строки отдельно")
+        df_norm = normalize_each_row(df)
+        output_file = input_file.replace('.csv', '_norm_by_row.csv')
+    
+    # Сохраняем
+    df_norm.to_csv(output_file, sep='\t', index=False, encoding='utf-8-sig')
+    
+    print(f"\nРезультат сохранен в: {output_file}")
+    
+    # Показываем различия
+    print("\nСравнение исходных и нормализованных значений:")
+    print("-" * 80)
+    
+    for idx in range(min(3, len(df))):
+        print(f"\nСтрока {idx + 1}: {df.loc[idx, 'Показатель']}")
+        print(f"{'Год':<6} {'Исходное':<20} {'Нормализованное':<20}")
+        print("-" * 50)
+        
+        for year in ['2000', '2005', '2010', '2015', '2020', '2024']:
+            if year in df.columns:
+                orig = df.loc[idx, year]
+                norm = df_norm.loc[idx, year]
+                print(f"{year:<6} {str(orig):<20} {norm:<20.6f}")
