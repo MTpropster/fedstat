@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22548830</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:50:09</Prepared>
+	<Extracted>2025-12-08T18:50:09</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>35</DataSetAgency>
+	<DataSetID>P35_8</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="PKMOR11">
+		<structure:Name xml:lang="ru">Наличие ПК</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Наличие причалов -всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Фактическое использование в отчетном году</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="PKVOD10">
+		<structure:Name xml:lang="ru">ОКАТО(ммф)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11000000">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="1010">
+			<structure:Description xml:lang="ru">Порт Архангельск</structure:Description>
+		</structure:Code>
+		<structure:Code value="27000000">
+			<structure:Description xml:lang="ru">Калининградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="2006">
+			<structure:Description xml:lang="ru">Порт Калининград</structure:Description>
+		</structure:Code>
+		<structure:Code value="40000000">
+			<structure:Description xml:lang="ru">г.Санкт-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="2001">
+			<structure:Description xml:lang="ru">Большой порт С-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="2007">
+			<structure:Description xml:lang="ru">Пассажирский порт Санкт-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="41000000">
+			<structure:Description xml:lang="ru">Ленинградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="2003">
+			<structure:Description xml:lang="ru">Порт Выборг</structure:Description>
+		</structure:Code>
+		<structure:Code value="2005">
+			<structure:Description xml:lang="ru">Порт Усть-Луга</structure:Description>
+		</structure:Code>
+		<structure:Code value="47000000">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="1001">
+			<structure:Description xml:lang="ru">Порт Мурманск</structure:Description>
+		</structure:Code>
+		<structure:Code value="37">
+			<structure:Description xml:lang="ru">Южный федеральный  округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="3000000">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="3001">
+			<structure:Description xml:lang="ru">Порт Новороссийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="3003">
+			<structure:Description xml:lang="ru">Порт Сочи</structure:Description>
+		</structure:Code>
+		<structure:Code value="3004">
+			<structure:Description xml:lang="ru">Порт Анапа</structure:Description>
+		</structure:Code>
+		<structure:Code value="6000000">
+			<structure:Description xml:lang="ru">Республика Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="3014">
+			<structure:Description xml:lang="ru">Порт Керчь</structure:Description>
+		</structure:Code>
+		<structure:Code value="3015">
+			<structure:Description xml:lang="ru">Порт Феодосия</structure:Description>
+		</structure:Code>
+		<structure:Code value="3016">
+			<structure:Description xml:lang="ru">Порт Ялта</structure:Description>
+		</structure:Code>
+		<structure:Code value="3017">
+			<structure:Description xml:lang="ru">Порт Евпатория</structure:Description>
+		</structure:Code>
+		<structure:Code value="9000000">
+			<structure:Description xml:lang="ru">г.Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="3013">
+			<structure:Description xml:lang="ru">Порт Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="12000000">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="4001">
+			<structure:Description xml:lang="ru">Порт Астрахань</structure:Description>
+		</structure:Code>
+		<structure:Code value="60000000">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="3007">
+			<structure:Description xml:lang="ru">Порт Азов</structure:Description>
+		</structure:Code>
+		<structure:Code value="35">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="4000000">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="1008">
+			<structure:Description xml:lang="ru">Порт Хатанга</structure:Description>
+		</structure:Code>
+		<structure:Code value="36">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="5000000">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="5001">
+			<structure:Description xml:lang="ru">Порт Владивосток</structure:Description>
+		</structure:Code>
+		<structure:Code value="5005">
+			<structure:Description xml:lang="ru">Порт Находка</structure:Description>
+		</structure:Code>
+		<structure:Code value="8000000">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="30000000">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="64000000">
+			<structure:Description xml:lang="ru">Сахалинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="5013">
+			<structure:Description xml:lang="ru">Порт Корсаков</structure:Description>
+		</structure:Code>
+		<structure:Code value="5014">
+			<structure:Description xml:lang="ru">Порт Невельск</structure:Description>
+		</structure:Code>
+		<structure:Code value="5018">
+			<structure:Description xml:lang="ru">Порт Холмск</structure:Description>
+		</structure:Code>
+		<structure:Code value="77000000">
+			<structure:Description xml:lang="ru">Чукотский авт.округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="1016">
+			<structure:Description xml:lang="ru">Порт Анадырь</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="PKMOR13">
+		<structure:Name xml:lang="ru">Характеристики ПК</structure:Name>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">количество причалов</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">протяженность</structure:Description>
+		</structure:Code>
+		<structure:Code value="5">
+			<structure:Description xml:lang="ru">пассажирооборот</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="39188" name="Пассажирские комплексы">
+		<Units>
+			<Unit value="погонный метр"/>
+			<Unit value="тысяча человек"/>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="17 марта" next-release="17.03.2026"/>
+		</Periodicities>
+		<DataRange start="2009" end="2024"/>
+		<LastUpdate value="2025-05-28T11:44:07"/>
+		<Dimensions>
+			<Dimension value="PKMOR11" agencyID="35">
+				<Name xml:lang="ru">Наличие ПК</Name>
+			</Dimension>
+			<Dimension value="PKMOR13" agencyID="35">
+				<Name xml:lang="ru">Характеристики ПК</Name>
+			</Dimension>
+			<Dimension value="PKVOD10" agencyID="35">
+				<Name xml:lang="ru">ОКАТО(ммф)</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Сведения о наличии и использовании пассажирских комплексов: количество причалов, протяженность, пассажирооборот по форме № 1-ПК (мор)"/>
+		<Organization value="Федеральное агентство морского и речного транспорта"/>
+		<Allocations>
+			<Allocation id="35.04.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральное агентство морского и речного транспорта / Наличие и использование портовых комплексов на морском транспорте</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Кунцевич Евгений Викторович</Name>
+			<Contacts xml:lang="ru">(495)626-14-25, доб.16-53 E.Kuntsevich@rosmorport.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="2"/>
+			<generic:Value concept="PKMOR11" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="67"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="2"/>
+			<generic:Value concept="PKMOR11" value="2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="48"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="2"/>
+			<generic:Value concept="PKMOR11" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="44"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="2"/>
+			<generic:Value concept="PKMOR11" value="2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="26"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="3"/>
+			<generic:Value concept="PKMOR11" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="погонный метр"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="8151"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="3"/>
+			<generic:Value concept="PKMOR11" value="2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="погонный метр"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="5709"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="3"/>
+			<generic:Value concept="PKMOR11" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="погонный метр"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="6131"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="3"/>
+			<generic:Value concept="PKMOR11" value="2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="погонный метр"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="3708"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="5"/>
+			<generic:Value concept="PKMOR11" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="12113,478"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="5"/>
+			<generic:Value concept="PKMOR11" value="2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2023</generic:Time>
+			<generic:ObsValue value="5174,39"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="5"/>
+			<generic:Value concept="PKMOR11" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="3709,93"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="PKVOD10" value="643"/>
+			<generic:Value concept="PKMOR13" value="5"/>
+			<generic:Value concept="PKMOR11" value="2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча человек"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="461,494"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

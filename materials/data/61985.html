@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22576830</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:49:41</Prepared>
+	<Extracted>2025-12-08T18:49:41</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>30</DataSetAgency>
+	<DataSetID>2.12.T.3.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61985" name="Объем экспорта продукции агропромышленного комплекса (T2)">
+		<Units>
+			<Unit value="миллиард долларов США"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="15 марта" next-release="15.03.2026"/>
+			<Periodicity value="Месячная - в отчетном месяце" releases="на 8-й рабочий день после отчетного периода" next-release="10.01.2026"/>
+		</Periodicities>
+		<DataRange start="2020" end="2024"/>
+		<LastUpdate value="2025-03-14T17:39:56"/>
+		<Dimensions>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Показатель &quot;Объем экспорта продукции АПК (в сопоставимых ценах)&quot; рассчитывается по формуле ЭАПК(t) = Q1АПК(t) x P1АПК(2020) + Q2АПК(t) x P2АПК(2020) + +...+ QnАПК(t) x PnАПК(2020), где Q1АПК(t), Q2АПК(t), QnАПК(t) – физический объем экспорта продукции АПК за отчетный период (t) по одному из кодов ТН ВЭД ЕАЭС, а P1АПК(2020), P2АПК(2020), PnАПК(2020) – цена экспортной продукции АПК в базисном 2020 году по соответствующему коду ТН ВЭД ЕАЭС.  "/>
+		<Organization value="Министерство сельского хозяйства Российской Федерации"/>
+		<Department value="Департамент международного сотрудничества и развития экспорта продукции АПК (Депсотрудничество)"/>
+		<Allocations>
+			<Allocation id="2.12.T.3.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Международная кооперация и экспорт» / Объем экспорта продукции агропромышленного комплекса  (в сопоставимых ценах) (T2)</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Шамсиев Артур Айратович</Name>
+			<Contacts xml:lang="ru">+7 960 031 74 70 a.shamsiev@mcx.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="2,69"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="6,58"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="8,12"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="11,43"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="14,89"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="17,86"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="20,43"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="август"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="23,22"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="26,66"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="октябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="30,03"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="33,63"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="39,12"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="миллиард долларов США"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="39,12"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

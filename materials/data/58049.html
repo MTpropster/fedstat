@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22577937</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:49:40</Prepared>
+	<Extracted>2025-12-08T18:49:40</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>30</DataSetAgency>
+	<DataSetID>2.7.8.1.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="код">
+		<structure:Name xml:lang="ru">Градообразующие предприятия АПК</structure:Name>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Алтайский край, г. Алейск, ЗАО «Алейскзернопродукт» им. С.Н. Старовойтова</structure:Description>
+		</structure:Code>
+		<structure:Code value="4">
+			<structure:Description xml:lang="ru">Воронежская область, пгт. Елань-Коленовский, ОАО «Елань-Коленовский сахарный завод»</structure:Description>
+		</structure:Code>
+		<structure:Code value="11">
+			<structure:Description xml:lang="ru">Нижегородская область, г. Володарск, ОАО «Агрофирма «Птицефабрика Сеймовская»</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">Нижегородская область, г. Княгинино, ОАО «Княгининское молоко»</structure:Description>
+		</structure:Code>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Республика Мордовия, пгт. Атяшево,  ООО «Мясоперерабатывающий комплекс «Атяшевский»</structure:Description>
+		</structure:Code>
+		<structure:Code value="6">
+			<structure:Description xml:lang="ru">Тамбоская область, п.г.т. Знаменка, ООО &quot;Русагро-Тамбов&quot; ПП &quot;Знаменка&quot;</structure:Description>
+		</structure:Code>
+		<structure:Code value="14">
+			<structure:Description xml:lang="ru">Ярославская область, г. Ростов, ЗАО «Атрус»</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="58049" name="Объем средств бюджетов бюджетной системы Российской Федерации, в том числе средств бюджетов субъектов Российской Федерации, источником формирования которых являются средства федерального бюджета, направленных на поддержку градообразующей организации">
+		<Units>
+			<Unit value="тысяча рублей"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="2 раза в год - за отчетный год" releases="25 марта" next-release="25.03.2026"/>
+			<Periodicity value="2 раза в год - за 1 полугодие" releases="25 сентября" next-release="25.09.2026"/>
+		</Periodicities>
+		<DataRange start="2015" end="2025"/>
+		<LastUpdate value="2025-07-16T14:09:56"/>
+		<Dimensions>
+			<Dimension value="код" agencyID="30">
+				<Name xml:lang="ru">Градообразующие предприятия АПК</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="В соответствии с Федеральным законом от 6 октября 1999 г. № 184-ФЗ «Об общих принципах организации законодательных (представительных) и исполнительных органов государственной власти субъектов Российской Федерации» оказание поддержки сельскохозяйственного производства относится к полномочиям   органов государственной власти субъекта Российской Федерации. Субсидии (иные межбюджетные трансферты) из федерального бюджета на поддержку АПК не предоставляются непосредственно организациям, а направляются в качестве межбюджетных трансфертов в региональные бюджеты, в показателе указан объем субсидий из бюджетов субъектов Российской Федерации, в том числе средств бюджетов субъектов Российской Федерации, источником формирования которых являются средства федерального бюджета, направленных на поддержку градообразующей организации.  Показатель формируется на основании документов, содержащих информацию об использовании средств бюджетов субъектов Российской Федерации, в целях софинансирования расходных обязательств которых предоставляются субсидии (иные межбюджетные трансферты) из федерального бюджета бюджетам субъектов Российской Федерации за отчетный период, представленных органами управления АПК субъектов Российской Федерации."/>
+		<Organization value="Министерство сельского хозяйства Российской Федерации"/>
+		<Department value="Департамент бюджетной политики (Депфинансы)"/>
+		<Allocations>
+			<Allocation id="2.7.8.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития монопрофильных муниципальных образований Российской Федерации (моногородов) / Объем средств бюджетов бюджетной системы Российской Федерации, в том числе средств бюджетов субъектов Российской Федерации, источником формирования которых являются средства федерального бюджета, направленных на поддержку градообразующей организации</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="До 10.04.2019 года показатель включал данные только по федеральному бюджету. В связи с внесением изменений в форму ведомственной отчетности от расходах (формирование реестров получателей без разбивки на федеральную и региональную часть в разрезе получателей (разбивка – только по итоговой строке реестра), а также внесением изменений в  распоряжение Правительства РФ от 06.05.2008 N 671-р, начиная с указанной даты представляются данные о суммарном объеме средств федерального и региональных бюджетов, направленных получателям в рамках государственной поддержки.  "/>
+		<Responsible>
+			<Name xml:lang="ru">Зоткина Ольга Александровна</Name>
+			<Contacts xml:lang="ru">8 (495) 607-81-67 o.zotkina@mcx.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="код" value="2"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча рублей"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="0"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="код" value="4"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча рублей"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="32451,0595"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="код" value="11"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча рублей"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="119794,8282"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="код" value="10"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча рублей"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="11527,4691"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="код" value="1"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча рублей"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="49432,751"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="код" value="6"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча рублей"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2017</generic:Time>
+			<generic:ObsValue value="185408,0865"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

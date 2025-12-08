@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22537323</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:50:21</Prepared>
+	<Extracted>2025-12-08T18:50:21</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>22</DataSetAgency>
+	<DataSetID>2.12.S.10.3.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="OKSM">
+		<structure:Name xml:lang="ru">ОКСМ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61120" name="Место Российской Федерации по удельному весу в общем числе заявок на получение патентов на изобретения, поданных в мире по областям, определяемым приоритетами научно-технологического развития">
+		<Units>
+			<Unit value="место"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - года, следующего за отчетным" releases="10 декабря" next-release="10.12.2026"/>
+			<Periodicity value="Месячная - в отчетном месяце" releases="5-го числа месяца, следующего за отчетным" next-release="13.01.2026"/>
+		</Periodicities>
+		<DataRange start="2020" end="2024"/>
+		<LastUpdate value="2025-01-13T12:37:42"/>
+		<Dimensions>
+			<Dimension value="OKSM">
+				<Name xml:lang="ru">ОКСМ</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="M_П^РФ=РФ_ВОИС^ ,  где:  M_П^РФ – место Российской Федерации по удельному весу в общем числе заявок на получение патентов на изобретения, поданных в мире по областям, определяемым приоритетами научно-технологического развития;  РФ_ВОИС^  – место Российской Федерации в областях, определяемых приоритетами научно-технологического развития Российской Федерации   в международной базе данных ВОИС. Место Российской Федерации определяется путем поискового запроса в информационной базе данных ВОИС с указанием технологических направлений, определенных в таблице соответствия «приоритеты научно-технологического развития Российской Федерации – технологические направления ВОИС» по всем странам мира. Полученный список стран с соответствующим количеством заявок на изобретения ранжируется по убыванию количества заявок на изобретения. Место Российской Федерации считается равным номеру позиции, занимаемой Российской Федерацией в полученном списке  "/>
+		<Organization value="Министерство науки и высшего образования Российской Федерации"/>
+		<Allocations>
+			<Allocation id="2.12.S.10. ">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Наука и университеты»  / Место Российской Федерации по объему научных исследований и разработок, в том числе за счет создания эффективной системы высшего образования</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Банников Алексей Юрьевич</Name>
+			<Contacts xml:lang="ru">84955471324 (3521) bannikovay@minobrnauki.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="место"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2020</generic:Time>
+			<generic:ObsValue value="10"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="место"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2021</generic:Time>
+			<generic:ObsValue value="11"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="место"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="11"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="OKSM" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="место"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2022</generic:Time>
+			<generic:ObsValue value="10"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22585754</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:49:32</Prepared>
+	<Extracted>2025-12-08T18:49:32</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>30</DataSetAgency>
+	<DataSetID>30.16.1.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="spr30.15">
+		<structure:Name xml:lang="ru">Виды оленей</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">Всего оленей</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">Северные олени всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="3">
+			<structure:Description xml:lang="ru">Пантовые олени, маралы всего</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="mОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО (межведомственный)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="870000000001">
+			<structure:Description xml:lang="ru">Республика Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="110000000001">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="111000000001">
+			<structure:Description xml:lang="ru">Ненецкий автономный округ (Архангельская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="470000000001">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="34">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="710000000001">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="711000000001">
+			<structure:Description xml:lang="ru">Ханты-Мансийский автономный округ - Югра (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="711400000001">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий автономный округ (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="35">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ (до 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="36">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный окру (до 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="810000000001">
+			<structure:Description xml:lang="ru">Республика Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="980000000001">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="760000000001">
+			<structure:Description xml:lang="ru">Забайкальский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="300000000001">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="080000000001">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="100000000001">
+			<structure:Description xml:lang="ru">Амурская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="440000000001">
+			<structure:Description xml:lang="ru">Магаданская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="770000000001">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="840000000001">
+			<structure:Description xml:lang="ru">Республика Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="930000000001">
+			<structure:Description xml:lang="ru">Республика Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="010000000001">
+			<structure:Description xml:lang="ru">Алтайский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="040000000001">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="58354" name="Количество оленей на конец отчетного года">
+		<Units>
+			<Unit value="голова"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за отчетный год" releases="3 марта" next-release="03.03.2026"/>
+		</Periodicities>
+		<DataRange start="2011" end="2025"/>
+		<LastUpdate value="2025-09-19T15:33:41"/>
+		<Dimensions>
+			<Dimension value="spr30.15" agencyID="30">
+				<Name xml:lang="ru">Виды оленей</Name>
+			</Dimension>
+			<Dimension value="mОКАТО">
+				<Name xml:lang="ru">ОКАТО (межведомственный)</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Информацию представляют юридические лица и их обособленные подразделения, занимающиеся оленеводством (кроме крестьянских (фермерских) хозяйств, субъектов малого предпринимательства. Показываются отдельно все виды оленей."/>
+		<Organization value="Министерство сельского хозяйства Российской Федерации"/>
+		<Department value="Департамент животноводства и племенного дела (Депживотноводство)"/>
+		<Allocations>
+			<Allocation id="30.16.">
+				<Name xml:lang="ru">По федеральному плану статработ / Министерство сельского хозяйства / Состояние оленеводства в сельскохозяйственных организациях</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Форма ведомственной отчетности №25-сх &quot;Сведения о состоянии оленеводства, утвержденные постановлением Госкомстата России от 04.01.2001 № 1.    Данные приведены на конец отчетного года."/>
+		<Responsible>
+			<Name xml:lang="ru">Дружинина Арина Владимировна</Name>
+			<Contacts xml:lang="ru">8(495)607-87-70 доб.4221 a.druzhinina@mcx.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="spr30.15" value="1"/>
+			<generic:Value concept="mОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="голова"/>
+			<generic:Value concept="PERIOD" value="1 января"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2016</generic:Time>
+			<generic:ObsValue value="1106603"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

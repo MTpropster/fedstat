@@ -76,37 +76,44 @@ def main():
     data = {}
     files = os.listdir('materials/data')
     save_data = ['Ведомство', 'Показатель', 'id', 'Единицы измерения'] + [str(i) for i in range(2000, 2030)]
-    save([('\t').join(save_data)])
+    completed = read_file('materials/completed.txt').split('\n')
+    if completed == '':
+        save([('\t').join(save_data)])
     for file in files:
-        try:
-            tempor = simple_extract(f'materials/data/{file}')
-            keys = file.split('.')[0]
-            data[keys] = []
-            
-            # Add static fields
-            data[keys] += [
-                tempor['Ведомство'], 
-                tempor['Показатель'], 
-                tempor['id'], 
-                tempor['Единицы измерения']
-            ]
-            
-            # Add year data - check for string keys
-            for year in range(2000, 2030):
-                year_str = str(year)
-                # Check if year exists as string key in tempor
-                data[keys].append(str(tempor[year_str]) if year_str in tempor else '0')
-            
-            save(['\t'.join(data[keys])])
-        except Exception as e:
-            print(file, e)
-            with open(f'materials/fucckkk.txt', 'a') as f:
-                f.write(file + '\n')
-            continue
+        if file not in completed:
+            try:
+                tempor = simple_extract(f'materials/data/{file}')
+                keys = file.split('.')[0]
+                data[keys] = []
+                
+                # Add static fields
+                data[keys] += [
+                    tempor['Ведомство'], 
+                    tempor['Показатель'], 
+                    tempor['id'], 
+                    tempor['Единицы измерения']
+                ]
+                
+                # Add year data - check for string keys
+                for year in range(2000, 2030):
+                    year_str = str(year)
+                    # Check if year exists as string key in tempor
+                    data[keys].append(str(tempor[year_str]) if year_str in tempor else '0')
+                
+                save(['\t'.join(data[keys])])
+                with open(f'materials/completed.txt', 'a') as f:
+                    f.write(f'{file}\n')
+            except Exception as e:
+                print(file, e)
+                with open(f'materials/fucckkk.txt', 'a') as f:
+                    f.write(file + '\n')
+                continue
         
     return data
 
 if __name__ == "__main__":
     #print(simple_extract('34559.html'))
-    main()
+    #main()
     #print(simple_extract('34559.html'))
+    save_data = ['Ведомство', 'Показатель', 'id', 'Единицы измерения'] + [str(i) for i in range(2000, 2030)]
+    save([('\t').join(save_data)])

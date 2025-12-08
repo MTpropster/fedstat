@@ -1,0 +1,2899 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22562159</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:49:56</Prepared>
+	<Extracted>2025-12-08T18:49:56</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>35</DataSetAgency>
+	<DataSetID>P35_1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="MOR35">
+		<structure:Name xml:lang="ru">Виды грузов</structure:Name>
+		<structure:Code value="57">
+			<structure:Description xml:lang="ru">всего грузов</structure:Description>
+		</structure:Code>
+		<structure:Code value="63">
+			<structure:Description xml:lang="ru">сухогрузов</structure:Description>
+		</structure:Code>
+		<structure:Code value="64">
+			<structure:Description xml:lang="ru">наливных грузов</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="MOR32">
+		<structure:Name xml:lang="ru">Виды плавания</structure:Name>
+		<structure:Code value="80">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="10">
+			<structure:Description xml:lang="ru">экспорт</structure:Description>
+		</structure:Code>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">импорт</structure:Description>
+		</structure:Code>
+		<structure:Code value="60">
+			<structure:Description xml:lang="ru">транзит</structure:Description>
+		</structure:Code>
+		<structure:Code value="70">
+			<structure:Description xml:lang="ru">каботаж</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="MOR31">
+		<structure:Name xml:lang="ru">отправлено-прибыло</structure:Name>
+		<structure:Code value="1">
+			<structure:Description xml:lang="ru">отправлено</structure:Description>
+		</structure:Code>
+		<structure:Code value="2">
+			<structure:Description xml:lang="ru">прибыло</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="MOR34">
+		<structure:Name xml:lang="ru">Субъекты РФ</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="20">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11110000">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11111000">
+			<structure:Description xml:lang="ru">Ненецкий АО</structure:Description>
+		</structure:Code>
+		<structure:Code value="11270000">
+			<structure:Description xml:lang="ru">Калининградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11400000">
+			<structure:Description xml:lang="ru">город Санкт-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="11410000">
+			<structure:Description xml:lang="ru">Ленинградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11470000">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">Южный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11120000">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11180000">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11030000">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="11600000">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="90">
+			<structure:Description xml:lang="ru">Крымский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11060000">
+			<structure:Description xml:lang="ru">Республика Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="11090000">
+			<structure:Description xml:lang="ru">г.Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="80">
+			<structure:Description xml:lang="ru">Северо-Кавказский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11820000">
+			<structure:Description xml:lang="ru">республика Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="40">
+			<structure:Description xml:lang="ru">Приволжский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11360000">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="50">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11710000">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11711400">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий АО</structure:Description>
+		</structure:Code>
+		<structure:Code value="60">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11040000">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="70">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="11300000">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="11440000">
+			<structure:Description xml:lang="ru">Магаданская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11050000">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="11980000">
+			<structure:Description xml:lang="ru">республика Саха (Якутия) </structure:Description>
+		</structure:Code>
+		<structure:Code value="11640000">
+			<structure:Description xml:lang="ru">Сахалинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="11080000">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="11770000">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="79000000">
+			<structure:Description xml:lang="ru">Р-ны Мир.Океана</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="39233" name="Объем междупортовых перевозок грузов морским транспортом (отправлено, прибыло грузов)">
+		<Units>
+			<Unit value="тысяча тонн"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Квартальная - нарастающим итогом с начала года" releases="на 35-й рабочий день после отчетного периода" next-release="14.02.2026"/>
+		</Periodicities>
+		<DataRange start="2009" end="2025"/>
+		<LastUpdate value="2025-11-19T09:28:52"/>
+		<Dimensions>
+			<Dimension value="MOR35" agencyID="35">
+				<Name xml:lang="ru">Виды грузов</Name>
+			</Dimension>
+			<Dimension value="MOR32" agencyID="35">
+				<Name xml:lang="ru">Виды плавания</Name>
+			</Dimension>
+			<Dimension value="MOR34" agencyID="35">
+				<Name xml:lang="ru">Субъекты РФ</Name>
+			</Dimension>
+			<Dimension value="MOR31" agencyID="35">
+				<Name xml:lang="ru">отправлено-прибыло</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="В форме (№ М-3)&amp;nbsp;представлены сведения&amp;nbsp; по отправлению каботажных и экспортных грузов, по прибытию каботажных и импортных грузов, перевозимых на судах российских судоходных компаний и на иностранных судах.  Основными первичными документами, на основании которых заполняется форма, являются:  - в каботажном плавании в межпортовом сообщении &amp;ndash; погрузочный ордер и коносамент;  -&amp;nbsp; в прямом смешанном железнодорожно-водном сообщении &amp;ndash; накладная и дорожная ведомость;  - в заграничном плавании &amp;ndash; коносамент."/>
+		<Organization value="Федеральное агентство морского и речного транспорта"/>
+		<Allocations>
+			<Allocation id="35.01.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральное агентство морского и речного транспорта / Информация о межпортовых перевозках грузов морским транспортом по видам плавания</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Кунцевич Е.В.</Name>
+			<Contacts xml:lang="ru">(495)626-14-25, доб.16-53 e.kuntsevich@rosmorport.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="195866,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="90868,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="104998,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="397440,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="192678,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="204762,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="589536,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="290349,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="299187,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="782667"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="385233,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="397433,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="184244,911"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="85672,136"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="98572,775"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="374748,726"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="176557,926"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="198190,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="579036,992"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="281229,24"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="297807,752"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="167849,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="82922,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="84927,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="342545,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="176964"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="165581,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="508363,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="265932,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="242430,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="676556,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="352894,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="323661,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="158107,611"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="80196,936"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="77910,675"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="321522,826"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="165304,126"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="156218,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="493931,792"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="261000,94"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="10"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="232930,852"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="16825,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="895,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="15930,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="32995,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="2031,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="30963,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="48091,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="3064,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="45027,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="62422,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="4082,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="58339,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="17482,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="838,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="16643,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="35221,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="1666,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="33555"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="54371,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="2619,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="51751,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="11191,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="7051,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="4140,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="21899,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="13682,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="8217,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="33081,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="21352,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="11729,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="43688,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="28257"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="15431,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="8654,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="4636,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="4018,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="18004,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="9587,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="8417,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="30733,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="17608,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="1"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="13125"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="18222,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="12590"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="5632,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="38492,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="26833,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="11658,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="59761,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="42225,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="17535,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="80841,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="57360"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="23481,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="17658"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="12674"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="4984"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="36940,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="26940,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="10000,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="56225,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="41153,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="80"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="15071,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="9666,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="9488,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="178,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="20139,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="19784,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="355,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="31563,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="30957,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="606"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="43011,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="42266,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="745,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="10130,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="9873,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="257,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="20888,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="20447,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="441,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="30916,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="30291,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="20"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="624,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="606,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="87,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="519,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1320,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="302,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1017,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1955,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="471"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1484,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="2491,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="529,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1961,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="542,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="41,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="500,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="1137,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="138,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="999,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="1750,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="253,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="60"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="1496,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="7948,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="3014,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="4934,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="17031,6"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="6746,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="10285,5"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="26242"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="10797"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="15445"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="35337,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="14563,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="20774,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="6985,1"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="2758,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="4226,4"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="14913,9"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="6354,2"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="8559,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="57"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="23559"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="63"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="10608,3"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="MOR31" value="2"/>
+			<generic:Value concept="MOR34" value="643"/>
+			<generic:Value concept="MOR32" value="70"/>
+			<generic:Value concept="MOR35" value="64"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="январь-сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2025</generic:Time>
+			<generic:ObsValue value="12950,7"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

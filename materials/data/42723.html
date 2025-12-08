@@ -1,0 +1,2761 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22922372</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:43:56</Prepared>
+	<Extracted>2025-12-08T18:43:56</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>57</DataSetAgency>
+	<DataSetID>57_А_1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="mОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО (межведомственный)</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="30">
+			<structure:Description xml:lang="ru">Центральный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="140000000001">
+			<structure:Description xml:lang="ru">Белгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="144000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Белгородской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="144100000001">
+			<structure:Description xml:lang="ru">Алексеевка</structure:Description>
+		</structure:Code>
+		<structure:Code value="144010000001">
+			<structure:Description xml:lang="ru">Белгород</structure:Description>
+		</structure:Code>
+		<structure:Code value="144300000001">
+			<structure:Description xml:lang="ru">Губкин</structure:Description>
+		</structure:Code>
+		<structure:Code value="144400000001">
+			<structure:Description xml:lang="ru">Старый Оскол</structure:Description>
+		</structure:Code>
+		<structure:Code value="144500000001">
+			<structure:Description xml:lang="ru">Шебекино</structure:Description>
+		</structure:Code>
+		<structure:Code value="150000000001">
+			<structure:Description xml:lang="ru">Брянская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="154000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Брянской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="154010000001">
+			<structure:Description xml:lang="ru">Брянск</structure:Description>
+		</structure:Code>
+		<structure:Code value="170000000001">
+			<structure:Description xml:lang="ru">Владимирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="200000000001">
+			<structure:Description xml:lang="ru">Воронежская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="204000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Воронежской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="204010000001">
+			<structure:Description xml:lang="ru">Воронеж</structure:Description>
+		</structure:Code>
+		<structure:Code value="240000000001">
+			<structure:Description xml:lang="ru">Ивановская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="244000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Ивановской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="244010000001">
+			<structure:Description xml:lang="ru">Иваново</structure:Description>
+		</structure:Code>
+		<structure:Code value="290000000001">
+			<structure:Description xml:lang="ru">Калужская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="294000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Калужской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="294010000001">
+			<structure:Description xml:lang="ru">Калуга</structure:Description>
+		</structure:Code>
+		<structure:Code value="294150000001">
+			<structure:Description xml:lang="ru">Обнинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="340000000001">
+			<structure:Description xml:lang="ru">Костромская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="344000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Костромской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="344010000001">
+			<structure:Description xml:lang="ru">Кострома</structure:Description>
+		</structure:Code>
+		<structure:Code value="380000000001">
+			<structure:Description xml:lang="ru">Курская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="420000000001">
+			<structure:Description xml:lang="ru">Липецкая область</structure:Description>
+		</structure:Code>
+		<structure:Code value="424000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Липецкой области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="424150000001">
+			<structure:Description xml:lang="ru">Елец</structure:Description>
+		</structure:Code>
+		<structure:Code value="424010000001">
+			<structure:Description xml:lang="ru">Липецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="460000000001">
+			<structure:Description xml:lang="ru">Московская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="540000000001">
+			<structure:Description xml:lang="ru">Орловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="544000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Орловской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="544010000001">
+			<structure:Description xml:lang="ru">Орел</structure:Description>
+		</structure:Code>
+		<structure:Code value="610000000001">
+			<structure:Description xml:lang="ru">Рязанская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="614000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Рязанской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="614010000001">
+			<structure:Description xml:lang="ru">Рязань</structure:Description>
+		</structure:Code>
+		<structure:Code value="660000000001">
+			<structure:Description xml:lang="ru">Смоленская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="664000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Смоленской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="664100000001">
+			<structure:Description xml:lang="ru">Десногорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="664010000001">
+			<structure:Description xml:lang="ru">Смоленск</structure:Description>
+		</structure:Code>
+		<structure:Code value="680000000001">
+			<structure:Description xml:lang="ru">Тамбовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="684000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Тамбовской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="684100000001">
+			<structure:Description xml:lang="ru">Котовск</structure:Description>
+		</structure:Code>
+		<structure:Code value="684150000001">
+			<structure:Description xml:lang="ru">Мичуринск</structure:Description>
+		</structure:Code>
+		<structure:Code value="684200000001">
+			<structure:Description xml:lang="ru">Моршанск</structure:Description>
+		</structure:Code>
+		<structure:Code value="684010000001">
+			<structure:Description xml:lang="ru">Тамбов</structure:Description>
+		</structure:Code>
+		<structure:Code value="280000000001">
+			<structure:Description xml:lang="ru">Тверская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="284000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Тверской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="284050000001">
+			<structure:Description xml:lang="ru">Бежецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="284080000001">
+			<structure:Description xml:lang="ru">Бологое</structure:Description>
+		</structure:Code>
+		<structure:Code value="284140000001">
+			<structure:Description xml:lang="ru">Вышний Волочек</structure:Description>
+		</structure:Code>
+		<structure:Code value="284200000001">
+			<structure:Description xml:lang="ru">Кашин</structure:Description>
+		</structure:Code>
+		<structure:Code value="284260000001">
+			<structure:Description xml:lang="ru">Кимры</structure:Description>
+		</structure:Code>
+		<structure:Code value="284300000001">
+			<structure:Description xml:lang="ru">Конаково</structure:Description>
+		</structure:Code>
+		<structure:Code value="284400000001">
+			<structure:Description xml:lang="ru">Осташков</structure:Description>
+		</structure:Code>
+		<structure:Code value="284450000001">
+			<structure:Description xml:lang="ru">Ржев</structure:Description>
+		</structure:Code>
+		<structure:Code value="284010000001">
+			<structure:Description xml:lang="ru">Тверь</structure:Description>
+		</structure:Code>
+		<structure:Code value="284500000001">
+			<structure:Description xml:lang="ru">Торжок</structure:Description>
+		</structure:Code>
+		<structure:Code value="284550000001">
+			<structure:Description xml:lang="ru">Удомля</structure:Description>
+		</structure:Code>
+		<structure:Code value="282000000001">
+			<structure:Description xml:lang="ru">Районы Тверской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282020000001">
+			<structure:Description xml:lang="ru">Андреапольский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282025000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Андреапольского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282025010001">
+			<structure:Description xml:lang="ru">Андреаполь</structure:Description>
+		</structure:Code>
+		<structure:Code value="282060000001">
+			<structure:Description xml:lang="ru">Бельский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282065000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Бельского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282065010001">
+			<structure:Description xml:lang="ru">Белый</structure:Description>
+		</structure:Code>
+		<structure:Code value="282100000001">
+			<structure:Description xml:lang="ru">Весьегонский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282105000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Весьегонского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282105010001">
+			<structure:Description xml:lang="ru">Весьегонск</structure:Description>
+		</structure:Code>
+		<structure:Code value="282140000001">
+			<structure:Description xml:lang="ru">Жарковский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282145500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Жарковского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282145510001">
+			<structure:Description xml:lang="ru">Жарковский</structure:Description>
+		</structure:Code>
+		<structure:Code value="282160000001">
+			<structure:Description xml:lang="ru">Западнодвинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282165000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Западнодвинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282165010001">
+			<structure:Description xml:lang="ru">Западная Двина</structure:Description>
+		</structure:Code>
+		<structure:Code value="282180000001">
+			<structure:Description xml:lang="ru">Зубцовский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282185000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Зубцовского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282185010001">
+			<structure:Description xml:lang="ru">Зубцов</structure:Description>
+		</structure:Code>
+		<structure:Code value="282220000001">
+			<structure:Description xml:lang="ru">Калязинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282225000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Калязинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282225010001">
+			<structure:Description xml:lang="ru">Калязин</structure:Description>
+		</structure:Code>
+		<structure:Code value="282260000001">
+			<structure:Description xml:lang="ru">Кесовогорский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282265500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Кесовогорского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282265510001">
+			<structure:Description xml:lang="ru">Кесова Гора</structure:Description>
+		</structure:Code>
+		<structure:Code value="282320000001">
+			<structure:Description xml:lang="ru">Краснохолмский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282325000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Краснохолмского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282325010001">
+			<structure:Description xml:lang="ru">Красный Холм</structure:Description>
+		</structure:Code>
+		<structure:Code value="282340000001">
+			<structure:Description xml:lang="ru">Кувшиновский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282345000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Кувшиновского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282345010001">
+			<structure:Description xml:lang="ru">Кувшиново</structure:Description>
+		</structure:Code>
+		<structure:Code value="282380000001">
+			<structure:Description xml:lang="ru">Лихославльский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282385000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Лихославльского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282385010001">
+			<structure:Description xml:lang="ru">Лихославль</structure:Description>
+		</structure:Code>
+		<structure:Code value="282400000001">
+			<structure:Description xml:lang="ru">Максатихинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282405500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Максатихинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282405510001">
+			<structure:Description xml:lang="ru">Максатиха</structure:Description>
+		</structure:Code>
+		<structure:Code value="282420000001">
+			<structure:Description xml:lang="ru">Молоковский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282425500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Молоковского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282425510001">
+			<structure:Description xml:lang="ru">Молоково</structure:Description>
+		</structure:Code>
+		<structure:Code value="282440000001">
+			<structure:Description xml:lang="ru">Оленинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282445500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Оленинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282445510001">
+			<structure:Description xml:lang="ru">Оленино</structure:Description>
+		</structure:Code>
+		<structure:Code value="282460000001">
+			<structure:Description xml:lang="ru">Пеновский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282465500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Пеновского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282465510001">
+			<structure:Description xml:lang="ru">Пено</structure:Description>
+		</structure:Code>
+		<structure:Code value="282470000001">
+			<structure:Description xml:lang="ru">Рамешковский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282475500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Рамешковского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282475510001">
+			<structure:Description xml:lang="ru">Рамешки</structure:Description>
+		</structure:Code>
+		<structure:Code value="282490000001">
+			<structure:Description xml:lang="ru">Сандовский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282495500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Сандовского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282495510001">
+			<structure:Description xml:lang="ru">Сандово</structure:Description>
+		</structure:Code>
+		<structure:Code value="282500000001">
+			<structure:Description xml:lang="ru">Селижаровский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282505500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Селижаровского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282505510001">
+			<structure:Description xml:lang="ru">Селижарово</structure:Description>
+		</structure:Code>
+		<structure:Code value="282510000001">
+			<structure:Description xml:lang="ru">Сонковский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282515500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Сонковского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282515510001">
+			<structure:Description xml:lang="ru">Сонково</structure:Description>
+		</structure:Code>
+		<structure:Code value="282520000001">
+			<structure:Description xml:lang="ru">Спировский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282525500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Спировского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282525510001">
+			<structure:Description xml:lang="ru">Спирово</structure:Description>
+		</structure:Code>
+		<structure:Code value="282530000001">
+			<structure:Description xml:lang="ru">Старицкий район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282535000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Старицкого р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282535010001">
+			<structure:Description xml:lang="ru">Старица</structure:Description>
+		</structure:Code>
+		<structure:Code value="282550000001">
+			<structure:Description xml:lang="ru">Торопецкий район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282555000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Торопецкого р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282555010001">
+			<structure:Description xml:lang="ru">Торопец</structure:Description>
+		</structure:Code>
+		<structure:Code value="282570000001">
+			<structure:Description xml:lang="ru">Фировский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="282575500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Фировского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="282575510001">
+			<structure:Description xml:lang="ru">Фирово</structure:Description>
+		</structure:Code>
+		<structure:Code value="700000000001">
+			<structure:Description xml:lang="ru">Тульская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="704000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Тульской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="704160000001">
+			<structure:Description xml:lang="ru">Ефремов</structure:Description>
+		</structure:Code>
+		<structure:Code value="704240000001">
+			<structure:Description xml:lang="ru">Новомосковск</structure:Description>
+		</structure:Code>
+		<structure:Code value="704010000001">
+			<structure:Description xml:lang="ru">Тула</structure:Description>
+		</structure:Code>
+		<structure:Code value="704280000001">
+			<structure:Description xml:lang="ru">Узловая</structure:Description>
+		</structure:Code>
+		<structure:Code value="704320000001">
+			<structure:Description xml:lang="ru">Щекино</structure:Description>
+		</structure:Code>
+		<structure:Code value="702000000001">
+			<structure:Description xml:lang="ru">Районы Тульской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="702400000001">
+			<structure:Description xml:lang="ru">Суворовский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="702405000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Суворовского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="702405010001">
+			<structure:Description xml:lang="ru">Суворов</structure:Description>
+		</structure:Code>
+		<structure:Code value="780000000001">
+			<structure:Description xml:lang="ru">Ярославская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="784000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Ярославской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="784150000001">
+			<structure:Description xml:lang="ru">Рыбинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="784010000001">
+			<structure:Description xml:lang="ru">Ярославль</structure:Description>
+		</structure:Code>
+		<structure:Code value="450000000001">
+			<structure:Description xml:lang="ru">г. Москва </structure:Description>
+		</structure:Code>
+		<structure:Code value="31">
+			<structure:Description xml:lang="ru">Северо-Западный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="860000000001">
+			<structure:Description xml:lang="ru">Республика Карелия</structure:Description>
+		</structure:Code>
+		<structure:Code value="864000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Карелия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="864060000001">
+			<structure:Description xml:lang="ru">Костомукша</structure:Description>
+		</structure:Code>
+		<structure:Code value="864010000001">
+			<structure:Description xml:lang="ru">Петрозаводск</structure:Description>
+		</structure:Code>
+		<structure:Code value="870000000001">
+			<structure:Description xml:lang="ru">Республика Коми</structure:Description>
+		</structure:Code>
+		<structure:Code value="874000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Коми/</structure:Description>
+		</structure:Code>
+		<structure:Code value="874100000001">
+			<structure:Description xml:lang="ru">Воркута</structure:Description>
+		</structure:Code>
+		<structure:Code value="874120000001">
+			<structure:Description xml:lang="ru">Вуктыл</structure:Description>
+		</structure:Code>
+		<structure:Code value="874150000001">
+			<structure:Description xml:lang="ru">Инта</structure:Description>
+		</structure:Code>
+		<structure:Code value="874200000001">
+			<structure:Description xml:lang="ru">Печора</structure:Description>
+		</structure:Code>
+		<structure:Code value="874220000001">
+			<structure:Description xml:lang="ru">Сосногорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="874010000001">
+			<structure:Description xml:lang="ru">Сыктывкар</structure:Description>
+		</structure:Code>
+		<structure:Code value="874230000001">
+			<structure:Description xml:lang="ru">Усинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="874250000001">
+			<structure:Description xml:lang="ru">Ухта</structure:Description>
+		</structure:Code>
+		<structure:Code value="110000000001">
+			<structure:Description xml:lang="ru">Архангельская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="111000000001">
+			<structure:Description xml:lang="ru">Ненецкий автономный округ (Архангельская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="114000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Архангельской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="114010000001">
+			<structure:Description xml:lang="ru">Архангельск</structure:Description>
+		</structure:Code>
+		<structure:Code value="114080000001">
+			<structure:Description xml:lang="ru">Коряжма</structure:Description>
+		</structure:Code>
+		<structure:Code value="114150000001">
+			<structure:Description xml:lang="ru">Новодвинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="114300000001">
+			<structure:Description xml:lang="ru">Северодвинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="190000000001">
+			<structure:Description xml:lang="ru">Вологодская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="194000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Вологодской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="194010000001">
+			<structure:Description xml:lang="ru">Вологда</structure:Description>
+		</structure:Code>
+		<structure:Code value="194300000001">
+			<structure:Description xml:lang="ru">Череповец</structure:Description>
+		</structure:Code>
+		<structure:Code value="270000000001">
+			<structure:Description xml:lang="ru">Калининградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="274000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Калининградской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="274050000001">
+			<structure:Description xml:lang="ru">Балтийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="274010000001">
+			<structure:Description xml:lang="ru">Калининград</structure:Description>
+		</structure:Code>
+		<structure:Code value="274170000001">
+			<structure:Description xml:lang="ru">Пионерский</structure:Description>
+		</structure:Code>
+		<structure:Code value="274200000001">
+			<structure:Description xml:lang="ru">Светлогорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="274250000001">
+			<structure:Description xml:lang="ru">Светлый</structure:Description>
+		</structure:Code>
+		<structure:Code value="274300000001">
+			<structure:Description xml:lang="ru">Советск</structure:Description>
+		</structure:Code>
+		<structure:Code value="272000000001">
+			<structure:Description xml:lang="ru">Районы Калининградской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="272030000001">
+			<structure:Description xml:lang="ru">Багратионовский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="272035000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Багратионовского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="272035100001">
+			<structure:Description xml:lang="ru">Мамоново</structure:Description>
+		</structure:Code>
+		<structure:Code value="410000000001">
+			<structure:Description xml:lang="ru">Ленинградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="470000000001">
+			<structure:Description xml:lang="ru">Мурманская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="475000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Мурманской области, находящиеся в ведении федеральных органов государственной власти и управления/</structure:Description>
+		</structure:Code>
+		<structure:Code value="475330000001">
+			<structure:Description xml:lang="ru">Заозерск</structure:Description>
+		</structure:Code>
+		<structure:Code value="475310000001">
+			<structure:Description xml:lang="ru">Островной</structure:Description>
+		</structure:Code>
+		<structure:Code value="475300000001">
+			<structure:Description xml:lang="ru">Североморск</structure:Description>
+		</structure:Code>
+		<structure:Code value="474000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Мурманской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="474050000001">
+			<structure:Description xml:lang="ru">Апатиты</structure:Description>
+		</structure:Code>
+		<structure:Code value="474120000001">
+			<structure:Description xml:lang="ru">Кировск</structure:Description>
+		</structure:Code>
+		<structure:Code value="474150000001">
+			<structure:Description xml:lang="ru">Мончегорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="474010000001">
+			<structure:Description xml:lang="ru">Мурманск</structure:Description>
+		</structure:Code>
+		<structure:Code value="474170000001">
+			<structure:Description xml:lang="ru">Оленегорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="474190000001">
+			<structure:Description xml:lang="ru">Полярные Зори</structure:Description>
+		</structure:Code>
+		<structure:Code value="472000000001">
+			<structure:Description xml:lang="ru">Районы Мурманской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="472030000001">
+			<structure:Description xml:lang="ru">Ковдорский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="472035000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Ковдорского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="472035010001">
+			<structure:Description xml:lang="ru">Ковдор</structure:Description>
+		</structure:Code>
+		<structure:Code value="470000000002">
+			<structure:Description xml:lang="ru">Сельские населенные пункты областного подчинения Мурманской области, находящиеся в ведении федеральных органов государственной власти и управления/</structure:Description>
+		</structure:Code>
+		<structure:Code value="470000000012">
+			<structure:Description xml:lang="ru">нп Видяево</structure:Description>
+		</structure:Code>
+		<structure:Code value="490000000001">
+			<structure:Description xml:lang="ru">Новгородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="494000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Новгородской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="494010000001">
+			<structure:Description xml:lang="ru">Великий Новгород</structure:Description>
+		</structure:Code>
+		<structure:Code value="580000000001">
+			<structure:Description xml:lang="ru">Псковская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="584000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Псковской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="584100000001">
+			<structure:Description xml:lang="ru">Великие Луки</structure:Description>
+		</structure:Code>
+		<structure:Code value="584010000001">
+			<structure:Description xml:lang="ru">Псков</structure:Description>
+		</structure:Code>
+		<structure:Code value="400000000001">
+			<structure:Description xml:lang="ru">г. Санкт-Петербург</structure:Description>
+		</structure:Code>
+		<structure:Code value="32NA">
+			<structure:Description xml:lang="ru">Южный федеральный округ  (до 19.01.2010)</structure:Description>
+		</structure:Code>
+		<structure:Code value="790000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Республика Адыгея</structure:Description>
+		</structure:Code>
+		<structure:Code value="794000000001NA">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Адыгея/</structure:Description>
+		</structure:Code>
+		<structure:Code value="794030000001NA">
+			<structure:Description xml:lang="ru">Адыгейск</structure:Description>
+		</structure:Code>
+		<structure:Code value="794010000001NA">
+			<structure:Description xml:lang="ru">Майкоп</structure:Description>
+		</structure:Code>
+		<structure:Code value="850000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Республика Калмыкия</structure:Description>
+		</structure:Code>
+		<structure:Code value="854000000001NA">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Калмыкия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="854010000001NA">
+			<structure:Description xml:lang="ru">Элиста</structure:Description>
+		</structure:Code>
+		<structure:Code value="852000000001NA">
+			<structure:Description xml:lang="ru">Районы Республики Калмыкия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="852050000001NA">
+			<structure:Description xml:lang="ru">Городовиковский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="852055000001NA">
+			<structure:Description xml:lang="ru">Города районного подчинения Городовиковского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="852055010001NA">
+			<structure:Description xml:lang="ru">Городовиковск</structure:Description>
+		</structure:Code>
+		<structure:Code value="852150000001NA">
+			<structure:Description xml:lang="ru">Лаганский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="852155000001NA">
+			<structure:Description xml:lang="ru">Города районного подчинения Лаганского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="852155010001NA">
+			<structure:Description xml:lang="ru">Лагань</structure:Description>
+		</structure:Code>
+		<structure:Code value="030000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="034000000001NA">
+			<structure:Description xml:lang="ru">Города краевого подчинения Краснодарского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="034030000001NA">
+			<structure:Description xml:lang="ru">Анапа</structure:Description>
+		</structure:Code>
+		<structure:Code value="034050000001NA">
+			<structure:Description xml:lang="ru">Армавир</structure:Description>
+		</structure:Code>
+		<structure:Code value="034060000001NA">
+			<structure:Description xml:lang="ru">Белореченск</structure:Description>
+		</structure:Code>
+		<structure:Code value="034110000001NA">
+			<structure:Description xml:lang="ru">Ейск</structure:Description>
+		</structure:Code>
+		<structure:Code value="034010000001NA">
+			<structure:Description xml:lang="ru">Краснодар</structure:Description>
+		</structure:Code>
+		<structure:Code value="034200000001NA">
+			<structure:Description xml:lang="ru">Новороссийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="034260000001NA">
+			<structure:Description xml:lang="ru">Сочи</structure:Description>
+		</structure:Code>
+		<structure:Code value="034290000001NA">
+			<structure:Description xml:lang="ru">Тихорецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="034320000001NA">
+			<structure:Description xml:lang="ru">Туапсе</structure:Description>
+		</structure:Code>
+		<structure:Code value="120000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="180000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="184000000001NA">
+			<structure:Description xml:lang="ru">Города областного подчинения Волгоградской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="184010000001NA">
+			<structure:Description xml:lang="ru">Волгоград</structure:Description>
+		</structure:Code>
+		<structure:Code value="184100000001NA">
+			<structure:Description xml:lang="ru">Волжский</structure:Description>
+		</structure:Code>
+		<structure:Code value="600000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="604000000001NA">
+			<structure:Description xml:lang="ru">Города областного подчинения Ростовской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="604070000001NA">
+			<structure:Description xml:lang="ru">Батайск</structure:Description>
+		</structure:Code>
+		<structure:Code value="604120000001NA">
+			<structure:Description xml:lang="ru">Волгодонск</structure:Description>
+		</structure:Code>
+		<structure:Code value="604150000001NA">
+			<structure:Description xml:lang="ru">Гуково</structure:Description>
+		</structure:Code>
+		<structure:Code value="604170000001NA">
+			<structure:Description xml:lang="ru">Донецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="604190000001NA">
+			<structure:Description xml:lang="ru">Каменск-Шахтинский</structure:Description>
+		</structure:Code>
+		<structure:Code value="604270000001NA">
+			<structure:Description xml:lang="ru">Новочеркасск</structure:Description>
+		</structure:Code>
+		<structure:Code value="604300000001NA">
+			<structure:Description xml:lang="ru">Новошахтинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="604010000001NA">
+			<structure:Description xml:lang="ru">Ростов-на-Дону</structure:Description>
+		</structure:Code>
+		<structure:Code value="604370000001NA">
+			<structure:Description xml:lang="ru">Таганрог</structure:Description>
+		</structure:Code>
+		<structure:Code value="604400000001NA">
+			<structure:Description xml:lang="ru">Шахты</structure:Description>
+		</structure:Code>
+		<structure:Code value="602000000001NA">
+			<structure:Description xml:lang="ru">Районы Ростовской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="602550000001NA">
+			<structure:Description xml:lang="ru">Усть-Донецкий район</structure:Description>
+		</structure:Code>
+		<structure:Code value="602555500001NA">
+			<structure:Description xml:lang="ru">Поселки городского типа Усть-Донецкого р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="602555510001NA">
+			<structure:Description xml:lang="ru">Усть-Донецкий</structure:Description>
+		</structure:Code>
+		<structure:Code value="37">
+			<structure:Description xml:lang="ru">Южный федеральный округ (с 19.01.2010 до 27.07.2016)</structure:Description>
+		</structure:Code>
+		<structure:Code value="39">
+			<structure:Description xml:lang="ru">Крымский федеральный округ (с 21.03.2014 до 27.07.2016)</structure:Description>
+		</structure:Code>
+		<structure:Code value="37N">
+			<structure:Description xml:lang="ru">Южный федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="790000000001">
+			<structure:Description xml:lang="ru">Республика Адыгея </structure:Description>
+		</structure:Code>
+		<structure:Code value="794000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Адыгея/</structure:Description>
+		</structure:Code>
+		<structure:Code value="794030000001">
+			<structure:Description xml:lang="ru">Адыгейск</structure:Description>
+		</structure:Code>
+		<structure:Code value="794010000001">
+			<structure:Description xml:lang="ru">Майкоп</structure:Description>
+		</structure:Code>
+		<structure:Code value="850000000001">
+			<structure:Description xml:lang="ru">Республика Калмыкия</structure:Description>
+		</structure:Code>
+		<structure:Code value="854000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Калмыкия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="854010000001">
+			<structure:Description xml:lang="ru">Элиста</structure:Description>
+		</structure:Code>
+		<structure:Code value="852000000001">
+			<structure:Description xml:lang="ru">Районы Республики Калмыкия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="852050000001">
+			<structure:Description xml:lang="ru">Городовиковский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="852055000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Городовиковского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="852055010001">
+			<structure:Description xml:lang="ru">Городовиковск</structure:Description>
+		</structure:Code>
+		<structure:Code value="852150000001">
+			<structure:Description xml:lang="ru">Лаганский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="852155000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Лаганского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="852155010001">
+			<structure:Description xml:lang="ru">Лагань</structure:Description>
+		</structure:Code>
+		<structure:Code value="35000000000">
+			<structure:Description xml:lang="ru">Республика Крым</structure:Description>
+		</structure:Code>
+		<structure:Code value="030000000001">
+			<structure:Description xml:lang="ru">Краснодарский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="034000000001">
+			<structure:Description xml:lang="ru">Города краевого подчинения Краснодарского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="034030000001">
+			<structure:Description xml:lang="ru">Анапа</structure:Description>
+		</structure:Code>
+		<structure:Code value="034050000001">
+			<structure:Description xml:lang="ru">Армавир</structure:Description>
+		</structure:Code>
+		<structure:Code value="034060000001">
+			<structure:Description xml:lang="ru">Белореченск</structure:Description>
+		</structure:Code>
+		<structure:Code value="034110000001">
+			<structure:Description xml:lang="ru">Ейск</structure:Description>
+		</structure:Code>
+		<structure:Code value="034010000001">
+			<structure:Description xml:lang="ru">Краснодар</structure:Description>
+		</structure:Code>
+		<structure:Code value="034200000001">
+			<structure:Description xml:lang="ru">Новороссийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="034260000001">
+			<structure:Description xml:lang="ru">Сочи</structure:Description>
+		</structure:Code>
+		<structure:Code value="034290000001">
+			<structure:Description xml:lang="ru">Тихорецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="034320000001">
+			<structure:Description xml:lang="ru">Туапсе</structure:Description>
+		</structure:Code>
+		<structure:Code value="120000000001">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="180000000001">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="184000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Волгоградской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="184010000001">
+			<structure:Description xml:lang="ru">Волгоград</structure:Description>
+		</structure:Code>
+		<structure:Code value="184100000001">
+			<structure:Description xml:lang="ru">Волжский</structure:Description>
+		</structure:Code>
+		<structure:Code value="600000000001">
+			<structure:Description xml:lang="ru">Ростовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="604000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Ростовской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="604070000001">
+			<structure:Description xml:lang="ru">Батайск</structure:Description>
+		</structure:Code>
+		<structure:Code value="604120000001">
+			<structure:Description xml:lang="ru">Волгодонск</structure:Description>
+		</structure:Code>
+		<structure:Code value="604150000001">
+			<structure:Description xml:lang="ru">Гуково</structure:Description>
+		</structure:Code>
+		<structure:Code value="604170000001">
+			<structure:Description xml:lang="ru">Донецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="604190000001">
+			<structure:Description xml:lang="ru">Каменск-Шахтинский</structure:Description>
+		</structure:Code>
+		<structure:Code value="604270000001">
+			<structure:Description xml:lang="ru">Новочеркасск</structure:Description>
+		</structure:Code>
+		<structure:Code value="604300000001">
+			<structure:Description xml:lang="ru">Новошахтинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="604010000001">
+			<structure:Description xml:lang="ru">Ростов-на-Дону</structure:Description>
+		</structure:Code>
+		<structure:Code value="604370000001">
+			<structure:Description xml:lang="ru">Таганрог</structure:Description>
+		</structure:Code>
+		<structure:Code value="604400000001">
+			<structure:Description xml:lang="ru">Шахты</structure:Description>
+		</structure:Code>
+		<structure:Code value="602000000001">
+			<structure:Description xml:lang="ru">Районы Ростовской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="602550000001">
+			<structure:Description xml:lang="ru">Усть-Донецкий район</structure:Description>
+		</structure:Code>
+		<structure:Code value="602555500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Усть-Донецкого р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="602555510001">
+			<structure:Description xml:lang="ru">Усть-Донецкий</structure:Description>
+		</structure:Code>
+		<structure:Code value="67000000000">
+			<structure:Description xml:lang="ru">г. Севастополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="39NA">
+			<structure:Description xml:lang="ru">(на удаление) Северо-Кавказский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="820000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Республика Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="824000000001NA">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Дагестан/</structure:Description>
+		</structure:Code>
+		<structure:Code value="824050000001NA">
+			<structure:Description xml:lang="ru">Буйнакск</structure:Description>
+		</structure:Code>
+		<structure:Code value="824080000001NA">
+			<structure:Description xml:lang="ru">Дагестанские Огни</structure:Description>
+		</structure:Code>
+		<structure:Code value="824100000001NA">
+			<structure:Description xml:lang="ru">Дербент</structure:Description>
+		</structure:Code>
+		<structure:Code value="824150000001NA">
+			<structure:Description xml:lang="ru">Избербаш</structure:Description>
+		</structure:Code>
+		<structure:Code value="824200000001NA">
+			<structure:Description xml:lang="ru">Каспийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="824250000001NA">
+			<structure:Description xml:lang="ru">Кизилюрт</structure:Description>
+		</structure:Code>
+		<structure:Code value="824300000001NA">
+			<structure:Description xml:lang="ru">Кизляр</structure:Description>
+		</structure:Code>
+		<structure:Code value="824010000001NA">
+			<structure:Description xml:lang="ru">Махачкала</structure:Description>
+		</structure:Code>
+		<structure:Code value="824350000001NA">
+			<structure:Description xml:lang="ru">Хасавюрт</structure:Description>
+		</structure:Code>
+		<structure:Code value="824380000001NA">
+			<structure:Description xml:lang="ru">Южно-Сухокумск</structure:Description>
+		</structure:Code>
+		<structure:Code value="260000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Республика Ингушетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="264000000001NA">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Ингушетии/</structure:Description>
+		</structure:Code>
+		<structure:Code value="264010000001NA">
+			<structure:Description xml:lang="ru">Магас</structure:Description>
+		</structure:Code>
+		<structure:Code value="264060000001NA">
+			<structure:Description xml:lang="ru">Назрань</structure:Description>
+		</structure:Code>
+		<structure:Code value="830000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Кабардино-Балкарская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="834000000001NA">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Кабардино-Балкарской Республики/</structure:Description>
+		</structure:Code>
+		<structure:Code value="834010000001NA">
+			<structure:Description xml:lang="ru">Нальчик</structure:Description>
+		</structure:Code>
+		<structure:Code value="910000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Карачаево-Черкесская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="914000000001NA">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Карачаево-Черкесской Республики/</structure:Description>
+		</structure:Code>
+		<structure:Code value="914050000001NA">
+			<structure:Description xml:lang="ru">Карачаевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="914010000001NA">
+			<structure:Description xml:lang="ru">Черкесск</structure:Description>
+		</structure:Code>
+		<structure:Code value="900000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Республика Северная Осетия-Алания</structure:Description>
+		</structure:Code>
+		<structure:Code value="904000000001NA">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Северная Осетия-Алания/</structure:Description>
+		</structure:Code>
+		<structure:Code value="904010000001NA">
+			<structure:Description xml:lang="ru">Владикавказ</structure:Description>
+		</structure:Code>
+		<structure:Code value="902000000001NA">
+			<structure:Description xml:lang="ru">Районы Республики Северная Осетия-Алания/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902050000001NA">
+			<structure:Description xml:lang="ru">Алагирский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902055000001NA">
+			<structure:Description xml:lang="ru">Города районного подчинения Алагирского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902055010001NA">
+			<structure:Description xml:lang="ru">Алагир</structure:Description>
+		</structure:Code>
+		<structure:Code value="902100000001NA">
+			<structure:Description xml:lang="ru">Ардонский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902105000001NA">
+			<structure:Description xml:lang="ru">Города районного подчинения Ардонского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902105010001NA">
+			<structure:Description xml:lang="ru">Ардон</structure:Description>
+		</structure:Code>
+		<structure:Code value="902150000001NA">
+			<structure:Description xml:lang="ru">Дигорский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902155000001NA">
+			<structure:Description xml:lang="ru">Города районного подчинения Дигорского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902155010001NA">
+			<structure:Description xml:lang="ru">Дигора</structure:Description>
+		</structure:Code>
+		<structure:Code value="902300000001NA">
+			<structure:Description xml:lang="ru">Моздокский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902305000001NA">
+			<structure:Description xml:lang="ru">Города районного подчинения Моздокского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902305010001NA">
+			<structure:Description xml:lang="ru">Моздок</structure:Description>
+		</structure:Code>
+		<structure:Code value="902350000001NA">
+			<structure:Description xml:lang="ru">Правобережный район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902355000001NA">
+			<structure:Description xml:lang="ru">Города районного подчинения Правобережного р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902355010001NA">
+			<structure:Description xml:lang="ru">Беслан</structure:Description>
+		</structure:Code>
+		<structure:Code value="960000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Чеченская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="070000000001NA">
+			<structure:Description xml:lang="ru">(на удаление) Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="074000000001NA">
+			<structure:Description xml:lang="ru">Города краевого подчинения Ставропольского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="074020000001NA">
+			<structure:Description xml:lang="ru">Буденновск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074070000001NA">
+			<structure:Description xml:lang="ru">Георгиевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074100000001NA">
+			<structure:Description xml:lang="ru">Ессентуки</structure:Description>
+		</structure:Code>
+		<structure:Code value="074150000001NA">
+			<structure:Description xml:lang="ru">Кисловодск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074210000001NA">
+			<structure:Description xml:lang="ru">Минеральные Воды</structure:Description>
+		</structure:Code>
+		<structure:Code value="074240000001NA">
+			<structure:Description xml:lang="ru">Невинномысск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074270000001NA">
+			<structure:Description xml:lang="ru">Пятигорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074010000001NA">
+			<structure:Description xml:lang="ru">Ставрополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="38">
+			<structure:Description xml:lang="ru">Северо-Кавказский федеральный округ </structure:Description>
+		</structure:Code>
+		<structure:Code value="820000000001">
+			<structure:Description xml:lang="ru">Республика Дагестан</structure:Description>
+		</structure:Code>
+		<structure:Code value="824000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Дагестан/</structure:Description>
+		</structure:Code>
+		<structure:Code value="824050000001">
+			<structure:Description xml:lang="ru">Буйнакск</structure:Description>
+		</structure:Code>
+		<structure:Code value="824080000001">
+			<structure:Description xml:lang="ru">Дагестанские Огни</structure:Description>
+		</structure:Code>
+		<structure:Code value="824100000001">
+			<structure:Description xml:lang="ru">Дербент</structure:Description>
+		</structure:Code>
+		<structure:Code value="824150000001">
+			<structure:Description xml:lang="ru">Избербаш</structure:Description>
+		</structure:Code>
+		<structure:Code value="824200000001">
+			<structure:Description xml:lang="ru">Каспийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="824250000001">
+			<structure:Description xml:lang="ru">Кизилюрт</structure:Description>
+		</structure:Code>
+		<structure:Code value="824300000001">
+			<structure:Description xml:lang="ru">Кизляр</structure:Description>
+		</structure:Code>
+		<structure:Code value="824010000001">
+			<structure:Description xml:lang="ru">Махачкала</structure:Description>
+		</structure:Code>
+		<structure:Code value="824350000001">
+			<structure:Description xml:lang="ru">Хасавюрт</structure:Description>
+		</structure:Code>
+		<structure:Code value="824380000001">
+			<structure:Description xml:lang="ru">Южно-Сухокумск</structure:Description>
+		</structure:Code>
+		<structure:Code value="260000000001">
+			<structure:Description xml:lang="ru">Республика Ингушетия</structure:Description>
+		</structure:Code>
+		<structure:Code value="264000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Ингушетии/</structure:Description>
+		</structure:Code>
+		<structure:Code value="264010000001">
+			<structure:Description xml:lang="ru">Магас</structure:Description>
+		</structure:Code>
+		<structure:Code value="264060000001">
+			<structure:Description xml:lang="ru">Назрань</structure:Description>
+		</structure:Code>
+		<structure:Code value="830000000001">
+			<structure:Description xml:lang="ru">Кабардино-Балкарская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="834000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Кабардино-Балкарской Республики/</structure:Description>
+		</structure:Code>
+		<structure:Code value="834010000001">
+			<structure:Description xml:lang="ru">Нальчик</structure:Description>
+		</structure:Code>
+		<structure:Code value="910000000001">
+			<structure:Description xml:lang="ru">Карачаево-Черкесская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="914000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Карачаево-Черкесской Республики/</structure:Description>
+		</structure:Code>
+		<structure:Code value="914050000001">
+			<structure:Description xml:lang="ru">Карачаевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="914010000001">
+			<structure:Description xml:lang="ru">Черкесск</structure:Description>
+		</structure:Code>
+		<structure:Code value="900000000001">
+			<structure:Description xml:lang="ru">Республика Северная Осетия - Алания</structure:Description>
+		</structure:Code>
+		<structure:Code value="904000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Северная Осетия-Алания/</structure:Description>
+		</structure:Code>
+		<structure:Code value="904010000001">
+			<structure:Description xml:lang="ru">Владикавказ</structure:Description>
+		</structure:Code>
+		<structure:Code value="902000000001">
+			<structure:Description xml:lang="ru">Районы Республики Северная Осетия-Алания/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902050000001">
+			<structure:Description xml:lang="ru">Алагирский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902055000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Алагирского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902055010001">
+			<structure:Description xml:lang="ru">Алагир</structure:Description>
+		</structure:Code>
+		<structure:Code value="902100000001">
+			<structure:Description xml:lang="ru">Ардонский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902105000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Ардонского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902105010001">
+			<structure:Description xml:lang="ru">Ардон</structure:Description>
+		</structure:Code>
+		<structure:Code value="902150000001">
+			<structure:Description xml:lang="ru">Дигорский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902155000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Дигорского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902155010001">
+			<structure:Description xml:lang="ru">Дигора</structure:Description>
+		</structure:Code>
+		<structure:Code value="902300000001">
+			<structure:Description xml:lang="ru">Моздокский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902305000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Моздокского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902305010001">
+			<structure:Description xml:lang="ru">Моздок</structure:Description>
+		</structure:Code>
+		<structure:Code value="902350000001">
+			<structure:Description xml:lang="ru">Правобережный район</structure:Description>
+		</structure:Code>
+		<structure:Code value="902355000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Правобережного р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="902355010001">
+			<structure:Description xml:lang="ru">Беслан</structure:Description>
+		</structure:Code>
+		<structure:Code value="960000000001">
+			<structure:Description xml:lang="ru">Чеченская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="070000000001">
+			<structure:Description xml:lang="ru">Ставропольский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="074000000001">
+			<structure:Description xml:lang="ru">Города краевого подчинения Ставропольского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="074020000001">
+			<structure:Description xml:lang="ru">Буденновск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074070000001">
+			<structure:Description xml:lang="ru">Георгиевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074100000001">
+			<structure:Description xml:lang="ru">Ессентуки</structure:Description>
+		</structure:Code>
+		<structure:Code value="074150000001">
+			<structure:Description xml:lang="ru">Кисловодск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074210000001">
+			<structure:Description xml:lang="ru">Минеральные Воды</structure:Description>
+		</structure:Code>
+		<structure:Code value="074240000001">
+			<structure:Description xml:lang="ru">Невинномысск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074270000001">
+			<structure:Description xml:lang="ru">Пятигорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="074010000001">
+			<structure:Description xml:lang="ru">Ставрополь</structure:Description>
+		</structure:Code>
+		<structure:Code value="33">
+			<structure:Description xml:lang="ru">Приволжский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="800000000001">
+			<structure:Description xml:lang="ru">Республика Башкортостан</structure:Description>
+		</structure:Code>
+		<structure:Code value="804000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Башкортостан/</structure:Description>
+		</structure:Code>
+		<structure:Code value="804030000001">
+			<structure:Description xml:lang="ru">Агидель</structure:Description>
+		</structure:Code>
+		<structure:Code value="804040000001">
+			<structure:Description xml:lang="ru">Баймак</structure:Description>
+		</structure:Code>
+		<structure:Code value="804050000001">
+			<structure:Description xml:lang="ru">Белебей</structure:Description>
+		</structure:Code>
+		<structure:Code value="804100000001">
+			<structure:Description xml:lang="ru">Белорецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="804150000001">
+			<structure:Description xml:lang="ru">Бирск</structure:Description>
+		</structure:Code>
+		<structure:Code value="804170000001">
+			<structure:Description xml:lang="ru">Благовещенск</structure:Description>
+		</structure:Code>
+		<structure:Code value="804190000001">
+			<structure:Description xml:lang="ru">Давлеканово</structure:Description>
+		</structure:Code>
+		<structure:Code value="804180000001">
+			<structure:Description xml:lang="ru">Дюртюли</structure:Description>
+		</structure:Code>
+		<structure:Code value="804200000001">
+			<structure:Description xml:lang="ru">Ишимбай</structure:Description>
+		</structure:Code>
+		<structure:Code value="804230000001">
+			<structure:Description xml:lang="ru">Кумертау</structure:Description>
+		</structure:Code>
+		<structure:Code value="804250000001">
+			<structure:Description xml:lang="ru">Мелеуз</structure:Description>
+		</structure:Code>
+		<structure:Code value="804270000001">
+			<structure:Description xml:lang="ru">Нефтекамск</structure:Description>
+		</structure:Code>
+		<structure:Code value="804350000001">
+			<structure:Description xml:lang="ru">Октябрьский</structure:Description>
+		</structure:Code>
+		<structure:Code value="804390000001">
+			<structure:Description xml:lang="ru">Салават</structure:Description>
+		</structure:Code>
+		<structure:Code value="804430000001">
+			<structure:Description xml:lang="ru">Сибай</structure:Description>
+		</structure:Code>
+		<structure:Code value="804450000001">
+			<structure:Description xml:lang="ru">Стерлитамак</structure:Description>
+		</structure:Code>
+		<structure:Code value="804500000001">
+			<structure:Description xml:lang="ru">Туймазы</structure:Description>
+		</structure:Code>
+		<structure:Code value="804010000001">
+			<structure:Description xml:lang="ru">Уфа</structure:Description>
+		</structure:Code>
+		<structure:Code value="804600000001">
+			<structure:Description xml:lang="ru">Янаул</structure:Description>
+		</structure:Code>
+		<structure:Code value="880000000001">
+			<structure:Description xml:lang="ru">Республика Марий Эл</structure:Description>
+		</structure:Code>
+		<structure:Code value="884000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Марий Эл/</structure:Description>
+		</structure:Code>
+		<structure:Code value="884050000001">
+			<structure:Description xml:lang="ru">Волжск</structure:Description>
+		</structure:Code>
+		<structure:Code value="884010000001">
+			<structure:Description xml:lang="ru">Йошкар-Ола</structure:Description>
+		</structure:Code>
+		<structure:Code value="884150000001">
+			<structure:Description xml:lang="ru">Козьмодемьянск</structure:Description>
+		</structure:Code>
+		<structure:Code value="890000000001">
+			<structure:Description xml:lang="ru">Республика Мордовия</structure:Description>
+		</structure:Code>
+		<structure:Code value="894000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Мордовия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="894010000001">
+			<structure:Description xml:lang="ru">Саранск</structure:Description>
+		</structure:Code>
+		<structure:Code value="920000000001">
+			<structure:Description xml:lang="ru">Республика Татарстан (Татарстан)</structure:Description>
+		</structure:Code>
+		<structure:Code value="924000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Татарстан/</structure:Description>
+		</structure:Code>
+		<structure:Code value="924010000001">
+			<structure:Description xml:lang="ru">Казань</structure:Description>
+		</structure:Code>
+		<structure:Code value="924300000001">
+			<structure:Description xml:lang="ru">Набережные Челны</structure:Description>
+		</structure:Code>
+		<structure:Code value="940000000001">
+			<structure:Description xml:lang="ru">Удмуртская Республика</structure:Description>
+		</structure:Code>
+		<structure:Code value="944000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Удмуртской Республики/</structure:Description>
+		</structure:Code>
+		<structure:Code value="944100000001">
+			<structure:Description xml:lang="ru">Воткинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="944200000001">
+			<structure:Description xml:lang="ru">Глазов</structure:Description>
+		</structure:Code>
+		<structure:Code value="944010000001">
+			<structure:Description xml:lang="ru">Ижевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="944300000001">
+			<structure:Description xml:lang="ru">Можга</structure:Description>
+		</structure:Code>
+		<structure:Code value="944400000001">
+			<structure:Description xml:lang="ru">Сарапул</structure:Description>
+		</structure:Code>
+		<structure:Code value="942000000001">
+			<structure:Description xml:lang="ru">Районы Удмуртской республики/</structure:Description>
+		</structure:Code>
+		<structure:Code value="942200000001">
+			<structure:Description xml:lang="ru">Камбарский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="942205000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Камбарского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="942205010001">
+			<structure:Description xml:lang="ru">Камбарка</structure:Description>
+		</structure:Code>
+		<structure:Code value="970000000001">
+			<structure:Description xml:lang="ru">Чувашская Республика - Чувашия</structure:Description>
+		</structure:Code>
+		<structure:Code value="974000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Чувашской Республики/</structure:Description>
+		</structure:Code>
+		<structure:Code value="974040000001">
+			<structure:Description xml:lang="ru">Алатырь</structure:Description>
+		</structure:Code>
+		<structure:Code value="974070000001">
+			<structure:Description xml:lang="ru">Канаш</structure:Description>
+		</structure:Code>
+		<structure:Code value="974100000001">
+			<structure:Description xml:lang="ru">Новочебоксарск</structure:Description>
+		</structure:Code>
+		<structure:Code value="974010000001">
+			<structure:Description xml:lang="ru">Чебоксары</structure:Description>
+		</structure:Code>
+		<structure:Code value="974130000001">
+			<structure:Description xml:lang="ru">Шумерля</structure:Description>
+		</structure:Code>
+		<structure:Code value="570000000001">
+			<structure:Description xml:lang="ru">Пермский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="574000000001">
+			<structure:Description xml:lang="ru">Города краевого подчинения Пермского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="574050000001">
+			<structure:Description xml:lang="ru">Александровск</structure:Description>
+		</structure:Code>
+		<structure:Code value="574080000001">
+			<structure:Description xml:lang="ru">Березники</structure:Description>
+		</structure:Code>
+		<structure:Code value="574120000001">
+			<structure:Description xml:lang="ru">Гремячинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="574150000001">
+			<structure:Description xml:lang="ru">Губаха</structure:Description>
+		</structure:Code>
+		<structure:Code value="574180000001">
+			<structure:Description xml:lang="ru">Кизел</structure:Description>
+		</structure:Code>
+		<structure:Code value="574200000001">
+			<structure:Description xml:lang="ru">Краснокамск</structure:Description>
+		</structure:Code>
+		<structure:Code value="574270000001">
+			<structure:Description xml:lang="ru">Лысьва</structure:Description>
+		</structure:Code>
+		<structure:Code value="574010000001">
+			<structure:Description xml:lang="ru">Пермь</structure:Description>
+		</structure:Code>
+		<structure:Code value="574350000001">
+			<structure:Description xml:lang="ru">Чайковский</structure:Description>
+		</structure:Code>
+		<structure:Code value="574400000001">
+			<structure:Description xml:lang="ru">Чусовой</structure:Description>
+		</structure:Code>
+		<structure:Code value="572000000001">
+			<structure:Description xml:lang="ru">Районы Пермского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="572260000001">
+			<structure:Description xml:lang="ru">Красновишерский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="572265000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Красновишерского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="572265010001">
+			<structure:Description xml:lang="ru">Красновишерск</structure:Description>
+		</structure:Code>
+		<structure:Code value="330000000001">
+			<structure:Description xml:lang="ru">Кировская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="334000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Кировской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="334040000001">
+			<structure:Description xml:lang="ru">Вятские Поляны</structure:Description>
+		</structure:Code>
+		<structure:Code value="334010000001">
+			<structure:Description xml:lang="ru">Киров</structure:Description>
+		</structure:Code>
+		<structure:Code value="334070000001">
+			<structure:Description xml:lang="ru">Кирово-Чепецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="334100000001">
+			<structure:Description xml:lang="ru">Котельнич</structure:Description>
+		</structure:Code>
+		<structure:Code value="334130000001">
+			<structure:Description xml:lang="ru">Слободской</structure:Description>
+		</structure:Code>
+		<structure:Code value="220000000001">
+			<structure:Description xml:lang="ru">Нижегородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="225000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Нижегородской области, находящиеся в ведении федеральных органов государственной власти и управления/</structure:Description>
+		</structure:Code>
+		<structure:Code value="225030000001">
+			<structure:Description xml:lang="ru">Саров</structure:Description>
+		</structure:Code>
+		<structure:Code value="224000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Нижегородской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="224030000001">
+			<structure:Description xml:lang="ru">Арзамас</structure:Description>
+		</structure:Code>
+		<structure:Code value="224060000001">
+			<structure:Description xml:lang="ru">Балахна</structure:Description>
+		</structure:Code>
+		<structure:Code value="224120000001">
+			<structure:Description xml:lang="ru">Бор</structure:Description>
+		</structure:Code>
+		<structure:Code value="224150000001">
+			<structure:Description xml:lang="ru">Выкса</structure:Description>
+		</structure:Code>
+		<structure:Code value="224180000001">
+			<structure:Description xml:lang="ru">Городец</structure:Description>
+		</structure:Code>
+		<structure:Code value="224210000001">
+			<structure:Description xml:lang="ru">Дзержинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="224240000001">
+			<structure:Description xml:lang="ru">Кстово</structure:Description>
+		</structure:Code>
+		<structure:Code value="224010000001">
+			<structure:Description xml:lang="ru">Нижний Новгород</structure:Description>
+		</structure:Code>
+		<structure:Code value="224300000001">
+			<structure:Description xml:lang="ru">Павлово</structure:Description>
+		</structure:Code>
+		<structure:Code value="530000000001">
+			<structure:Description xml:lang="ru">Оренбургская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="534000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Оренбургской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="534010000001">
+			<structure:Description xml:lang="ru">Оренбург</structure:Description>
+		</structure:Code>
+		<structure:Code value="534230000001">
+			<structure:Description xml:lang="ru">Орск</structure:Description>
+		</structure:Code>
+		<structure:Code value="560000000001">
+			<structure:Description xml:lang="ru">Пензенская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="565000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Пензенской области, находящиеся в ведении федеральных органов государственной власти и управления/</structure:Description>
+		</structure:Code>
+		<structure:Code value="565340000001">
+			<structure:Description xml:lang="ru">Заречный</structure:Description>
+		</structure:Code>
+		<structure:Code value="564000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Пензенской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="564040000001">
+			<structure:Description xml:lang="ru">Каменка</structure:Description>
+		</structure:Code>
+		<structure:Code value="564050000001">
+			<structure:Description xml:lang="ru">Кузнецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="564010000001">
+			<structure:Description xml:lang="ru">Пенза</structure:Description>
+		</structure:Code>
+		<structure:Code value="562000000001">
+			<structure:Description xml:lang="ru">Районы Пензенской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="562120000001">
+			<structure:Description xml:lang="ru">Белинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="562125000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Белинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="562125010001">
+			<structure:Description xml:lang="ru">Белинский</structure:Description>
+		</structure:Code>
+		<structure:Code value="562180000001">
+			<structure:Description xml:lang="ru">Городищенский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="562185000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Городищенского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="562185010001">
+			<structure:Description xml:lang="ru">Городище</structure:Description>
+		</structure:Code>
+		<structure:Code value="562530000001">
+			<structure:Description xml:lang="ru">Никольский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="562535000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Никольского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="562535010001">
+			<structure:Description xml:lang="ru">Никольск</structure:Description>
+		</structure:Code>
+		<structure:Code value="562060000001">
+			<structure:Description xml:lang="ru">Спасский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="562065000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Спасского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="562065010001">
+			<structure:Description xml:lang="ru">Спасск</structure:Description>
+		</structure:Code>
+		<structure:Code value="360000000001">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="364000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Самарской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="364040000001">
+			<structure:Description xml:lang="ru">Жигулевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="364130000001">
+			<structure:Description xml:lang="ru">Новокуйбышевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="364180000001">
+			<structure:Description xml:lang="ru">Октябрьск</structure:Description>
+		</structure:Code>
+		<structure:Code value="364240000001">
+			<structure:Description xml:lang="ru">Отрадный</structure:Description>
+		</structure:Code>
+		<structure:Code value="364010000001">
+			<structure:Description xml:lang="ru">Самара</structure:Description>
+		</structure:Code>
+		<structure:Code value="364350000001">
+			<structure:Description xml:lang="ru">Сызрань</structure:Description>
+		</structure:Code>
+		<structure:Code value="364400000001">
+			<structure:Description xml:lang="ru">Тольятти</structure:Description>
+		</structure:Code>
+		<structure:Code value="364500000001">
+			<structure:Description xml:lang="ru">Чапаевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="630000000001">
+			<structure:Description xml:lang="ru">Саратовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="634000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Саратовской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="634070000001">
+			<structure:Description xml:lang="ru">Балаково</structure:Description>
+		</structure:Code>
+		<structure:Code value="634100000001">
+			<structure:Description xml:lang="ru">Балашов</structure:Description>
+		</structure:Code>
+		<structure:Code value="634130000001">
+			<structure:Description xml:lang="ru">Вольск</structure:Description>
+		</structure:Code>
+		<structure:Code value="634010000001">
+			<structure:Description xml:lang="ru">Саратов</structure:Description>
+		</structure:Code>
+		<structure:Code value="634500000001">
+			<structure:Description xml:lang="ru">Энгельс</structure:Description>
+		</structure:Code>
+		<structure:Code value="730000000001">
+			<structure:Description xml:lang="ru">Ульяновская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="734000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Ульяновской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="734050000001">
+			<structure:Description xml:lang="ru">Димитровград</structure:Description>
+		</structure:Code>
+		<structure:Code value="734010000001">
+			<structure:Description xml:lang="ru">Ульяновск</structure:Description>
+		</structure:Code>
+		<structure:Code value="34">
+			<structure:Description xml:lang="ru">Уральский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="370000000001">
+			<structure:Description xml:lang="ru">Курганская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="374000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Курганской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="374010000001">
+			<structure:Description xml:lang="ru">Курган</structure:Description>
+		</structure:Code>
+		<structure:Code value="374050000001">
+			<structure:Description xml:lang="ru">Шадринск</structure:Description>
+		</structure:Code>
+		<structure:Code value="650000000001">
+			<structure:Description xml:lang="ru">Свердловская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="654000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Свердловской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="654030000001">
+			<structure:Description xml:lang="ru">Алапаевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="654090000001">
+			<structure:Description xml:lang="ru">Асбест</structure:Description>
+		</structure:Code>
+		<structure:Code value="654200000001">
+			<structure:Description xml:lang="ru">Верхняя Пышма</structure:Description>
+		</structure:Code>
+		<structure:Code value="654240000001">
+			<structure:Description xml:lang="ru">Верхняя Салда</structure:Description>
+		</structure:Code>
+		<structure:Code value="654010000001">
+			<structure:Description xml:lang="ru">Екатеринбург</structure:Description>
+		</structure:Code>
+		<structure:Code value="654320000001">
+			<structure:Description xml:lang="ru">Ирбит</structure:Description>
+		</structure:Code>
+		<structure:Code value="654360000001">
+			<structure:Description xml:lang="ru">Каменск-Уральский</structure:Description>
+		</structure:Code>
+		<structure:Code value="654480000001">
+			<structure:Description xml:lang="ru">Качканар</structure:Description>
+		</structure:Code>
+		<structure:Code value="654530000001">
+			<structure:Description xml:lang="ru">Кировград</structure:Description>
+		</structure:Code>
+		<structure:Code value="654560000001">
+			<structure:Description xml:lang="ru">Краснотурьинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="654600000001">
+			<structure:Description xml:lang="ru">Красноуральск</structure:Description>
+		</structure:Code>
+		<structure:Code value="654760000001">
+			<structure:Description xml:lang="ru">Нижний Тагил</structure:Description>
+		</structure:Code>
+		<structure:Code value="654780000001">
+			<structure:Description xml:lang="ru">Нижняя Тура</structure:Description>
+		</structure:Code>
+		<structure:Code value="654800000001">
+			<structure:Description xml:lang="ru">Первоуральск</structure:Description>
+		</structure:Code>
+		<structure:Code value="654820000001">
+			<structure:Description xml:lang="ru">Полевской</structure:Description>
+		</structure:Code>
+		<structure:Code value="654840000001">
+			<structure:Description xml:lang="ru">Ревда</structure:Description>
+		</structure:Code>
+		<structure:Code value="654860000001">
+			<structure:Description xml:lang="ru">Реж</structure:Description>
+		</structure:Code>
+		<structure:Code value="654920000001">
+			<structure:Description xml:lang="ru">Серов</structure:Description>
+		</structure:Code>
+		<structure:Code value="654960000001">
+			<structure:Description xml:lang="ru">Тавда</structure:Description>
+		</structure:Code>
+		<structure:Code value="710000000001">
+			<structure:Description xml:lang="ru">Тюменская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="711000000001">
+			<structure:Description xml:lang="ru">Ханты-Мансийский автономный округ - Югра (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="711300000001">
+			<structure:Description xml:lang="ru">Города окружного подчинения Ханты-Мансийского автономного округа - Югры (см. также 71 180)/</structure:Description>
+		</structure:Code>
+		<structure:Code value="711320000001">
+			<structure:Description xml:lang="ru">Лангепас</structure:Description>
+		</structure:Code>
+		<structure:Code value="711330000001">
+			<structure:Description xml:lang="ru">Мегион</structure:Description>
+		</structure:Code>
+		<structure:Code value="711340000001">
+			<structure:Description xml:lang="ru">Нефтеюганск</structure:Description>
+		</structure:Code>
+		<structure:Code value="711350000001">
+			<structure:Description xml:lang="ru">Нижневартовск</structure:Description>
+		</structure:Code>
+		<structure:Code value="711390000001">
+			<structure:Description xml:lang="ru">Нягань</structure:Description>
+		</structure:Code>
+		<structure:Code value="711370000001">
+			<structure:Description xml:lang="ru">Радужный</structure:Description>
+		</structure:Code>
+		<structure:Code value="711360000001">
+			<structure:Description xml:lang="ru">Сургут</structure:Description>
+		</structure:Code>
+		<structure:Code value="711380000001">
+			<structure:Description xml:lang="ru">Урай</structure:Description>
+		</structure:Code>
+		<structure:Code value="711100000001">
+			<structure:Description xml:lang="ru">Районы Ханты-Мансийского автономного округа - Югры/</structure:Description>
+		</structure:Code>
+		<structure:Code value="711240000001">
+			<structure:Description xml:lang="ru">Советский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="711246000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Советского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="711246040001">
+			<structure:Description xml:lang="ru">Советский</structure:Description>
+		</structure:Code>
+		<structure:Code value="711400000001">
+			<structure:Description xml:lang="ru">Ямало-Ненецкий автономный округ (Тюменская область)</structure:Description>
+		</structure:Code>
+		<structure:Code value="711800000001">
+			<structure:Description xml:lang="ru">Города окружного подчинения Ханты-Мансийского автономного округа - Югры (см. также 71 130)/</structure:Description>
+		</structure:Code>
+		<structure:Code value="711830000001">
+			<structure:Description xml:lang="ru">Когалым</structure:Description>
+		</structure:Code>
+		<structure:Code value="711840000001">
+			<structure:Description xml:lang="ru">Покачи</structure:Description>
+		</structure:Code>
+		<structure:Code value="711850000001">
+			<structure:Description xml:lang="ru">Пыть-Ях</structure:Description>
+		</structure:Code>
+		<structure:Code value="711870000001">
+			<structure:Description xml:lang="ru">Югорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="711700000001">
+			<structure:Description xml:lang="ru">Города окружного подчинения Ямало-Ненецкого автономного округа/</structure:Description>
+		</structure:Code>
+		<structure:Code value="711720000001">
+			<structure:Description xml:lang="ru">Губкинский</structure:Description>
+		</structure:Code>
+		<structure:Code value="711730000001">
+			<structure:Description xml:lang="ru">Лабытнанги</structure:Description>
+		</structure:Code>
+		<structure:Code value="711750000001">
+			<structure:Description xml:lang="ru">Муравленко</structure:Description>
+		</structure:Code>
+		<structure:Code value="711760000001">
+			<structure:Description xml:lang="ru">Новый Уренгой</structure:Description>
+		</structure:Code>
+		<structure:Code value="711780000001">
+			<structure:Description xml:lang="ru">Ноябрьск</structure:Description>
+		</structure:Code>
+		<structure:Code value="711710000001">
+			<structure:Description xml:lang="ru">Салехард</structure:Description>
+		</structure:Code>
+		<structure:Code value="714000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Тюменской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="714100000001">
+			<structure:Description xml:lang="ru">Тобольск</structure:Description>
+		</structure:Code>
+		<structure:Code value="714010000001">
+			<structure:Description xml:lang="ru">Тюмень</structure:Description>
+		</structure:Code>
+		<structure:Code value="750000000001">
+			<structure:Description xml:lang="ru">Челябинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="755000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Челябинской области, находящиеся в ведении федеральных органов государственной власти и управления/</structure:Description>
+		</structure:Code>
+		<structure:Code value="755430000001">
+			<structure:Description xml:lang="ru">Озерск</structure:Description>
+		</structure:Code>
+		<structure:Code value="755450000001">
+			<structure:Description xml:lang="ru">Снежинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="755070000001">
+			<structure:Description xml:lang="ru">Трехгорный</structure:Description>
+		</structure:Code>
+		<structure:Code value="754000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Челябинской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="754120000001">
+			<structure:Description xml:lang="ru">Златоуст</structure:Description>
+		</structure:Code>
+		<structure:Code value="754380000001">
+			<structure:Description xml:lang="ru">Магнитогорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="754520000001">
+			<structure:Description xml:lang="ru">Троицк</structure:Description>
+		</structure:Code>
+		<structure:Code value="754010000001">
+			<structure:Description xml:lang="ru">Челябинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="35">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ (до 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="35N">
+			<structure:Description xml:lang="ru">Сибирский федеральный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="840000000001">
+			<structure:Description xml:lang="ru">Республика Алтай</structure:Description>
+		</structure:Code>
+		<structure:Code value="844000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Алтай/</structure:Description>
+		</structure:Code>
+		<structure:Code value="844010000001">
+			<structure:Description xml:lang="ru">Горно-Алтайск</structure:Description>
+		</structure:Code>
+		<structure:Code value="930000000001">
+			<structure:Description xml:lang="ru">Республика Тыва</structure:Description>
+		</structure:Code>
+		<structure:Code value="934000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Тыва/</structure:Description>
+		</structure:Code>
+		<structure:Code value="934030000001">
+			<structure:Description xml:lang="ru">Ак-Довурак</structure:Description>
+		</structure:Code>
+		<structure:Code value="934010000001">
+			<structure:Description xml:lang="ru">Кызыл</structure:Description>
+		</structure:Code>
+		<structure:Code value="950000000001">
+			<structure:Description xml:lang="ru">Республика Хакасия</structure:Description>
+		</structure:Code>
+		<structure:Code value="954000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Хакасия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="954020000001">
+			<structure:Description xml:lang="ru">Абаза</structure:Description>
+		</structure:Code>
+		<structure:Code value="954010000001">
+			<structure:Description xml:lang="ru">Абакан</structure:Description>
+		</structure:Code>
+		<structure:Code value="954080000001">
+			<structure:Description xml:lang="ru">Саяногорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="954090000001">
+			<structure:Description xml:lang="ru">Сорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="954150000001">
+			<structure:Description xml:lang="ru">Черногорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="010000000001">
+			<structure:Description xml:lang="ru">Алтайский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="014000000001">
+			<structure:Description xml:lang="ru">Города краевого подчинения Алтайского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="014010000001">
+			<structure:Description xml:lang="ru">Барнаул</structure:Description>
+		</structure:Code>
+		<structure:Code value="014040000001">
+			<structure:Description xml:lang="ru">Белокуриха</structure:Description>
+		</structure:Code>
+		<structure:Code value="014050000001">
+			<structure:Description xml:lang="ru">Бийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="014060000001">
+			<structure:Description xml:lang="ru">Заринск</structure:Description>
+		</structure:Code>
+		<structure:Code value="014130000001">
+			<structure:Description xml:lang="ru">Новоалтайск</structure:Description>
+		</structure:Code>
+		<structure:Code value="014160000001">
+			<structure:Description xml:lang="ru">Рубцовск</structure:Description>
+		</structure:Code>
+		<structure:Code value="014300000001">
+			<structure:Description xml:lang="ru">Яровое</structure:Description>
+		</structure:Code>
+		<structure:Code value="040000000001">
+			<structure:Description xml:lang="ru">Красноярский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="045000000001">
+			<structure:Description xml:lang="ru">Города краевого подчинения Красноярского края, находящиеся в ведении федеральных органов государственной власти и управления/</structure:Description>
+		</structure:Code>
+		<structure:Code value="045350000001">
+			<structure:Description xml:lang="ru">Железногорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="045370000001">
+			<structure:Description xml:lang="ru">Зеленогорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="044000000001">
+			<structure:Description xml:lang="ru">Города краевого подчинения Красноярского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="044030000001">
+			<structure:Description xml:lang="ru">Ачинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="044200000001">
+			<structure:Description xml:lang="ru">Канск</structure:Description>
+		</structure:Code>
+		<structure:Code value="044010000001">
+			<structure:Description xml:lang="ru">Красноярск</structure:Description>
+		</structure:Code>
+		<structure:Code value="044220000001">
+			<structure:Description xml:lang="ru">Лесосибирск</structure:Description>
+		</structure:Code>
+		<structure:Code value="044290000001">
+			<structure:Description xml:lang="ru">Норильск</structure:Description>
+		</structure:Code>
+		<structure:Code value="044400000001">
+			<structure:Description xml:lang="ru">Шарыпово</structure:Description>
+		</structure:Code>
+		<structure:Code value="250000000001">
+			<structure:Description xml:lang="ru">Иркутская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="254000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Иркутской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="254050000001">
+			<structure:Description xml:lang="ru">Ангарск</structure:Description>
+		</structure:Code>
+		<structure:Code value="254140000001">
+			<structure:Description xml:lang="ru">Братск</structure:Description>
+		</structure:Code>
+		<structure:Code value="254010000001">
+			<structure:Description xml:lang="ru">Иркутск</structure:Description>
+		</structure:Code>
+		<structure:Code value="320000000001">
+			<structure:Description xml:lang="ru">Кемеровская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="324000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Кемеровской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="324010000001">
+			<structure:Description xml:lang="ru">Кемерово</structure:Description>
+		</structure:Code>
+		<structure:Code value="324310000001">
+			<structure:Description xml:lang="ru">Новокузнецк</structure:Description>
+		</structure:Code>
+		<structure:Code value="500000000001">
+			<structure:Description xml:lang="ru">Новосибирская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="504000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Новосибирской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="504080000001">
+			<structure:Description xml:lang="ru">Бердск</structure:Description>
+		</structure:Code>
+		<structure:Code value="504010000001">
+			<structure:Description xml:lang="ru">Новосибирск</structure:Description>
+		</structure:Code>
+		<structure:Code value="520000000001">
+			<structure:Description xml:lang="ru">Омская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="524000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Омской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="524050000001">
+			<structure:Description xml:lang="ru">Исилькуль</structure:Description>
+		</structure:Code>
+		<structure:Code value="524100000001">
+			<structure:Description xml:lang="ru">Калачинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="524130000001">
+			<structure:Description xml:lang="ru">Называевск</structure:Description>
+		</structure:Code>
+		<structure:Code value="524010000001">
+			<structure:Description xml:lang="ru">Омск</structure:Description>
+		</structure:Code>
+		<structure:Code value="524150000001">
+			<structure:Description xml:lang="ru">Тара</structure:Description>
+		</structure:Code>
+		<structure:Code value="524180000001">
+			<structure:Description xml:lang="ru">Тюкалинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="690000000001">
+			<structure:Description xml:lang="ru">Томская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="695000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Томской области, находящиеся в ведении федеральных органов государственной власти и управления/</structure:Description>
+		</structure:Code>
+		<structure:Code value="695410000001">
+			<structure:Description xml:lang="ru">Северск</structure:Description>
+		</structure:Code>
+		<structure:Code value="694000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Томской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="694070000001">
+			<structure:Description xml:lang="ru">Кедровый</structure:Description>
+		</structure:Code>
+		<structure:Code value="694100000001">
+			<structure:Description xml:lang="ru">Стрежевой</structure:Description>
+		</structure:Code>
+		<structure:Code value="694010000001">
+			<structure:Description xml:lang="ru">Томск</structure:Description>
+		</structure:Code>
+		<structure:Code value="36">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный окру (до 03.11.2018)</structure:Description>
+		</structure:Code>
+		<structure:Code value="36N">
+			<structure:Description xml:lang="ru">Дальневосточный федеральный округ </structure:Description>
+		</structure:Code>
+		<structure:Code value="810000000001">
+			<structure:Description xml:lang="ru">Республика Бурятия</structure:Description>
+		</structure:Code>
+		<structure:Code value="814000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Бурятия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="814200000001">
+			<structure:Description xml:lang="ru">Северобайкальск</structure:Description>
+		</structure:Code>
+		<structure:Code value="814010000001">
+			<structure:Description xml:lang="ru">Улан-Удэ</structure:Description>
+		</structure:Code>
+		<structure:Code value="812000000001">
+			<structure:Description xml:lang="ru">Районы Республики Бурятия/</structure:Description>
+		</structure:Code>
+		<structure:Code value="812330000001">
+			<structure:Description xml:lang="ru">Кяхтинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="812335000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Кяхтинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="812335010001">
+			<structure:Description xml:lang="ru">Кяхта</structure:Description>
+		</structure:Code>
+		<structure:Code value="812480000001">
+			<structure:Description xml:lang="ru">Селенгинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="812485000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Селенгинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="812485010001">
+			<structure:Description xml:lang="ru">Гусиноозерск</structure:Description>
+		</structure:Code>
+		<structure:Code value="980000000001">
+			<structure:Description xml:lang="ru">Республика Саха (Якутия)</structure:Description>
+		</structure:Code>
+		<structure:Code value="984000000001">
+			<structure:Description xml:lang="ru">Города республиканского подчинения Республики Саха/</structure:Description>
+		</structure:Code>
+		<structure:Code value="984040000001">
+			<structure:Description xml:lang="ru">Мирный</structure:Description>
+		</structure:Code>
+		<structure:Code value="984060000001">
+			<structure:Description xml:lang="ru">Нерюнгри</structure:Description>
+		</structure:Code>
+		<structure:Code value="984090000001">
+			<structure:Description xml:lang="ru">Нюрба</structure:Description>
+		</structure:Code>
+		<structure:Code value="984200000001">
+			<structure:Description xml:lang="ru">Покровск</structure:Description>
+		</structure:Code>
+		<structure:Code value="984010000001">
+			<structure:Description xml:lang="ru">Якутск</structure:Description>
+		</structure:Code>
+		<structure:Code value="982000000001">
+			<structure:Description xml:lang="ru">Улусы Республики Саха (Якутия)/</structure:Description>
+		</structure:Code>
+		<structure:Code value="982030000001">
+			<structure:Description xml:lang="ru">Алданский улус</structure:Description>
+		</structure:Code>
+		<structure:Code value="982035000001">
+			<structure:Description xml:lang="ru">Города улусного значения Алданского улуса/</structure:Description>
+		</structure:Code>
+		<structure:Code value="982035010001">
+			<structure:Description xml:lang="ru">Алдан</structure:Description>
+		</structure:Code>
+		<structure:Code value="982180000001">
+			<structure:Description xml:lang="ru">Вилюйский улус</structure:Description>
+		</structure:Code>
+		<structure:Code value="982185000001">
+			<structure:Description xml:lang="ru">Города улусного значения Вилюйского улуса/</structure:Description>
+		</structure:Code>
+		<structure:Code value="982185010001">
+			<structure:Description xml:lang="ru">Вилюйск</structure:Description>
+		</structure:Code>
+		<structure:Code value="982270000001">
+			<structure:Description xml:lang="ru">Ленский улус</structure:Description>
+		</structure:Code>
+		<structure:Code value="982275000001">
+			<structure:Description xml:lang="ru">Города улусного значения Ленского улуса/</structure:Description>
+		</structure:Code>
+		<structure:Code value="982275010001">
+			<structure:Description xml:lang="ru">Ленск</structure:Description>
+		</structure:Code>
+		<structure:Code value="982410000001">
+			<structure:Description xml:lang="ru">Олекминский улус</structure:Description>
+		</structure:Code>
+		<structure:Code value="982415000001">
+			<structure:Description xml:lang="ru">Города улусного значения Олекминского улуса/</structure:Description>
+		</structure:Code>
+		<structure:Code value="982415010001">
+			<structure:Description xml:lang="ru">Олекминск</structure:Description>
+		</structure:Code>
+		<structure:Code value="982460000001">
+			<structure:Description xml:lang="ru">Среднеколымский улус</structure:Description>
+		</structure:Code>
+		<structure:Code value="982465000001">
+			<structure:Description xml:lang="ru">Города улусного значения Среднеколымского улуса/</structure:Description>
+		</structure:Code>
+		<structure:Code value="982465010001">
+			<structure:Description xml:lang="ru">Среднеколымск</structure:Description>
+		</structure:Code>
+		<structure:Code value="760000000001">
+			<structure:Description xml:lang="ru">Забайкальский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="764000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Читинской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="764010000001">
+			<structure:Description xml:lang="ru">Чита</structure:Description>
+		</structure:Code>
+		<structure:Code value="300000000001">
+			<structure:Description xml:lang="ru">Камчатский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="304000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Камчатской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="304020000001">
+			<structure:Description xml:lang="ru">Елизово</structure:Description>
+		</structure:Code>
+		<structure:Code value="304010000001">
+			<structure:Description xml:lang="ru">Петропавловск-Камчатский</structure:Description>
+		</structure:Code>
+		<structure:Code value="050000000001">
+			<structure:Description xml:lang="ru">Приморский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="054000000001">
+			<structure:Description xml:lang="ru">Города краевого подчинения Приморского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="054030000001">
+			<structure:Description xml:lang="ru">Арсеньев</structure:Description>
+		</structure:Code>
+		<structure:Code value="054050000001">
+			<structure:Description xml:lang="ru">Артем</structure:Description>
+		</structure:Code>
+		<structure:Code value="054010000001">
+			<structure:Description xml:lang="ru">Владивосток</structure:Description>
+		</structure:Code>
+		<structure:Code value="054070000001">
+			<structure:Description xml:lang="ru">Дальнегорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="054080000001">
+			<structure:Description xml:lang="ru">Дальнереченск</structure:Description>
+		</structure:Code>
+		<structure:Code value="054110000001">
+			<structure:Description xml:lang="ru">Лесозаводск</structure:Description>
+		</structure:Code>
+		<structure:Code value="054140000001">
+			<structure:Description xml:lang="ru">Находка</structure:Description>
+		</structure:Code>
+		<structure:Code value="054170000001">
+			<structure:Description xml:lang="ru">Партизанск</structure:Description>
+		</structure:Code>
+		<structure:Code value="054200000001">
+			<structure:Description xml:lang="ru">Спасск-Дальний</structure:Description>
+		</structure:Code>
+		<structure:Code value="054230000001">
+			<structure:Description xml:lang="ru">Уссурийск</structure:Description>
+		</structure:Code>
+		<structure:Code value="080000000001">
+			<structure:Description xml:lang="ru">Хабаровский край</structure:Description>
+		</structure:Code>
+		<structure:Code value="084000000001">
+			<structure:Description xml:lang="ru">Города краевого подчинения Хабаровского края/</structure:Description>
+		</structure:Code>
+		<structure:Code value="084030000001">
+			<structure:Description xml:lang="ru">Амурск</structure:Description>
+		</structure:Code>
+		<structure:Code value="084090000001">
+			<structure:Description xml:lang="ru">Комсомольск-на-Амуре</structure:Description>
+		</structure:Code>
+		<structure:Code value="084140000001">
+			<structure:Description xml:lang="ru">Николаевск-на-Амуре</structure:Description>
+		</structure:Code>
+		<structure:Code value="084180000001">
+			<structure:Description xml:lang="ru">Советская Гавань</structure:Description>
+		</structure:Code>
+		<structure:Code value="084010000001">
+			<structure:Description xml:lang="ru">Хабаровск</structure:Description>
+		</structure:Code>
+		<structure:Code value="100000000001">
+			<structure:Description xml:lang="ru">Амурская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="104000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Амурской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="104100000001">
+			<structure:Description xml:lang="ru">Белогорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="104010000001">
+			<structure:Description xml:lang="ru">Благовещенск</structure:Description>
+		</structure:Code>
+		<structure:Code value="104120000001">
+			<structure:Description xml:lang="ru">Зея</structure:Description>
+		</structure:Code>
+		<structure:Code value="104200000001">
+			<structure:Description xml:lang="ru">Райчихинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="104300000001">
+			<structure:Description xml:lang="ru">Свободный</structure:Description>
+		</structure:Code>
+		<structure:Code value="104320000001">
+			<structure:Description xml:lang="ru">Тында</structure:Description>
+		</structure:Code>
+		<structure:Code value="104400000001">
+			<structure:Description xml:lang="ru">Шимановск</structure:Description>
+		</structure:Code>
+		<structure:Code value="102000000001">
+			<structure:Description xml:lang="ru">Районы Амурской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="102210000001">
+			<structure:Description xml:lang="ru">Завитинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="102215000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Завитинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="102215010001">
+			<structure:Description xml:lang="ru">Завитинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="102490000001">
+			<structure:Description xml:lang="ru">Сковородинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="102495000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Сковородинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="102495010001">
+			<structure:Description xml:lang="ru">Сковородино</structure:Description>
+		</structure:Code>
+		<structure:Code value="440000000001">
+			<structure:Description xml:lang="ru">Магаданская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="444000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Магаданской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="444010000001">
+			<structure:Description xml:lang="ru">Магадан</structure:Description>
+		</structure:Code>
+		<structure:Code value="640000000001">
+			<structure:Description xml:lang="ru">Сахалинская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="644000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Сахалинской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="644050000001">
+			<structure:Description xml:lang="ru">Александровск-Сахалинский</structure:Description>
+		</structure:Code>
+		<structure:Code value="644100000001">
+			<structure:Description xml:lang="ru">Долинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="644150000001">
+			<structure:Description xml:lang="ru">Корсаков</structure:Description>
+		</structure:Code>
+		<structure:Code value="644200000001">
+			<structure:Description xml:lang="ru">Невельск</structure:Description>
+		</structure:Code>
+		<structure:Code value="644250000001">
+			<structure:Description xml:lang="ru">Оха</structure:Description>
+		</structure:Code>
+		<structure:Code value="644300000001">
+			<structure:Description xml:lang="ru">Поронайск</structure:Description>
+		</structure:Code>
+		<structure:Code value="644350000001">
+			<structure:Description xml:lang="ru">Углегорск</structure:Description>
+		</structure:Code>
+		<structure:Code value="644400000001">
+			<structure:Description xml:lang="ru">Холмск</structure:Description>
+		</structure:Code>
+		<structure:Code value="644010000001">
+			<structure:Description xml:lang="ru">Южно-Сахалинск</structure:Description>
+		</structure:Code>
+		<structure:Code value="642000000001">
+			<structure:Description xml:lang="ru">Районы Сахалинской области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642080000001">
+			<structure:Description xml:lang="ru">Анивский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642085000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Анивского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642085010001">
+			<structure:Description xml:lang="ru">Анива</structure:Description>
+		</structure:Code>
+		<structure:Code value="642200000001">
+			<structure:Description xml:lang="ru">Курильский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642205000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Курильского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642205010001">
+			<structure:Description xml:lang="ru">Курильск</structure:Description>
+		</structure:Code>
+		<structure:Code value="642240000001">
+			<structure:Description xml:lang="ru">Макаровский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642245000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Макаровского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642245010001">
+			<structure:Description xml:lang="ru">Макаров</structure:Description>
+		</structure:Code>
+		<structure:Code value="642320000001">
+			<structure:Description xml:lang="ru">Ногликский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642325500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Ногликского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642325510001">
+			<structure:Description xml:lang="ru">Ноглики</structure:Description>
+		</structure:Code>
+		<structure:Code value="642430000001">
+			<structure:Description xml:lang="ru">Северо-Курильский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642435000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Северо-Курильского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642435010001">
+			<structure:Description xml:lang="ru">Северо-Курильск</structure:Description>
+		</structure:Code>
+		<structure:Code value="642460000001">
+			<structure:Description xml:lang="ru">Смирныховский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642465500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Смирныховского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642465510001">
+			<structure:Description xml:lang="ru">Смирных</structure:Description>
+		</structure:Code>
+		<structure:Code value="642480000001">
+			<structure:Description xml:lang="ru">Томаринский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642485000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Томаринского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642485010001">
+			<structure:Description xml:lang="ru">Томари</structure:Description>
+		</structure:Code>
+		<structure:Code value="642500000001">
+			<structure:Description xml:lang="ru">Тымовский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642505500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Тымовского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642505510001">
+			<structure:Description xml:lang="ru">Тымовское</structure:Description>
+		</structure:Code>
+		<structure:Code value="642560000001">
+			<structure:Description xml:lang="ru">Южно-Курильский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="642565500001">
+			<structure:Description xml:lang="ru">Поселки городского типа Южно-Курильского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="642565510001">
+			<structure:Description xml:lang="ru">Южно-Курильск</structure:Description>
+		</structure:Code>
+		<structure:Code value="990000000001">
+			<structure:Description xml:lang="ru">Еврейская автономная область</structure:Description>
+		</structure:Code>
+		<structure:Code value="994000000001">
+			<structure:Description xml:lang="ru">Города областного подчинения Еврейской автономной области/</structure:Description>
+		</structure:Code>
+		<structure:Code value="994010000001">
+			<structure:Description xml:lang="ru">Биробиджан</structure:Description>
+		</structure:Code>
+		<structure:Code value="770000000001">
+			<structure:Description xml:lang="ru">Чукотский автономный округ</structure:Description>
+		</structure:Code>
+		<structure:Code value="774000000001">
+			<structure:Description xml:lang="ru">Города окружного подчинения Чукотского автономного округа/</structure:Description>
+		</structure:Code>
+		<structure:Code value="774010000001">
+			<structure:Description xml:lang="ru">Анадырь</structure:Description>
+		</structure:Code>
+		<structure:Code value="772000000001">
+			<structure:Description xml:lang="ru">Районы Чукотского автономного округа/</structure:Description>
+		</structure:Code>
+		<structure:Code value="772090000001">
+			<structure:Description xml:lang="ru">Билибинский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="772095000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Билибинского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="772095010001">
+			<structure:Description xml:lang="ru">Билибино</structure:Description>
+		</structure:Code>
+		<structure:Code value="772300000001">
+			<structure:Description xml:lang="ru">Чаунский район</structure:Description>
+		</structure:Code>
+		<structure:Code value="772305000001">
+			<structure:Description xml:lang="ru">Города районного подчинения Чаунского р-на/</structure:Description>
+		</structure:Code>
+		<structure:Code value="772305010001">
+			<structure:Description xml:lang="ru">Певек</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+	<structure:CodeList id="spzv">
+		<structure:Name xml:lang="ru">Перечень и коды загрязняющих веществ в атмосферный воздух</structure:Name>
+		<structure:Code value="0001">
+			<structure:Description xml:lang="ru">Всего</structure:Description>
+		</structure:Code>
+		<structure:Code value="0337">
+			<structure:Description xml:lang="ru">Углерода оксид</structure:Description>
+		</structure:Code>
+		<structure:Code value="0301">
+			<structure:Description xml:lang="ru">Азота диоксид</structure:Description>
+		</structure:Code>
+		<structure:Code value="0328">
+			<structure:Description xml:lang="ru">Сажа</structure:Description>
+		</structure:Code>
+		<structure:Code value="0330">
+			<structure:Description xml:lang="ru">Ангидрид сернистый</structure:Description>
+		</structure:Code>
+		<structure:Code value="0410">
+			<structure:Description xml:lang="ru">Метан</structure:Description>
+		</structure:Code>
+		<structure:Code value="0006">
+			<structure:Description xml:lang="ru">Летучие органические соединения</structure:Description>
+		</structure:Code>
+		<structure:Code value="0303">
+			<structure:Description xml:lang="ru">Аммиак</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="42723" name="Объем выбросов вредных(загрязняющих) веществ в атмосферный воздух от автомобильного транспорта">
+		<Units>
+			<Unit value="тысяча тонн"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за отчетный год" releases="23 марта" next-release="23.03.2026"/>
+		</Periodicities>
+		<DataRange start="2012" end="2024"/>
+		<LastUpdate value="2025-03-27T11:53:33"/>
+		<Dimensions>
+			<Dimension value="mОКАТО">
+				<Name xml:lang="ru">ОКАТО (межведомственный)</Name>
+			</Dimension>
+			<Dimension value="spzv" agencyID="57">
+				<Name xml:lang="ru">Перечень и коды загрязняющих веществ в атмосферный воздух</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Распоряжение Росприроднадзора от 01.11.2013 № 6-р «Об утверждении Порядка организации работ по оценке выбросов от отдельных видов передвижных источников» (в редакции распоряжения Росприроднадзора от 13.12.2019 № 37-р)"/>
+		<Organization value="Федеральная служба по надзору в сфере природопользования"/>
+		<Department value="Управление государственного надзора в области использования и охраны водных объектов, атмосферного воздуха и земельного надзора"/>
+		<Allocations>
+			<Allocation id="57.02.">
+				<Name xml:lang="ru">По федеральному плану статработ / Федеральная служба по надзору в сфере природопользования / Оценка выбросов вредных веществ по отдельным видам передвижных источников загрязнения</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Сухорукова Елена Александровна</Name>
+			<Contacts xml:lang="ru">(499)254-50-72 (доб. 99-179) sukhorukova.ea@rpn.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+			<generic:Value concept="spzv" value="0001"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="15107,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+			<generic:Value concept="spzv" value="0337"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="11700,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+			<generic:Value concept="spzv" value="0301"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="1647,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+			<generic:Value concept="spzv" value="0328"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="28,14"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+			<generic:Value concept="spzv" value="0330"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="85,28"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+			<generic:Value concept="spzv" value="0410"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="61,85"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+			<generic:Value concept="spzv" value="0006"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="1543,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="643"/>
+			<generic:Value concept="spzv" value="0303"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="40,11"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="954020000001"/>
+			<generic:Value concept="spzv" value="0001"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="0,8"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="954020000001"/>
+			<generic:Value concept="spzv" value="0337"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="0,7"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="954020000001"/>
+			<generic:Value concept="spzv" value="0301"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="0,07"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="954020000001"/>
+			<generic:Value concept="spzv" value="0328"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="0,001"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="954020000001"/>
+			<generic:Value concept="spzv" value="0330"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="0,004"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="954020000001"/>
+			<generic:Value concept="spzv" value="0410"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="0,004"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="954020000001"/>
+			<generic:Value concept="spzv" value="0006"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="0,09"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="mОКАТО" value="954020000001"/>
+			<generic:Value concept="spzv" value="0303"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="тысяча тонн"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2018</generic:Time>
+			<generic:ObsValue value="0,002"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

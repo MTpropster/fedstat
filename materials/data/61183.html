@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22455574</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:51:43</Prepared>
+	<Extracted>2025-12-08T18:51:43</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>61</DataSetAgency>
+	<DataSetID>2.12.G.20.</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+		<structure:Code value="88000000000">
+			<structure:Description xml:lang="ru">Республика Марий Эл</structure:Description>
+		</structure:Code>
+		<structure:Code value="92000000000">
+			<structure:Description xml:lang="ru">Республика Татарстан (Татарстан)</structure:Description>
+		</structure:Code>
+		<structure:Code value="97000000000">
+			<structure:Description xml:lang="ru">Чувашская Республика - Чувашия</structure:Description>
+		</structure:Code>
+		<structure:Code value="12000000000">
+			<structure:Description xml:lang="ru">Астраханская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="18000000000">
+			<structure:Description xml:lang="ru">Волгоградская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="19000000000">
+			<structure:Description xml:lang="ru">Вологодская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="24000000000">
+			<structure:Description xml:lang="ru">Ивановская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="34000000000">
+			<structure:Description xml:lang="ru">Костромская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="46000000000">
+			<structure:Description xml:lang="ru">Московская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="22000000000">
+			<structure:Description xml:lang="ru">Нижегородская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="36000000000">
+			<structure:Description xml:lang="ru">Самарская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="63000000000">
+			<structure:Description xml:lang="ru">Саратовская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="28000000000">
+			<structure:Description xml:lang="ru">Тверская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="73000000000">
+			<structure:Description xml:lang="ru">Ульяновская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="78000000000">
+			<structure:Description xml:lang="ru">Ярославская область</structure:Description>
+		</structure:Code>
+		<structure:Code value="45000000000">
+			<structure:Description xml:lang="ru">Город Москва столица Российской Федерации город федерального значения</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61183" name="Снижение объема отводимых в р. Волгу загрязненных сточных вод, нарастающим итогом (G6)">
+		<Units>
+			<Unit value="кубический километр"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Месячная - в отчетном месяце" releases="8-й рабочий день месяца, следующего за отчетным периодом" next-release="10.02.2026"/>
+			<Periodicity value="Годовая - в отчетном году" releases="8-й рабочий день месяца, следующего за отчетным периодом" next-release="10.02.2026"/>
+		</Periodicities>
+		<DataRange start="2018" end="2024"/>
+		<LastUpdate value="2025-02-10T17:59:11"/>
+		<Dimensions>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="Приказ Минприроды России от 25.04.2019 №276 (с изменениями от 03.11.2023 №733).  В целях настоящей Методологии используются следующие понятия и определения:  Загрязненные сточные воды  – сточные воды, не соответствующие нормативам сброса, в том числе установленным на основе использования наилучших доступных технологий, сбрасываемые в водные объекты;  Крупнейшие предприятия водопроводно-канализационного хозяйства (респонденты) - организации, осуществляющие водоснабжение и (или) водоотведение населенных пунктов;  Коммунальные очистные сооружения - комплекс инженерных сооружений в системе водоотведения населённого пункта, предназначенный для очистки сточных вод от содержащихся в них загрязнений, с целью сброса очищенных сточных вод в водные объекты;   Мощность введенных в эксплуатацию вновь построенных и реконструированных (модернизированных) очистных сооружений водопроводно-канализационного хозяйства, в том числе реконструированных (модернизированных) на принципах использования наилучших доступных технологий1, определяется по данным актов ввода объектов в эксплуатацию и разрешений на их ввод в эксплуатацию.  Мощность дозагрузки действующих очистных сооружений водопроводно-канализационного хозяйства в результате строительства и реконструкции (модернизации) линейных объектов, определяется по данным «актов приемки законченного строительством объекта приемочной комиссией (типовая межотраслевая форма КС-14)» и (или) иными документами, подтверждающими соответствие построенного, реконструированного линейного объекта техническим условиям.  Количество проведенных Мероприятий – общее число мероприятий по строительству и реконструкции (модернизации) очистных сооружений водопроводно-канализационного хозяйства и линейных объектов, обеспечивающих дозагрузку мощностей действующих очистных сооружений водопроводно-канализационного хозяйства, в том числе реконструированных (модернизированных) на принципах использования наилучших доступных технологий, организуемых и проводимых в рамках реализации федерального проекта «Оздоровление Волги» в соответствии с планом реализации федерального проекта, являющимся приложением № 1 к паспорту федерального проекта «Оздоровление Волги», утвержденному протоколом заседания проектного комитета по национальному проекту «Экология» от 21.12.2018 № 3 (далее – План реализации).  Показатель «Снижение объема отводимых в реку Волга загрязненных сточных вод» рассчитывается нарастающим итогом как разность базового объема загрязненных сточных вод, отводимых в реку Волга крупнейшими предприятиями водопроводно-канализационного хозяйства, и объема очищенных сточных вод, численно равного сумме мощностей введенных в эксплуатацию на вновь построенных и реконструированных (модернизированных) очистных сооружениях водопроводно-канализационного хозяйства и линейных объектов, обеспечивающих дозагрузку мощностей действующих очистных сооружений водопроводно-канализационного хозяйства, обеспечивающих соблюдение нормативов сбросов, в том числе реконструированных (модернизированных) на принципах использования наилучших доступных технологий, реализуемых в рамках федерального проекта «Оздоровление Волги» национального проекта «Экология» мероприятий.  Источником информации для расчета мощности служат административные данные о проведении мероприятий по строительству и реконструкции (модернизации) объектов коммунальной инфраструктуры – очистных сооружений организаций, осуществляющих водоснабжение и (или) водоотведение населенных пунктов (далее соответственно – очистные сооружения, предприятия водопроводно-канализационного хозяйства) – в рамках федерального проекта «Оздоровление Волги», размещаемые в разделе «Мероприятия по ОСК» автоматизированной информационной системы «Реформа ЖКХ» по рекомендуемой форме, утвержденной приказом Минстроя России от 08.06.2022 № 471/пр «Об утверждении рекомендуемой формы отчетности о проведении мероприятий по строительству и реконструкции (модернизации) объектов коммунальной инфраструктуры – очистных сооружений организаций, осуществляющих водоснабжение и (или) водоотведение населенных пунктов в рамках федерального проекта «Оздоровление Волги» национального проекта «Экология», и предоставляемые в Минприроды России Минстроем России, являющимся ответственным исполнителем данных мероприятий, предусмотренных Планом реализации.  Данные верифицируются на основе данных актов ввода объектов в эксплуатацию вновь построенных или реконструированных (модернизированных) очистных сооружений водопроводно-канализационного хозяйства, обеспечивающих соблюдение нормативов сбросов (в том числе на принципах наилучших доступных технологий), разрешений на их ввод в эксплуатацию, а также актов приемки законченных строительством объектов приемочными комиссиями, составленных по типовой межотраслевой форме КС-14, и (или) иных документов, подтверждающих соответствие построенных, реконструированных линейных объектов техническим условиям, и подписанных представителями организаций, осуществляющих эксплуатацию сетей инженерно-технического обеспечения (в случае дозагрузки мощностей на действующих очистных сооружениях водопроводно-канализационного хозяйства), предоставляемых в Минстрой России субъектами Российской Федерации – участниками федерального проекта «Оздоровление Волги» национального проекта «Экология» в рамках формирования официальной статистической информации по связанному показателю «Прирост мощности очистных сооружений, обеспечивающих нормативную очистку сточных вод».  Периодичность представления официальной статистической информации по показателю «Снижение объема отводимых в реку Волга загрязненных сточных вод» - ежемесячно и ежегодно. Годовое значение показателя принимается равным значению за декабрь отчетного года нарастающим итогом.  Срок предоставления (распространения) официальной статистической информации показателя «Снижение объема отводимых в реку Волга загрязненных сточных вод» – 8 рабочий день месяца, следующего за отчетным.  Уровень агрегирования официальной статистической информации показателя «Снижение объема отводимых в реку Волга загрязненных сточных вод» – по Российской Федерации в целом.  Субъект официального статистического учета, формирующий, а также обеспечивающий предоставление/распространение официальной статистической информации по показателю «Снижение объема отводимых в реку Волга загрязненных сточных вод» – Министерство природных ресурсов и экологии Российской Федерации."/>
+		<Organization value="Министерство природных ресурсов и экологии Российской Федерации"/>
+		<Department value="Минприроды России, Департамент государственной политики и регулирования в области водных ресурсов, экономики природопользования и управления федеральным имуществом"/>
+		<Allocations>
+			<Allocation id="2.12.G.20.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Экология» /  Снижение объема отводимых в р. Волгу загрязненных сточных вод, нарастающим итогом (G6)</Name>
+			</Allocation>
+		</Allocations>
+		<Responsible>
+			<Name xml:lang="ru">Баранова Екатерина Андреевна</Name>
+			<Contacts xml:lang="ru">8 (495) 252 -2360 вн. 10-44 ebaranova@mnr.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,7267"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,7267"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,7257"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,7257"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,598"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,598"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="август"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,5918"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,5918"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="октябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,5918"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,5647"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,5524"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="кубический километр"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="1,5524"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>

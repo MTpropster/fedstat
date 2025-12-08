@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GenericData
+ xmlns="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message"
+ xmlns:common="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/common"
+ xmlns:compact="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/compact"
+ xmlns:cross="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/cross"
+ xmlns:generic="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/generic"
+ xmlns:query="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/query"
+ xmlns:structure="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/structure"
+ xmlns:utility="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/utility"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.SDMX.org/resources/SDMXML/schemas/v1_0/message SDMXMessage.xsd">
+<Header Id="singHead">
+	<ID>-22324890</ID>
+	<Test>false</Test>
+	<Truncated>false</Truncated>
+	<Prepared>2025-12-08T18:53:53</Prepared>
+	<Extracted>2025-12-08T18:53:53</Extracted>
+	<Sender id="UIS">
+		<Name xml:lang="en">Official statistics</Name>
+		<Name xml:lang="ru">Государственная статистика</Name>
+	</Sender>
+	<DataSetAgency>26</DataSetAgency>
+	<DataSetID>2.12.T.4.1</DataSetID>
+</Header>
+<CodeLists>
+	<structure:CodeList id="30-ОКАТО">
+		<structure:Name xml:lang="ru">ОКАТО</structure:Name>
+		<structure:Code value="643">
+			<structure:Description xml:lang="ru">Российская Федерация</structure:Description>
+		</structure:Code>
+	</structure:CodeList>
+</CodeLists>
+<Description Id="signObj">
+	<Indicator id="61509" name="Количество экспортеров, которые осуществляют внешнеэкономическую деятельность с использованием экосистемы поддержки экспорта на базе цифровой платформы АО «Российский экспортный центр» («Одно окно») (T6)">
+		<Units>
+			<Unit value="единица"/>
+		</Units>
+		<Periodicities>
+			<Periodicity value="Годовая - за год" releases="15 марта" next-release="15.03.2026"/>
+			<Periodicity value="Месячная - за отчетный период" releases="на 8-й рабочий день после отчетного периода" next-release="10.01.2026"/>
+			<Periodicity value="Месячная - за отчетный период" releases="на 15-й рабочий день после отчетного периода" next-release="21.01.2026"/>
+		</Periodicities>
+		<DataRange start="2020" end="2024"/>
+		<LastUpdate value="2025-03-14T17:19:14"/>
+		<Dimensions>
+			<Dimension value="30-ОКАТО">
+				<Name xml:lang="ru">ОКАТО</Name>
+			</Dimension>
+		</Dimensions>
+		<Methodology value="23. Расчет показателя «Количество экспортеров, которые осуществляют внешнеэкономическую деятельность с использованием экосистемы поддержки экспорта на базе цифровой платформы АО «Российский экспортный центр»   («Одно окно»)» проводится с годовой и (или) месячной периодичностью в целях определения по состоянию на отчетную дату общего количества таких экспортеров.  23.1. Единицей измерения показателя, указанного в пункте 23 настоящей Методики, является «единица».   23.2. Общее количество экспортеров (N1), указанных в пункте 23 настоящей Методики, определяется нарастающим итогом (начиная с 1 января 2021 года)   по следующей формуле:    N_1=n_(1отч.)+n_(1тек.)-n_(1неак.),  где:  n1отч. – число экспортеров, которые осуществляли внешнеэкономическую деятельность с использованием экосистемы поддержки экспорта на базе цифровой платформы АО «Российский экспортный центр» («Одно окно»), за предшествующие текущему отчетные периоды (месяц или год), единиц;  n1тек. – число экспортеров, которые начали осуществлять внешнеэкономическую деятельность с использованием экосистемы поддержки экспорта на базе цифровой платформы АО «Российский экспортный центр»   («Одно окно»), в сопоставимом текущем отчетном периоде, единиц;  n1неак. – число выявленных экспортеров из числа ранее осуществлявших внешнеэкономическую деятельность с использованием экосистемы поддержки экспорта на базе цифровой платформы АО «Российский экспортный центр»   («Одно окно»), по которым в сопоставимом текущем отчетном периоде   отсутствует подтвержденный факт экспортной деятельности в течение двух лет, предшествующих отчетному периоду, единиц.  23.3. При определении в соответствии с пунктом 23.2 настоящей Методики значения показателя учитываются пользователи (юридические лица и физические лица, зарегистрированные в качестве индивидуальных предпринимателей), являющиеся участниками внешнеторговой деятельности, имеющие подтвержденный факт экспортной деятельности за отчетный период или в течение двух лет, предшествующих отчетному периоду, получившие доступ к информационной системе «Одно окно» посредством личного кабинета пользователя информационной системы «Одно окно» по предоставляемому при регистрации основному государственному регистрационному номеру (ОГРН, ОГРНИП), самостоятельно прошедшие активацию своей учетной записи и авторизацию в личном кабинете информационной системы «Одно окно», а также направившие как минимум одну заявку на оказание услуги посредством единого личного кабинета информационной системы «Одно окно».  23.4. Сбор информации о достижении значения показателя, указанного   в пункте 23 настоящей Методики, осуществляется посредством выгрузки информации об учетных записях пользователей из информационной системы   «Одно окно».  "/>
+		<Organization value="Министерство промышленности и торговли Российской Федерации"/>
+		<Allocations>
+			<Allocation id="2.12.T.4.">
+				<Name xml:lang="ru">По федеральному плану статработ / Росстат и другие субъекты официального статистического учета / Показатели социально-экономического развития Российской Федерации, необходимые для мониторинга достижения показателей скорректированных национальных проектов (программ) / Национальный проект «Международная кооперация и экспорт» / Количество экспортеров, которые осуществляют внешнеэкономическую деятельность с использованием экосистемы поддержки экспорта на базе цифровой платформы акционерного общества &quot;Российский экспортный центр&quot; (&quot;Одно окно&quot;) (T6)</Name>
+			</Allocation>
+		</Allocations>
+		<Comment value="Показатель предусмотрен с 01.01.2021. За 2020 год указано базовое значение."/>
+		<Responsible>
+			<Name xml:lang="ru">Назаров Владимир Геннадьевич</Name>
+			<Contacts xml:lang="ru">89169835537 NazarovVG@minprom.gov.ru</Contacts>
+		</Responsible>
+	</Indicator>
+</Description>
+<DataSet>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="январь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="10601"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="февраль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="11148"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="март"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="11503"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="апрель"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="11811"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="май"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="12063"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="июнь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="12265"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="июль"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="12472"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="август"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="12650"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="сентябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="12805"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="октябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="13006"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="ноябрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="13153"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="декабрь"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="13319"/>
+		</generic:Obs>
+	</generic:Series>
+	<generic:Series>
+		<generic:SeriesKey>
+			<generic:Value concept="30-ОКАТО" value="643"/>
+		</generic:SeriesKey>
+		<generic:Attributes>
+			<generic:Value concept="EI" value="единица"/>
+			<generic:Value concept="PERIOD" value="значение показателя за год"/>
+		</generic:Attributes>
+		<generic:Obs>
+			<generic:Time>2024</generic:Time>
+			<generic:ObsValue value="13319"/>
+		</generic:Obs>
+	</generic:Series>
+</DataSet>
+</GenericData>
